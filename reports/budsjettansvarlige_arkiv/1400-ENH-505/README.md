@@ -3,7 +3,7 @@
 **E-post:** 1400-enh-505@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Rådhuset, Rådhusgata 18, 4611 Kristiansand  
 **Sektor:** Organisasjon og teknologi | **KOSTRA-funksjon:** Funksjon 100 (Politisk sekretariat og bystyresaker)  
 **Delegeringsfullmakt:** kr 1,800,000  
-**Sektorcontroller:** Frank Ellingsen (controller@example.com)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

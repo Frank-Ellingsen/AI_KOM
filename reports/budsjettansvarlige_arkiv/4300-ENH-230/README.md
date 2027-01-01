@@ -3,7 +3,7 @@
 **E-post:** 4300-enh-230@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 222 (Spesialpedagogisk hjelp)  
 **Delegeringsfullmakt:** kr 1,500,000  
-**Sektorcontroller:** Frank Ellingsen (controller@example.com)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

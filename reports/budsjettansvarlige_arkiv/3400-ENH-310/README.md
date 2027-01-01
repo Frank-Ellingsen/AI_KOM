@@ -3,7 +3,7 @@
 **E-post:** 3400-enh-310@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Vesterveien 15, 4613 Kristiansand  
 **Sektor:** By- og stedsutvikling | **KOSTRA-funksjon:** Funksjon 180 (Kommunale formålsbygg)  
 **Delegeringsfullmakt:** kr 2,500,000  
-**Sektorcontroller:** Frank Ellingsen (controller@example.com)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

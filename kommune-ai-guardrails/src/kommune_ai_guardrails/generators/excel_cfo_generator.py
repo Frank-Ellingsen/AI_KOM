@@ -257,7 +257,7 @@ def generate_cfo_executive_konsern_model(output_path: Optional[str] = None) -> s
         ("01 Sektor Oppvekst og Utdanning", "Kristin E. Bakke", 2850000, 12000, 48000, 15000, -7000),
         ("02 Sektor Helse og Mestring", "Brede S. Olsen", 2420000, 18000, 39000, 22000, -10333),
         ("03 Sektor Byutvikling og Teknisk", "Geir H. Hansen", 850000, -2000, 4000, 3000, -667),
-        ("04 Kultur, Innbygger og Sentraladm.", "Mette K. Moe", 520000, 1500, 1200, 800, -1167)
+        ("04 Kultur, Innbygger og Sentraladm.", "Mette Enhetsleder Hverdagsrehab", 520000, 1500, 1200, 800, -1167)
     ]
 
     for idx, (s_name, s_lead, ramme, avv_lonn, avv_vikar, avv_ot, avv_ref) in enumerate(sektor_rows, start=6):

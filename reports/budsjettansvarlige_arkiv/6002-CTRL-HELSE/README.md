@@ -3,7 +3,7 @@
 **E-post:** controller.helse@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Kvartal 35, 4. etasje  
 **Sektor:** Helse og mestring | **KOSTRA-funksjon:** 241/253/254 Helseøkonomi  
 **Delegeringsfullmakt:** kr 500,000  
-**Sektorcontroller:** Frank Ellingsen (controller@example.com)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

@@ -3,7 +3,7 @@
 **E-post:** 5260-enh-407@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Ternevigbakken 12, 4624 Kristiansand (Vågsbygd)  
 **Sektor:** Helse og mestring | **KOSTRA-funksjon:** Funksjon 254  
 **Delegeringsfullmakt:** kr 1,500,000  
-**Sektorcontroller:** Frank Ellingsen (controller@example.com)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

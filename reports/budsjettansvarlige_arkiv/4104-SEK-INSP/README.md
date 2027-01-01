@@ -3,7 +3,7 @@
 **E-post:** inspektor@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Lovisenlev Skole, Administrasjonsfløy  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** 202 Undervisning småtrinn  
 **Delegeringsfullmakt:** kr 200,000  
-**Sektorcontroller:** Frank Ellingsen (controller@example.com)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

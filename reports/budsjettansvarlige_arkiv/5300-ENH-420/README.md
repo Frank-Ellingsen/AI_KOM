@@ -3,7 +3,7 @@
 **E-post:** 5300-enh-420@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Egsveien 102, 4615 Kristiansand (SSHF-samlokalisering)  
 **Sektor:** Helse og mestring | **KOSTRA-funksjon:** Funksjon 241 (Legevakt & øyeblikkelig hjelp)  
 **Delegeringsfullmakt:** kr 2,000,000  
-**Sektorcontroller:** Frank Ellingsen (controller@example.com)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

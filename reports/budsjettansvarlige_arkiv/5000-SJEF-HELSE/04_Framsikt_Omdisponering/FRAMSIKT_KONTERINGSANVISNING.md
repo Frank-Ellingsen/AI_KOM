@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 8,703,861 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen / Sektorcontroller Helse og mestring (controller@example.com)
+1. **Attestert av fagcontroller:** Senior Financial Controller / Sektorcontroller Helse og mestring (controller@example.com)
 2. **Signert av ansvarlig leder:** Kommunalsjef Helse og mestring (5000-sjef-helse@example.com)
 3. **Endelig rammegodkjenning:** Kommunalsjef Helse og mestring

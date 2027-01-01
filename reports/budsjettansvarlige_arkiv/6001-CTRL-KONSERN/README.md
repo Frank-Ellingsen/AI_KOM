@@ -1,5 +1,5 @@
 # 📁 Personlig Rapportarkiv: Sentrale Økonomitjenester / Hub Koordinator
-**Ansvar:** `6001-CTRL-KONSERN` | **Leder:** Frank Ellingsen (Senior Financial Controller & Project Controller)  
+**Ansvar:** `6001-CTRL-KONSERN` | **Leder:** Senior Financial Controller (Senior Financial Controller & Project Controller)  
 **E-post:** controller@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Rådhuset, Torvet 1, Rom 214  
 **Sektor:** Konsern, Helse & Oppvekst | **KOSTRA-funksjon:** 100 Økonomistyring, EPM & AI Hub  
 **Delegeringsfullmakt:** kr 1,000,000  

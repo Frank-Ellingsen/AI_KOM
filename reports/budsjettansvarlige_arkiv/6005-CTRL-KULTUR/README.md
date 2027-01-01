@@ -3,7 +3,7 @@
 **E-post:** controller.kultur@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Gyldenløves gate 23  
 **Sektor:** Kultur, Dialog, Org & Teknologi | **KOSTRA-funksjon:** 130/380/385 Kultur- og IKT-økonomi  
 **Delegeringsfullmakt:** kr 500,000  
-**Sektorcontroller:** Frank Ellingsen (controller@example.com)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

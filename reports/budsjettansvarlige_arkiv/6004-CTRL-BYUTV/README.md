@@ -3,7 +3,7 @@
 **E-post:** controller.byutvikling@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Tangen 8, 3. etasje  
 **Sektor:** By- og stedsutvikling | **KOSTRA-funksjon:** 301/340/345 VAR og Byggesaksøkonomi  
 **Delegeringsfullmakt:** kr 500,000  
-**Sektorcontroller:** Frank Ellingsen (controller@example.com)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

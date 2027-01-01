@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Sentrale Økonomitjenester / Hub Koordinator (Ansvar 6001-CTRL-KONSERN)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Frank Ellingsen (Senior Financial Controller & Project Controller)
+* **Budsjettansvarlig:** Senior Financial Controller (Senior Financial Controller & Project Controller)
 * **Sektor / Paraply:** Totalrammeparaplyen Kristiansand
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 653,094 (Budsjett - Actuals)
@@ -19,5 +19,5 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 653,094 YTD. I he
 
 ## 4. Godkjenningsflyt
 1. **Attestert av fagcontroller:** Økonomidirektør (6000-dir-okonomi@example.com)
-2. **Signert av ansvarlig leder:** Frank Ellingsen (controller@example.com)
+2. **Signert av ansvarlig leder:** Senior Financial Controller (controller@example.com)
 3. **Endelig rammegodkjenning:** Kommunedirektør

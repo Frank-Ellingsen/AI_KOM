@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Digital Innovasjon & AI-Lab
-**Ansvar:** `1120-ENH-506` | **Leder:** Frank Ellingsen (Fagansvarlig AI & Innovasjon)  
+**Ansvar:** `1120-ENH-506` | **Leder:** Senior Financial Controller (Fagansvarlig AI & Innovasjon)  
 **E-post:** controller@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Kvartal 35, Tollbodgata 22, 4611 Kristiansand  
 **Sektor:** Organisasjon og teknologi | **KOSTRA-funksjon:** Funksjon 120  
 **Delegeringsfullmakt:** kr 2,000,000  
-**Sektorcontroller:** Frank Ellingsen (controller@example.com)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

@@ -3,7 +3,7 @@
 **E-post:** controller.oppvekst@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Kvartal 35, 4. etasje  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** 202/211 Skole- og barnehageøkonomi  
 **Delegeringsfullmakt:** kr 500,000  
-**Sektorcontroller:** Frank Ellingsen (controller@example.com)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

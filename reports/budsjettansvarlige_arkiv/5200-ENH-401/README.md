@@ -3,7 +3,7 @@
 **E-post:** 5200-enh-401@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Straisveien 112, 4618 Kristiansand (Torridal)  
 **Sektor:** Helse og mestring | **KOSTRA-funksjon:** Funksjon 254  
 **Delegeringsfullmakt:** kr 2,000,000  
-**Sektorcontroller:** Frank Ellingsen (controller@example.com)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

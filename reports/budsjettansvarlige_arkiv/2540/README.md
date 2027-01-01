@@ -3,7 +3,7 @@
 **E-post:** 5220-enh-403@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Skibåsen 12, 4636 Kristiansand  
 **Sektor:** Helse og mestring | **KOSTRA-funksjon:** 254 Heldøgns omsorgsbolig  
 **Delegeringsfullmakt:** kr 2,000,000  
-**Sektorcontroller:** Frank Ellingsen / Sektorcontroller Helse og mestring (controller@example.com)  
+**Sektorcontroller:** Senior Financial Controller / Sektorcontroller Helse og mestring (controller@example.com)  
 
 ---
 

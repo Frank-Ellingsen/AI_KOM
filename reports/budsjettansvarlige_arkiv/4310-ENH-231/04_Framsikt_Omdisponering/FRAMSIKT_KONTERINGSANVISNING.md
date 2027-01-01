@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 5,170,329 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen (controller@example.com)
+1. **Attestert av fagcontroller:** Senior Financial Controller (controller@example.com)
 2. **Signert av ansvarlig leder:** Barnevernsleder (4310-enh-231@example.com)
 3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kommunalsjef Oppvekst og utdanning)

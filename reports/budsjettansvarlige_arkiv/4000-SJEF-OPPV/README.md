@@ -3,7 +3,7 @@
 **E-post:** 4000-sjef-oppv@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 201, 202, 211  
 **Delegeringsfullmakt:** kr 25,000,000  
-**Sektorcontroller:** Frank Ellingsen / Sektorcontroller Oppvekst og utdanning (controller@example.com)  
+**Sektorcontroller:** Senior Financial Controller / Sektorcontroller Oppvekst og utdanning (controller@example.com)  
 
 ---
 

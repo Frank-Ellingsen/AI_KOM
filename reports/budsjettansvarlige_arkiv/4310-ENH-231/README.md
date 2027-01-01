@@ -3,7 +3,7 @@
 **E-post:** 4310-enh-231@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Torridalsveien 18, 4630 Kristiansand  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 244 (Barnevern), Funksjon 251 (Tiltak i hjemmet)  
 **Delegeringsfullmakt:** kr 2,500,000  
-**Sektorcontroller:** Frank Ellingsen (controller@example.com)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 
