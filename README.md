@@ -1,6 +1,6 @@
 # 🏛️ Kristiansand Kommune — AI Project Controller Hub & Guardrails
 
-> **Independent portfolio build.** Not commissioned by, affiliated with or endorsed by Kristiansand kommune. Figures are for demonstration only. Part of the [data_frank portfolio](https://frank-ellingsen.github.io/datafrank.github.io/).
+> **Independent portfolio build.** Not commissioned by, affiliated with or endorsed by Kristiansand kommune. Figures are for demonstration only. Part of the [data_frank portfolio](https://frank-ellingsen.github.io/).
 
 **Lokal, skjermet og etterrettelig AI- og EPM-plattform for Prosjektcontrolling, Budsjettstyring og Kommunal Virksomhetsstyring**
 
