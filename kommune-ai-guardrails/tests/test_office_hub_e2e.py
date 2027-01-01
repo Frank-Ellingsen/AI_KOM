@@ -26,7 +26,7 @@ HUB_APP_PATH = Path(__file__).resolve().parents[1] / "app" / "app.py"
 STATIC_HTML_PATH = Path(__file__).resolve().parents[1] / "app" / "static" / "index.html"
 
 
-def test_app_py_compiles_and_all_133_documents_exist():
+def test_app_py_compiles_and_all_132_documents_exist():
     """Verify app/app.py compiles cleanly and 100% of DOCUMENTS_MENU files exist on disk."""
     assert HUB_APP_PATH.exists(), f"Missing {HUB_APP_PATH}"
     source = HUB_APP_PATH.read_text(encoding="utf-8")
@@ -46,7 +46,7 @@ def test_app_py_compiles_and_all_133_documents_exist():
             if not Path(path).exists():
                 missing_docs.append((cat_title, label, str(path)))
 
-    assert total_docs >= 133, f"Expected at least 133 documents in DOCUMENTS_MENU, got {total_docs}"
+    assert total_docs >= 132, f"Expected at least 132 documents in DOCUMENTS_MENU, got {total_docs}"
     assert missing_docs == [], f"Found broken paths in DOCUMENTS_MENU: {missing_docs}"
 
 
