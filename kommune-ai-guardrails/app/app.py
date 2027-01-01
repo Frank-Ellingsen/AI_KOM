@@ -483,7 +483,6 @@ DOCUMENTS_MENU = {
         ("Økonomireglement for Kristiansand (PDF)", WORKSPACE_ROOT / "docs" / "references" / "okonomireglement-for-kristiansand-kommune.pdf", "Gjeldende økonomireglement og fullmaktsstruktur"),
         ("Nøkkeltall Kristiansand Kommune (PDF)", WORKSPACE_ROOT / "docs" / "references" / "Nøkkeltall _Kristiansand_Kommune.pdf", "Offisiell samling over kommunens nøkkeltall"),
         ("Operationalizing GenAI in Kristiansand (PDF)", WORKSPACE_ROOT / "docs" / "references" / "Operationalizing_GenAI_in_Kristiansand.pdf", "Strategisk rapport for GenAI i forvaltningen"),
-        ("Rådgiver Økonomistyring Kravprofil (PDF)", WORKSPACE_ROOT / "docs" / "references" / "Rådgiver økonomistyring Kristiansand Kommune - arbeidsplassen.no.pdf", "Kompetansekrav og ansvarsområder")
     ],
     "📈 Power BI Modeller, DAX & TMDL (powerbi/)": [
         ("Komplett DAX Måltallsbibliotek (DAX)", WORKSPACE_ROOT / "powerbi" / "02_DAX_Measures_Library.dax", "Over 50 formelle DAX-mål for kommunal økonomistyring"),
