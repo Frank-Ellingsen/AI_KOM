@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Virksomhetsstyring, Analyse & EPM (Ansvar 6500-ENH-604)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Frank Ellingsen (Senior Financial Controller)
+* **Budsjettansvarlig:** Senior Financial Controller
 * **Sektor / Paraply:** Konsern- og finansparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 1,850,433 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 1,850,433 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen (controller@example.com)
-2. **Signert av ansvarlig leder:** Frank Ellingsen (controller@example.com)
+1. **Attestert av fagcontroller:** Senior Financial Controller (controller@example.com)
+2. **Signert av ansvarlig leder:** Senior Financial Controller (controller@example.com)
 3. **Endelig rammegodkjenning:** Økonomidirektør

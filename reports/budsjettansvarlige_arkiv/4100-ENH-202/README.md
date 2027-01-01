@@ -3,7 +3,7 @@
 **E-post:** 4100-enh-202@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Marviksveien 90, 4632 Kristiansand (Lund)  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 202 (Grunnskole), Funksjon 215 (SFO)  
 **Delegeringsfullmakt:** kr 2,000,000  
-**Sektorcontroller:** Frank Ellingsen (controller@example.com)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

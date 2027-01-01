@@ -3,7 +3,7 @@
 **E-post:** 3100-enh-302@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Marviksveien 120, 4632 Kristiansand  
 **Sektor:** By- og stedsutvikling | **KOSTRA-funksjon:** Funksjon 340, 345 (Selvkost Vann & Avløp)  
 **Delegeringsfullmakt:** kr 3,000,000  
-**Sektorcontroller:** Frank Ellingsen (controller@example.com)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

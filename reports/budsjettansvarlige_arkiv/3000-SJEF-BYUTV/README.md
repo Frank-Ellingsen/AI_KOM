@@ -3,7 +3,7 @@
 **E-post:** 3000-sjef-byutv@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
 **Sektor:** By- og stedsutvikling | **KOSTRA-funksjon:** Funksjon 301, 312, 340  
 **Delegeringsfullmakt:** kr 20,000,000  
-**Sektorcontroller:** Frank Ellingsen / Sektorcontroller Byutvikling (controller@example.com)  
+**Sektorcontroller:** Senior Financial Controller / Sektorcontroller Byutvikling (controller@example.com)  
 
 ---
 

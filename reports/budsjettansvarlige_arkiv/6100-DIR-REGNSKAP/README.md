@@ -3,7 +3,7 @@
 **E-post:** 6100-dir-regnskap@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Rådhuset, Rådhusgata 18, 4611 Kristiansand  
 **Sektor:** Økonomi og virksomhetsstyring | **KOSTRA-funksjon:** Funksjon 130 (Økonomisk rådgivning og regnskap)  
 **Delegeringsfullmakt:** kr 10,000,000  
-**Sektorcontroller:** Frank Ellingsen (controller@example.com)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

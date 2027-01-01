@@ -1,6 +1,6 @@
 # 📊 Power BI & Excel Data Model & DAX Guide
 
-**Målgruppe:** Frank Ellingsen, Financial Controller & Project Controller  
+**Målgruppe:** Senior Financial Controller, Financial Controller & Project Controller  
 **Kildekatalog:** [`C:\Users\frank\Desktop\AI_KOM\erp_data\parquet_exports`](file:///C:/Users/frank/Desktop/AI_KOM/erp_data/parquet_exports)  
 **Standarder:** Power BI Star Schema Best Practice | DAX Pattern Standard | FAST Standard
 

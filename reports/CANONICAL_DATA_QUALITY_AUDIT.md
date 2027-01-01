@@ -1,5 +1,5 @@
 # 🏛️ Kristiansand Kommune — Master Data Quality & Canonical Model Audit
-> **Kjørt dato:** 2026-10-18T17:05:19.985382 | **Ansvarlig:** Frank Ellingsen (Senior Financial & Project Controller)
+> **Kjørt dato:** 2026-10-18T17:05:19.985382 | **Ansvarlig:** Senior Financial Controller (Senior Financial & Project Controller)
 > **Revisjonsstatus:** 🟢 100 % BESTÅTT (6/6 test-suiter godkjent)
 > **Kilde-database (SSOT):** `kommune_golden_record.db`
 
@@ -74,6 +74,6 @@ Samtlige tabeller, dimensjoner og faktatabeller tilfredsstiller:
 - **Lovpålagte prinsipper**: Fullt samsvar med Kommuneloven § 14-5 (budsjettbalanse) og § 14-6 (bruttoprinsippet).
 
 **Attestert av:**
-*Frank Ellingsen*
+*Senior Financial Controller*
 Senior Financial Controller & Project Controller
 Kristiansand Kommune

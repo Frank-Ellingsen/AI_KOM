@@ -3,7 +3,7 @@
 **E-post:** 1000-sjef-orgtek@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
 **Sektor:** Organisasjon og teknologi | **KOSTRA-funksjon:** Funksjon 120, 180  
 **Delegeringsfullmakt:** kr 15,000,000  
-**Sektorcontroller:** Frank Ellingsen (controller@example.com)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

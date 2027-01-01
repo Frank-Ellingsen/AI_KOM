@@ -18,6 +18,6 @@ Enheten har et negativt avvik (merforbruk/underskudd) på kr -602,308 YTD. Etter
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen / Sektorcontroller Helse og mestring (controller@example.com)
+1. **Attestert av fagcontroller:** Senior Financial Controller / Sektorcontroller Helse og mestring (controller@example.com)
 2. **Signert av ansvarlig leder:** Enhetsleder Bo & Miljø (5220-enh-403@example.com)
 3. **Endelig rammegodkjenning:** Kommunalsjef Helse og mestring

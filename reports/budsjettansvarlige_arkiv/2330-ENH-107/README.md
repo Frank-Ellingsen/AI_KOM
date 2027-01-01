@@ -3,7 +3,7 @@
 **E-post:** 2330-enh-107@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Silokaia 2, 4610 Kristiansand (Kunstsilo)  
 **Sektor:** Kultur og innbyggerdialog | **KOSTRA-funksjon:** Funksjon 375 (Museum og galleri)  
 **Delegeringsfullmakt:** kr 1,200,000  
-**Sektorcontroller:** Frank Ellingsen (controller@example.com)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

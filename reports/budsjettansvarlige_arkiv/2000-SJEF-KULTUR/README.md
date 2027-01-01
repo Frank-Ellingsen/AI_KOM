@@ -3,7 +3,7 @@
 **E-post:** 2000-sjef-kultur@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
 **Sektor:** Kultur og innbyggerdialog | **KOSTRA-funksjon:** Funksjon 370, 380, 385  
 **Delegeringsfullmakt:** kr 15,000,000  
-**Sektorcontroller:** Frank Ellingsen / Sektorcontroller Kultur (controller@example.com)  
+**Sektorcontroller:** Senior Financial Controller / Sektorcontroller Kultur (controller@example.com)  
 
 ---
 

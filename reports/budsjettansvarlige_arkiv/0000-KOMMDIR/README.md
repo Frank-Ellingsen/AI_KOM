@@ -3,7 +3,7 @@
 **E-post:** kommunedirektor@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Rådhuset, Rådhusgata 18, 4611 Kristiansand  
 **Sektor:** Konsernledelsen / Bystyret | **KOSTRA-funksjon:** 100 Politisk styring og konsernledelse  
 **Delegeringsfullmakt:** kr 100,000,000  
-**Sektorcontroller:** Frank Ellingsen (controller@example.com)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

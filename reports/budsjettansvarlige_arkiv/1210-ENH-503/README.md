@@ -3,7 +3,7 @@
 **E-post:** 1210-enh-503@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Rådhusgata 18, 4611 Kristiansand  
 **Sektor:** Organisasjon og teknologi | **KOSTRA-funksjon:** Funksjon 180  
 **Delegeringsfullmakt:** kr 1,500,000  
-**Sektorcontroller:** Frank Ellingsen (controller@example.com)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

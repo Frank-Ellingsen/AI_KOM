@@ -51,7 +51,7 @@ BOMILJO;Enhetsleder Bo & Miljø;Enhetsleder Bo og Miljø;HELSE;Kommunal Boenhet 
 6200-ENH-601;Finans- og Gjeldsforvalter;Finans- og Gjeldsforvalter;OKONOMI;Finans- og Gjeldsforvaltning;Oktober;22500000.0;17749796.79;4750203.21;2;2375101.6;🟢 Saldo i balanse (God kontroll);GREEN
 6300-ENH-602;Innkjøpssjef;Innkjøpssjef;OKONOMI;Innkjøp og Offentlige Anskaffelser;Oktober;22500000.0;17749796.79;4750203.21;2;2375101.6;🟢 Saldo i balanse (God kontroll);GREEN
 6400-ENH-603;Lønnsleder;Lønnsleder;OKONOMI;Lønnssentral og Refusjoner;Oktober;22500000.0;17749796.79;4750203.21;2;2375101.6;🟢 Saldo i balanse (God kontroll);GREEN
-6500-ENH-604;Frank Ellingsen;Senior Financial Controller;OKONOMI;Virksomhetsstyring, Analyse & EPM;Oktober;22500000.0;17749796.79;4750203.21;2;2375101.6;🟢 Saldo i balanse (God kontroll);GREEN
+6500-ENH-604;Senior Financial Controller;Senior Financial Controller;OKONOMI;Virksomhetsstyring, Analyse & EPM;Oktober;22500000.0;17749796.79;4750203.21;2;2375101.6;🟢 Saldo i balanse (God kontroll);GREEN
 2020;Rektor / Enhetsleder Lovisenlev Skole;Rektor / Enhetsleder;OPPVEKST;Lovisenlev Skole (Enhet 2020);Oktober;22500000.0;19136582.79;3363417.21;2;1681708.61;🔴 Fare for overtrekk (Merforbruk);RED
 4100-ENH-202;Rektor / Enhetsleder Lovisenlev Skole;Rektor / Enhetsleder Lovisenlev Skole;OPPVEKST;Lovisenlev Skole (Enhet 2020);Oktober;33591000.0;28569642.33;5021357.67;2;2510678.83;🔴 Fare for overtrekk (Merforbruk);RED
 4101-ENH-203;Rektor Vågsbygd Skole;Rektor Vågsbygd Skole;OPPVEKST;Vågsbygd Skole;Oktober;31200000.0;26536061.47;4663938.53;2;2331969.27;🔴 Fare for overtrekk (Merforbruk);RED
@@ -78,7 +78,7 @@ BOMILJO;Enhetsleder Bo & Miljø;Enhetsleder Bo og Miljø;HELSE;Kommunal Boenhet 
 4320-ENH-232;Enhetsleder Forebygging;Enhetsleder Forebygging;OPPVEKST;Forebyggende Helsetjenester Barn & Unge;Oktober;22500000.0;17749796.79;4750203.21;2;2375101.6;🟢 Saldo i balanse (God kontroll);GREEN
 KOMSKOLE;Rektor / Enhetsleder Lovisenlev Skole;Rektor;OPPVEKST;Kommunal Grunnskole (Legacy);Oktober;22500000.0;17749796.79;4750203.21;2;2375101.6;🟢 Saldo i balanse (God kontroll);GREEN
 1110-ENH-501;IKT Driftssjef Brukerstøtte;IKT Driftssjef Brukerstøtte;ORG_TEK;IKT Brukerstøtte & Applikasjonsdrift;Oktober;22500000.0;17749796.79;4750203.21;2;2375101.6;🟢 Saldo i balanse (God kontroll);GREEN
-1120-ENH-506;Frank Ellingsen;Fagansvarlig AI & Innovasjon;ORG_TEK;Digital Innovasjon & AI-Lab;Oktober;22500000.0;17749796.79;4750203.21;2;2375101.6;🟢 Saldo i balanse (God kontroll);GREEN
+1120-ENH-506;Senior Financial Controller;Fagansvarlig AI & Innovasjon;ORG_TEK;Digital Innovasjon & AI-Lab;Oktober;22500000.0;17749796.79;4750203.21;2;2375101.6;🟢 Saldo i balanse (God kontroll);GREEN
 1200-ENH-502;Personalsjef / HR-sjef;Personalsjef / HR-sjef;ORG_TEK;HR og Arbeidsgiverpolitikk;Oktober;22500000.0;17749796.79;4750203.21;2;2375101.6;🟢 Saldo i balanse (God kontroll);GREEN
 1210-ENH-503;Enhetsleder OU;Enhetsleder OU;ORG_TEK;Organisasjonsutvikling og Kompetanse;Oktober;22500000.0;17749796.79;4750203.21;2;2375101.6;🟢 Saldo i balanse (God kontroll);GREEN
 1300-ENH-504;Kommunikasjonssjef;Kommunikasjonssjef;ORG_TEK;Kommunikasjon, Presse og Mediekontakt;Oktober;22500000.0;17749796.79;4750203.21;2;2375101.6;🟢 Saldo i balanse (God kontroll);GREEN

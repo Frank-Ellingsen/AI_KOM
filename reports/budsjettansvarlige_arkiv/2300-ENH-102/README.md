@@ -3,7 +3,7 @@
 **E-post:** 2300-enh-102@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Sjølystveien 2, 4610 Kristiansand (Kilden)  
 **Sektor:** Kultur og innbyggerdialog | **KOSTRA-funksjon:** Funksjon 375 (Kunstformidling og teater/musikk)  
 **Delegeringsfullmakt:** kr 3,000,000  
-**Sektorcontroller:** Frank Ellingsen (controller@example.com)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

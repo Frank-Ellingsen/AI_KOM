@@ -3,7 +3,7 @@
 **E-post:** 5230-enh-404@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Presteheia 29, 4633 Kristiansand (Lund)  
 **Sektor:** Helse og mestring | **KOSTRA-funksjon:** Funksjon 254  
 **Delegeringsfullmakt:** kr 1,500,000  
-**Sektorcontroller:** Frank Ellingsen (controller@example.com)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

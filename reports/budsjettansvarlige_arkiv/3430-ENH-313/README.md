@@ -3,7 +3,7 @@
 **E-post:** 3430-enh-313@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Kirkegata 18, 4612 Kristiansand  
 **Sektor:** By- og stedsutvikling | **KOSTRA-funksjon:** Funksjon 365 (Boligtilskudd og utleieboliger)  
 **Delegeringsfullmakt:** kr 1,500,000  
-**Sektorcontroller:** Frank Ellingsen (controller@example.com)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

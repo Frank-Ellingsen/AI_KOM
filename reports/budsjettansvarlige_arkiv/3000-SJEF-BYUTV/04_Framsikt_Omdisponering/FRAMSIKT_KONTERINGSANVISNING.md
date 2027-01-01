@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 3,999,071 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen / Sektorcontroller Byutvikling (controller@example.com)
+1. **Attestert av fagcontroller:** Senior Financial Controller / Sektorcontroller Byutvikling (controller@example.com)
 2. **Signert av ansvarlig leder:** Kommunalsjef By- og stedsutvikling (3000-sjef-byutv@example.com)
 3. **Endelig rammegodkjenning:** Kommunalsjef By- og stedsutvikling

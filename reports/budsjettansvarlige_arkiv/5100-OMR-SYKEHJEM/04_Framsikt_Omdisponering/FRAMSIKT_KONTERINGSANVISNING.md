@@ -18,6 +18,6 @@ Enheten har et negativt avvik (merforbruk/underskudd) på kr -3,709,159 YTD. Ett
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen (controller@example.com)
+1. **Attestert av fagcontroller:** Senior Financial Controller (controller@example.com)
 2. **Signert av ansvarlig leder:** Områdeleder Institusjon & Døgnpleie (5100-omr-sykehjem@example.com)
 3. **Endelig rammegodkjenning:** Kommunalsjef Helse og mestring
