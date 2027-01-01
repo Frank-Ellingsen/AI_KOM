@@ -25,7 +25,10 @@ jobs:
       run: |
         python -m pip install --upgrade pip
         pip install -r kommune-ai-guardrails/requirements.txt
-        pip install pytest
+        pip install pytest duckdb
+
+    - name: Bygg demodatabasen
+      run: python erp_data/build_golden_record.py
 
     - name: Kjør Stage-Gate og RAG Tester
       run: |
