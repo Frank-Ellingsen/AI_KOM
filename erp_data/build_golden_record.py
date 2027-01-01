@@ -416,9 +416,9 @@ def seed_dimensions(conn: sqlite3.Connection) -> None:
         ansvar_rows
     )
 
-    # Datoer for 2024 og 2025
+    # Datoer for 2024 til 2026
     dato_rows = []
-    for year in [2024, 2025]:
+    for year in [2024, 2025, 2026]:
         for month in range(1, 13):
             d_key = f"{year}-{month:02d}"
             kvartal = f"Q{(month - 1) // 3 + 1}"
@@ -851,6 +851,45 @@ def ingest_powerbi_kostra_datamodell(conn: sqlite3.Connection) -> None:
 
 
 # ==========================================
+# 5B. SIMULERTE ENHETER 2026 (BUDSJETT OG REGNSKAP)
+# ==========================================
+def ingest_simulerte_enheter(conn: sqlite3.Connection) -> None:
+    """Laster simulert budsjett og regnskap for 2026 for enhetene i delegeringskatalogen.
+
+    Mangler filene, stopper byggingen. Ellers blir databasen ufullstendig uten at noen merker det.
+    """
+    kilde = BASE_DIR / "simulerte_enheter"
+    print("📁 Ingesting simulerte enheter 2026...")
+
+    def les(navn: str) -> list[tuple]:
+        fil = kilde / f"{navn}.parquet"
+        if not fil.is_file():
+            raise FileNotFoundError(f"Mangler {fil}. Uten den får bare noen få enheter tall.")
+        return duckdb.sql(f"SELECT * FROM read_parquet('{fil.as_posix()}')").fetchall()
+
+    def nokkel(nr: int, rad: tuple) -> str:
+        return hashlib.sha256(f"SIM|{nr}|{rad}".encode("utf-8")).hexdigest()
+
+    ansvar, budsjett, regnskap = les("ansvar"), les("budsjett_2026"), les("regnskap_2026")
+    cursor = conn.cursor()
+    cursor.executemany("INSERT OR IGNORE INTO Dim_Ansvar VALUES (?, ?, ?, ?)", ansvar)
+    cursor.executemany("""
+    INSERT INTO Fact_Budsjett (
+        budsjett_hash, kilde_system, budsjett_type, aar, funksjon_key,
+        art_key, ansvar_key, dato_key, budsjett_belop, er_akkumulert_ytd
+    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+    """, [(nokkel(i, r), *r) for i, r in enumerate(budsjett)])
+    cursor.executemany("""
+    INSERT INTO Fact_Regnskap (
+        transaksjon_hash, kilde_system, kontoklasse_id, funksjon_key,
+        art_key, ansvar_key, dato_key, belop, er_akkumulert_ytd
+    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)
+    """, [(nokkel(i, r), *r) for i, r in enumerate(regnskap)])
+    conn.commit()
+    print(f"  ✓ {len(ansvar)} enheter, {len(budsjett)} budsjettposter og {len(regnskap)} regnskapsposter.")
+
+
+# ==========================================
 # 6. REVISJONSSPOR & AUDIT TRAIL (STAGE-GATE PORT 9)
 # ==========================================
 def seed_audit_trail(conn: sqlite3.Connection) -> None:
@@ -1054,6 +1093,7 @@ def main() -> None:
         ingest_bomiljo(conn)
         ingest_komskole(conn)
         ingest_powerbi_kostra_datamodell(conn)
+        ingest_simulerte_enheter(conn)
         seed_audit_trail(conn)
         verify_golden_record(conn)
     finally:
