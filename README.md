@@ -235,6 +235,8 @@ I samsvar med Kristiansand kommunes økonomiplan og gjeldende budsjettpraksis er
 
 ## 💾 Data Lake & Golden Record (`erp_data/`)
 
+**Bygg databasen først:** `python erp_data/build_golden_record.py` (krever `duckdb`, `pandas` og `numpy`). Databasen i repoet har bare tall for 11 enheter. Byggingen legger til de simulerte 2026-tallene for de andre enhetene fra `erp_data/simulerte_enheter/`.
+
 * **`kommune_golden_record.db`**: SQLite Star Schema med `Fact_Regnskap`, `Fact_Budsjett`, `Dim_Funksjon`, `Dim_Art`, `Dim_Ansvar`, `Dim_Budsjettansvarlige` og `Audit_AI_Actions`.
 * **Delegeringskatalog 2026:** [`budsjettansvarlige_register.json`](./erp_data/budsjettansvarlige_register.json) og [`.csv`](./erp_data/budsjettansvarlige_register.csv) dekker **81 enheter** fordelt på 6 virksomhetsområder (Oppvekst, Helse og mestring, By- og stedsutvikling, Kultur og innbyggerdialog, Økonomi og eierskap, Organisasjon).
 * **Delegeringshåndbok:** [`bruker-guides/BUDSJETTANSVARLIGE_OG_DELEGERINGSKATALOG_2026.md`](./bruker-guides/BUDSJETTANSVARLIGE_OG_DELEGERINGSKATALOG_2026.md) gir full oversikt over anvisningsmyndighet, fullmaktsgrenser og kontaktflate.
