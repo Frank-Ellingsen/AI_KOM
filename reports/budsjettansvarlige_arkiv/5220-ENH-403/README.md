@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Bo- og Miljøtjenester Sørlandsparken (Enhet 2540)
-**Ansvar:** `5220-ENH-403` | **Leder:** Christian Holte (Enhetsleder Bo & Miljø)  
-**E-post:** christian.holte@kristiansand.kommune.no | **Telefon:** +47 38 00 75 40 | **Kontorsted:** Barstølveien 32, 4636 Kristiansand (Sørlandsparken)  
+**Ansvar:** `5220-ENH-403` | **Leder:** Enhetsleder Bo & Miljø  
+**E-post:** 5220-enh-403@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Barstølveien 32, 4636 Kristiansand (Sørlandsparken)  
 **Sektor:** Helse og mestring | **KOSTRA-funksjon:** Funksjon 253 (Brukerstyrt personlig assistanse & bolig)  
 **Delegeringsfullmakt:** kr 1,800,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

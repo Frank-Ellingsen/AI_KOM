@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Barnehageavdelingen (54 barnehager) (Ansvar 4200-OMR-BHG)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Anne Lise Tønnessen (Barnehagesjef)
+* **Budsjettansvarlig:** Barnehagesjef
 * **Sektor / Paraply:** Oppvekst-paraplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 14,584,848 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 14,584,848 YTD. I
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Anne Lise Tønnessen (anne.lise.tonnessen@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kristin Eidet Robstad)
+1. **Attestert av fagcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)
+2. **Signert av ansvarlig leder:** Barnehagesjef (4200-omr-bhg@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kommunalsjef Oppvekst og utdanning)

@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Døgnomsorg og Sykehjem
-**Ansvar:** `5100-OMR-SYKEHJEM` | **Leder:** Mette Syvertsen (Områdeleder Institusjon & Døgnpleie)  
-**E-post:** mette.syvertsen@kristiansand.kommune.no | **Telefon:** +47 38 00 71 20 | **Kontorsted:** Kvartal 35, Tollbodgata 22, 4611 Kristiansand  
+**Ansvar:** `5100-OMR-SYKEHJEM` | **Leder:** Områdeleder Institusjon & Døgnpleie  
+**E-post:** 5100-omr-sykehjem@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Kvartal 35, Tollbodgata 22, 4611 Kristiansand  
 **Sektor:** Helse og mestring | **KOSTRA-funksjon:** Funksjon 254 (Sykehjem & institusjon)  
 **Delegeringsfullmakt:** kr 10,000,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

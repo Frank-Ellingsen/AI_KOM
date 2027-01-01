@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Lovisenlev Skole — Småtrinnet (Ansvar 4104-SEK-INSP)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Bjarne Wiig (Inspektør 1.–4. trinn)
+* **Budsjettansvarlig:** Inspektør 1.–4. trinn
 * **Sektor / Paraply:** Oppvekst-paraplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr -43,258 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et negativt avvik (merforbruk/underskudd) på kr -43,258 YTD. Etter 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Bjarne Wiig (bjarne.wiig@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kristin Eidet Robstad)
+1. **Attestert av fagcontroller:** Senior Financial Controller (controller@example.com)
+2. **Signert av ansvarlig leder:** Inspektør 1.–4. trinn (inspektor@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kommunalsjef Oppvekst og utdanning)

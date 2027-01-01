@@ -137,7 +137,7 @@ def main():
             clean_note = mask_pii(note)
             
             if st.button("✅ Signer og generer SHA-256 Revisorstempel"):
-                seal = generate_sha256_seal("controller@kristiansand.kommune.no", unit_row["Enhet_Navn"], rec, "APPROVED")
+                seal = generate_sha256_seal("controller@example.com", unit_row["Enhet_Navn"], rec, "APPROVED")
                 st.success("Revisorstempel opprettet!")
                 st.json(seal)
 

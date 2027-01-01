@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Byplan og Samfunnsutvikling (Ansvar 3210-ENH-303)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Tor-Inge Hjemdal (Enhetsleder Byplan)
+* **Budsjettansvarlig:** Enhetsleder Byplan
 * **Sektor / Paraply:** Byutviklingsparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 2,285,830 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 2,285,830 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Knut Arnesen (okonomi.controller@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Tor-Inge Hjemdal (tor.inge.hjemdal@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef By- og stedsutvikling (Ragnar Evensen)
+1. **Attestert av fagcontroller:** Sektorcontroller Byutvikling (okonomi.controller@example.com)
+2. **Signert av ansvarlig leder:** Enhetsleder Byplan (3210-enh-303@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef By- og stedsutvikling

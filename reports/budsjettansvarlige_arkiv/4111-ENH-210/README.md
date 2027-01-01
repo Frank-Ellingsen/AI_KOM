@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Wilds Minne Skole
-**Ansvar:** `4111-ENH-210` | **Leder:** Inger Lise Olsen (Rektor Wilds Minne Skole)  
-**E-post:** inger.lise.olsen@kristiansand.kommune.no | **Telefon:** +47 38 00 51 00 | **Kontorsted:** Marviksveien 5, 4631 Kristiansand (Lund)  
+**Ansvar:** `4111-ENH-210` | **Leder:** Rektor Wilds Minne Skole  
+**E-post:** 4111-enh-210@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Marviksveien 5, 4631 Kristiansand (Lund)  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 202  
 **Delegeringsfullmakt:** kr 1,700,000  
-**Sektorcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)  
 
 ---
 

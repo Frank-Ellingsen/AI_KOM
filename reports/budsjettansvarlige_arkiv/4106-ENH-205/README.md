@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Havlimyra Ungdomsskole
-**Ansvar:** `4106-ENH-205` | **Leder:** Jorunn Tellefsen (Rektor Havlimyra Ungdomsskole)  
-**E-post:** jorunn.tellefsen@kristiansand.kommune.no | **Telefon:** +47 38 00 46 00 | **Kontorsted:** Havlimyra 2, 4634 Kristiansand (Justvik)  
+**Ansvar:** `4106-ENH-205` | **Leder:** Rektor Havlimyra Ungdomsskole  
+**E-post:** 4106-enh-205@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Havlimyra 2, 4634 Kristiansand (Justvik)  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 202  
 **Delegeringsfullmakt:** kr 1,800,000  
-**Sektorcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)  
 
 ---
 

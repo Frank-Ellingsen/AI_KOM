@@ -306,7 +306,7 @@ def test_m10_monthend_staging_and_ingestion():
     # 3. Test saksbehandler push-button trigger & SHA-256 forsegling
     exec_res = execute_m10_ingestion({
         "periode": "2026-M10",
-        "approved_by": "frank.ellingsen@kristiansand.kommune.no",
+        "approved_by": "controller@example.com",
         "role": "Senior_Controller"
     })
     assert exec_res["ok"] is True

@@ -79,7 +79,7 @@ def compute_file_sha256(file_path: Path) -> str:
 class MonthEndOrchestrator:
     """Sentral motor for månedssluttkjøring og flerkanals rapportgenerering."""
 
-    def __init__(self, month: int = 10, year: int = 2026, approved_by: str = "frank.ellingsen@kristiansand.kommune.no"):
+    def __init__(self, month: int = 10, year: int = 2026, approved_by: str = "controller@example.com"):
         self.month = month
         self.year = year
         self.period_str = f"{year}-M{month:02d}"
@@ -435,7 +435,7 @@ def main():
     parser.add_argument("--status", action="store_true", help="Vis status for siste rapportkjøring")
     parser.add_argument("--month", type=int, default=10, help="Månedsnummer (standard: 10)")
     parser.add_argument("--year", type=int, default=2026, help="Årstall (standard: 2026)")
-    parser.add_argument("--approved-by", default="frank.ellingsen@kristiansand.kommune.no", help="Godkjennende saksbehandler")
+    parser.add_argument("--approved-by", default="controller@example.com", help="Godkjennende saksbehandler")
     parser.add_argument("--json", action="store_true", help="Formatér respons som JSON")
 
     args = parser.parse_args()

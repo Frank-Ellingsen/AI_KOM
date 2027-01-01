@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Sentrum Barnehage
-**Ansvar:** `4212-ENH-221` | **Leder:** Kari Tønnessen (Styrer Sentrum Barnehage)  
-**E-post:** kari.tonnessen@kristiansand.kommune.no | **Telefon:** +47 38 00 64 00 | **Kontorsted:** Gyldenløves gate 64, 4614 Kristiansand  
+**Ansvar:** `4212-ENH-221` | **Leder:** Styrer Sentrum Barnehage  
+**E-post:** 4212-enh-221@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Gyldenløves gate 64, 4614 Kristiansand  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 201  
 **Delegeringsfullmakt:** kr 1,200,000  
-**Sektorcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)  
 
 ---
 

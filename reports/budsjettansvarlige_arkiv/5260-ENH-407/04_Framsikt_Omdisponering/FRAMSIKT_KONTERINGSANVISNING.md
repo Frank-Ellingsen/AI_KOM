@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Ternevig Omsorgssenter (Ansvar 5260-ENH-407)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Gunnar Berg (Enhetsleder Ternevig Omsorgssenter)
+* **Budsjettansvarlig:** Enhetsleder Ternevig Omsorgssenter
 * **Sektor / Paraply:** Helse- og mestringsparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 4,027,414 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 4,027,414 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Gunnar Berg (gunnar.berg@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Helse og mestring (Brede Skeie)
+1. **Attestert av fagcontroller:** Senior Financial Controller (controller@example.com)
+2. **Signert av ansvarlig leder:** Enhetsleder Ternevig Omsorgssenter (5260-enh-407@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Helse og mestring

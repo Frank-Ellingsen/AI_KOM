@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Lovisenlev Skole — Skolefritidsordning (Ansvar 4103-SEK-SFO)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Cathrine Solberg (Avdelingsleder SFO Lovisenlev)
+* **Budsjettansvarlig:** Avdelingsleder SFO (Avdelingsleder SFO Lovisenlev)
 * **Sektor / Paraply:** Oppvekst-paraplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr -43,258 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et negativt avvik (merforbruk/underskudd) på kr -43,258 YTD. Etter 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Erik Halvorsen (erik.halvorsen@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Cathrine Solberg (cathrine.solberg@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kristin Eidet Robstad)
+1. **Attestert av fagcontroller:** Sektorcontroller Oppvekst og utdanning (controller.oppvekst@example.com)
+2. **Signert av ansvarlig leder:** Avdelingsleder SFO (avdelingsleder.sfo@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kommunalsjef Oppvekst og utdanning)

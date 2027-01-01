@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Strai Sykehjem & Omsorgsboliger
-**Ansvar:** `5200-ENH-401` | **Leder:** Solveig Grimstad (Enhetsleder Strai Sykehjem)  
-**E-post:** solveig.grimstad@kristiansand.kommune.no | **Telefon:** +47 38 06 41 00 | **Kontorsted:** Straisveien 112, 4618 Kristiansand (Torridal)  
+**Ansvar:** `5200-ENH-401` | **Leder:** Enhetsleder Strai Sykehjem  
+**E-post:** 5200-enh-401@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Straisveien 112, 4618 Kristiansand (Torridal)  
 **Sektor:** Helse og mestring | **KOSTRA-funksjon:** Funksjon 254  
 **Delegeringsfullmakt:** kr 2,000,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

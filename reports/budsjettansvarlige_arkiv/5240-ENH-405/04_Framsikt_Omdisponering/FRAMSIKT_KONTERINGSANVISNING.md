@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Valhalla Omsorgssenter (Ansvar 5240-ENH-405)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Inger Marie Løvland (Enhetsleder Valhalla Omsorgssenter)
+* **Budsjettansvarlig:** Enhetsleder Valhalla Omsorgssenter
 * **Sektor / Paraply:** Helse- og mestringsparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 4,789,357 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 4,789,357 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Marianne Tellefsen (okonomi.controller@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Inger Marie Løvland (inger.marie.lovland@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Helse og mestring (Brede Skeie)
+1. **Attestert av fagcontroller:** Sektorcontroller Helse og mestring (okonomi.controller@example.com)
+2. **Signert av ansvarlig leder:** Enhetsleder Valhalla Omsorgssenter (5240-enh-405@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Helse og mestring

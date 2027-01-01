@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Hånes Skole
-**Ansvar:** `4114-ENH-214` | **Leder:** Rune Simonsen (Rektor Hånes Skole)  
-**E-post:** rune.simonsen@kristiansand.kommune.no | **Telefon:** +47 38 00 54 00 | **Kontorsted:** Hånestangen 35, 4635 Kristiansand  
+**Ansvar:** `4114-ENH-214` | **Leder:** Rektor Hånes Skole  
+**E-post:** 4114-enh-214@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Hånestangen 35, 4635 Kristiansand  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 202  
 **Delegeringsfullmakt:** kr 1,600,000  
-**Sektorcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)  
 
 ---
 

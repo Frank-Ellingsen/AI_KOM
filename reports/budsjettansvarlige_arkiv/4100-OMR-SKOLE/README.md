@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Grunnskoleavdelingen (28 skoler)
-**Ansvar:** `4100-OMR-SKOLE` | **Leder:** Svein Tore Kvernes (Skolesjef Grunnskole)  
-**E-post:** svein.tore.kvernes@kristiansand.kommune.no | **Telefon:** +47 38 00 72 20 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
+**Ansvar:** `4100-OMR-SKOLE` | **Leder:** Skolesjef Grunnskole  
+**E-post:** 4100-omr-skole@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 202, 215  
 **Delegeringsfullmakt:** kr 10,000,000  
-**Sektorcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)  
 
 ---
 

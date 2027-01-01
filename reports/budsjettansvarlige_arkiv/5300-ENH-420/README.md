@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Kristiansand Legevakt & Akuttjeneste
-**Ansvar:** `5300-ENH-420` | **Leder:** Dr. Jan Erik Nilsen (Legevaktsjef / Enhetsleder)  
-**E-post:** jan.erik.nilsen@kristiansand.kommune.no | **Telefon:** +47 38 70 00 00 | **Kontorsted:** Egsveien 102, 4615 Kristiansand (SSHF-samlokalisering)  
+**Ansvar:** `5300-ENH-420` | **Leder:** Legevaktsjef / Enhetsleder  
+**E-post:** 5300-enh-420@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Egsveien 102, 4615 Kristiansand (SSHF-samlokalisering)  
 **Sektor:** Helse og mestring | **KOSTRA-funksjon:** Funksjon 241 (Legevakt & øyeblikkelig hjelp)  
 **Delegeringsfullmakt:** kr 2,000,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

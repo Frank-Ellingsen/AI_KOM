@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Eiendomsforvaltning & Drift
-**Ansvar:** `3400-ENH-310` | **Leder:** Kari Anne Krog (Enhetsleder Eiendom)  
-**E-post:** kari.anne.krog@kristiansand.kommune.no | **Telefon:** +47 38 00 73 85 | **Kontorsted:** Vesterveien 15, 4613 Kristiansand  
+**Ansvar:** `3400-ENH-310` | **Leder:** Enhetsleder Eiendom  
+**E-post:** 3400-enh-310@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Vesterveien 15, 4613 Kristiansand  
 **Sektor:** By- og stedsutvikling | **KOSTRA-funksjon:** Funksjon 180 (Kommunale formålsbygg)  
 **Delegeringsfullmakt:** kr 2,500,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

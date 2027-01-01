@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Songdalstunet Omsorgssenter
-**Ansvar:** `5270-ENH-408` | **Leder:** Astrid Tangen (Enhetsleder Songdalstunet)  
-**E-post:** astrid.tangen@kristiansand.kommune.no | **Telefon:** +47 38 18 51 00 | **Kontorsted:** Songdalsvegen 48, 4645 Nodeland  
+**Ansvar:** `5270-ENH-408` | **Leder:** Enhetsleder Songdalstunet  
+**E-post:** 5270-enh-408@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Songdalsvegen 48, 4645 Nodeland  
 **Sektor:** Helse og mestring | **KOSTRA-funksjon:** Funksjon 254  
 **Delegeringsfullmakt:** kr 1,600,000  
-**Sektorcontroller:** Marianne Tellefsen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Helse og mestring (okonomi.controller@example.com)  
 
 ---
 

@@ -87,7 +87,7 @@ def check_status() -> dict:
         "last_action": last_action
     }
 
-def execute_ingestion(approved_by: str = "frank.ellingsen@kristiansand.kommune.no", role: str = "Senior_Controller") -> dict:
+def execute_ingestion(approved_by: str = "controller@example.com", role: str = "Senior_Controller") -> dict:
     csv_file = get_csv_file()
     if not csv_file.exists():
         raise FileNotFoundError(f"Staging CSV ble ikke funnet: {csv_file}")
@@ -141,7 +141,7 @@ def main():
     parser = argparse.ArgumentParser(description="Kristiansand Kommune — M10 Month-End Ingestion Runner")
     parser.add_argument("--status", action="store_true", help="Vis status for M10 Staging Queue")
     parser.add_argument("--execute", action="store_true", help="Utfør manuell 'PUSH BUTTON' innlesing av M10")
-    parser.add_argument("--approved-by", default="frank.ellingsen@kristiansand.kommune.no", help="E-post for godkjennende kontroller")
+    parser.add_argument("--approved-by", default="controller@example.com", help="E-post for godkjennende kontroller")
     parser.add_argument("--role", default="Senior_Controller", help="Rolle for kontroller")
     parser.add_argument("--json", action="store_true", help="Skriv ut resultat som JSON")
 

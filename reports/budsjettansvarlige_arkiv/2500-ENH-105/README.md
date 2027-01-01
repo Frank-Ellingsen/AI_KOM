@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Idrettsetaten og Friluftsliv
-**Ansvar:** `2500-ENH-105` | **Leder:** Øystein Glad (Idrettssjef)  
-**E-post:** oystein.glad@kristiansand.kommune.no | **Telefon:** +47 38 00 74 60 | **Kontorsted:** Kongsgård Allé 33, 4631 Kristiansand  
+**Ansvar:** `2500-ENH-105` | **Leder:** Idrettssjef  
+**E-post:** 2500-enh-105@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Kongsgård Allé 33, 4631 Kristiansand  
 **Sektor:** Kultur og innbyggerdialog | **KOSTRA-funksjon:** Funksjon 380 (Idrettsanlegg og friluftsliv)  
 **Delegeringsfullmakt:** kr 2,000,000  
-**Sektorcontroller:** Silje Nordbø (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Kultur (okonomi.controller@example.com)  
 
 ---
 

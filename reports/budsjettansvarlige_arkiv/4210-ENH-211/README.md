@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Lund Kommunale Barnehage
-**Ansvar:** `4210-ENH-211` | **Leder:** Grete Hovden (Styrer Lund Barnehage)  
-**E-post:** grete.hovden@kristiansand.kommune.no | **Telefon:** +47 38 00 62 00 | **Kontorsted:** Marviksveien 40, 4631 Kristiansand  
+**Ansvar:** `4210-ENH-211` | **Leder:** Styrer Lund Barnehage  
+**E-post:** 4210-enh-211@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Marviksveien 40, 4631 Kristiansand  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 201  
 **Delegeringsfullmakt:** kr 1,200,000  
-**Sektorcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)  
 
 ---
 

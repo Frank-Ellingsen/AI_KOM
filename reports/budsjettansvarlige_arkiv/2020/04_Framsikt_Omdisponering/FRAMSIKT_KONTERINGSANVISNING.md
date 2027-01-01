@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Lovisenlev Skole (Enhet 2020) (Ansvar 2020)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Trond Jensen (Rektor / Enhetsleder)
+* **Budsjettansvarlig:** Rektor / Enhetsleder Lovisenlev Skole (Rektor / Enhetsleder)
 * **Sektor / Paraply:** Oppvekst-paraplyen
 * **Status YTD:** 🟡 Merforbruk (Moderat observasjon)
 * **Beregnet avvik:** kr -187,453 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et negativt avvik (merforbruk/underskudd) på kr -187,453 YTD. Etter
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Trond Jensen (trond.jensen@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kristin Eidet Robstad)
+1. **Attestert av fagcontroller:** Senior Financial Controller (controller@example.com)
+2. **Signert av ansvarlig leder:** Rektor / Enhetsleder Lovisenlev Skole (4100-enh-202@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kommunalsjef Oppvekst og utdanning)

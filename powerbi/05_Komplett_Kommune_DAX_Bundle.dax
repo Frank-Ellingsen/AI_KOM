@@ -169,10 +169,10 @@ RETURN
 //
 // VAR IsControllerAdmin = 
 //     CurrentUser IN { 
-//         "frank.ellingsen@kristiansand.kommune.no", 
-//         "admin@kristiansand.kommune.no",
-//         "camilla.dunsaed@kristiansand.kommune.no",
-//         "terje.fjellvang@kristiansand.kommune.no"
+//         "controller@example.com", 
+//         "admin@example.com",
+//         "kommunedirektor@example.com",
+//         "6000-dir-okonomi@example.com"
 //     }
 //     ||
 //     CALCULATE(

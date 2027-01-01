@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Hjemmetjenesten Vågsbygd
-**Ansvar:** `5210-ENH-402` | **Leder:** Berit Olsen (Enhetsleder Hjemmetjeneste Vågsbygd)  
-**E-post:** berit.olsen@kristiansand.kommune.no | **Telefon:** +47 38 00 61 00 | **Kontorsted:** Kirsten Flagstads vei 30, 4621 Kristiansand  
+**Ansvar:** `5210-ENH-402` | **Leder:** Enhetsleder Hjemmetjeneste Vågsbygd  
+**E-post:** 5210-enh-402@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Kirsten Flagstads vei 30, 4621 Kristiansand  
 **Sektor:** Helse og mestring | **KOSTRA-funksjon:** Funksjon 253  
 **Delegeringsfullmakt:** kr 1,500,000  
-**Sektorcontroller:** Marianne Tellefsen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Helse og mestring (okonomi.controller@example.com)  
 
 ---
 

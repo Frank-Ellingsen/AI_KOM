@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Havn og Maritim Infrastruktur
-**Ansvar:** `3420-ENH-312` | **Leder:** Thomas Gran (Havnesjef)  
-**E-post:** thomas.gran@kristiansand.kommune.no | **Telefon:** +47 38 00 60 00 | **Kontorsted:** Gravane 4, 4610 Kristiansand  
+**Ansvar:** `3420-ENH-312` | **Leder:** Havnesjef  
+**E-post:** 3420-enh-312@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Gravane 4, 4610 Kristiansand  
 **Sektor:** By- og stedsutvikling | **KOSTRA-funksjon:** Funksjon 340 (Kommunehavn)  
 **Delegeringsfullmakt:** kr 1,500,000  
-**Sektorcontroller:** Knut Arnesen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Byutvikling (okonomi.controller@example.com)  
 
 ---
 

@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Kommunedirektørens stab
-**Ansvar:** `0000-KOMMDIR` | **Leder:** Camilla Dunsæd (Kommunedirektør)  
-**E-post:** camilla.dunsaed@kristiansand.kommune.no | **Telefon:** +47 38 00 70 01 | **Kontorsted:** Rådhuset, Rådhusgata 18, 4611 Kristiansand  
+**Ansvar:** `0000-KOMMDIR` | **Leder:** Kommunedirektør  
+**E-post:** kommunedirektor@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Rådhuset, Rådhusgata 18, 4611 Kristiansand  
 **Sektor:** Konsernledelsen / Bystyret | **KOSTRA-funksjon:** 100 Politisk styring og konsernledelse  
 **Delegeringsfullmakt:** kr 100,000,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 
@@ -32,5 +32,5 @@
    - Interaktivt nettleserdashboard for denne enheten
 
 ---
-*Returkanal for avviksnotater:* `bystyret.postmottak@kristiansand.kommune.no / Public 360`  
+*Returkanal for avviksnotater:* `bystyret.postmottak@example.com / Public 360`  
 *Returfrist:* **M+12 virkedag kl. 16:00**

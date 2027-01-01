@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Kommunalsjefens stab Organisasjon og teknologi (Ansvar 1000-SJEF-ORGTEK)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Geir A. Askvik (Kommunalsjef Organisasjon og teknologi)
+* **Budsjettansvarlig:** Kommunalsjef Organisasjon og teknologi
 * **Sektor / Paraply:** Organisasjons- og teknologiparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 2,258,299 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 2,258,299 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Geir A. Askvik (geir.askvik@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Organisasjon og teknologi (Geir A. Askvik)
+1. **Attestert av fagcontroller:** Senior Financial Controller (controller@example.com)
+2. **Signert av ansvarlig leder:** Kommunalsjef Organisasjon og teknologi (1000-sjef-orgtek@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Organisasjon og teknologi

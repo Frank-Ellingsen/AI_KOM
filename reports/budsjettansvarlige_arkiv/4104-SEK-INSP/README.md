@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Lovisenlev Skole — Småtrinnet
-**Ansvar:** `4104-SEK-INSP` | **Leder:** Bjarne Wiig (Inspektør 1.–4. trinn)  
-**E-post:** bjarne.wiig@kristiansand.kommune.no | **Telefon:** +47 38 00 82 13 | **Kontorsted:** Lovisenlev Skole, Administrasjonsfløy  
+**Ansvar:** `4104-SEK-INSP` | **Leder:** Inspektør 1.–4. trinn  
+**E-post:** inspektor@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Lovisenlev Skole, Administrasjonsfløy  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** 202 Undervisning småtrinn  
 **Delegeringsfullmakt:** kr 200,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 
@@ -32,5 +32,5 @@
    - Interaktivt nettleserdashboard for denne enheten
 
 ---
-*Returkanal for avviksnotater:* `trond.jensen@kristiansand.kommune.no (Rektor)`  
+*Returkanal for avviksnotater:* `4100-enh-202@example.com (Rektor)`  
 *Returfrist:* **M+3 virkedag kl. 12:00**

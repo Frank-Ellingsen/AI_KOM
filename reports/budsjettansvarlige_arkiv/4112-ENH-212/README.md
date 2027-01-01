@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Dvergsnes Skole
-**Ansvar:** `4112-ENH-212` | **Leder:** Bjørn Tore Foss (Rektor Dvergsnes Skole)  
-**E-post:** bjorn.tore.foss@kristiansand.kommune.no | **Telefon:** +47 38 00 52 00 | **Kontorsted:** Dvergsnesveien 27, 4639 Kristiansand  
+**Ansvar:** `4112-ENH-212` | **Leder:** Rektor Dvergsnes Skole  
+**E-post:** 4112-enh-212@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Dvergsnesveien 27, 4639 Kristiansand  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 202  
 **Delegeringsfullmakt:** kr 1,800,000  
-**Sektorcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)  
 
 ---
 

@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Ternevig Omsorgssenter
-**Ansvar:** `5260-ENH-407` | **Leder:** Gunnar Berg (Enhetsleder Ternevig Omsorgssenter)  
-**E-post:** gunnar.berg@kristiansand.kommune.no | **Telefon:** +47 38 00 66 00 | **Kontorsted:** Ternevigbakken 12, 4624 Kristiansand (Vågsbygd)  
+**Ansvar:** `5260-ENH-407` | **Leder:** Enhetsleder Ternevig Omsorgssenter  
+**E-post:** 5260-enh-407@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Ternevigbakken 12, 4624 Kristiansand (Vågsbygd)  
 **Sektor:** Helse og mestring | **KOSTRA-funksjon:** Funksjon 254  
 **Delegeringsfullmakt:** kr 1,500,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

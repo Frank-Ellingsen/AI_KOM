@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Pedagogisk-Psykologisk Tjeneste (PPT)
-**Ansvar:** `4300-ENH-230` | **Leder:** Gisle Eikeland (Leder PPT)  
-**E-post:** gisle.eikeland@kristiansand.kommune.no | **Telefon:** +47 38 00 72 80 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
+**Ansvar:** `4300-ENH-230` | **Leder:** Leder PPT  
+**E-post:** 4300-enh-230@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 222 (Spesialpedagogisk hjelp)  
 **Delegeringsfullmakt:** kr 1,500,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

@@ -19,11 +19,11 @@ from utils.audit_logger import AuditLogger
 
 
 def test_pii_scrubbing_fnr_and_phone():
-    raw_prompt = "Attestasjon for saksbehandler Ola Nordmann, FNR 01020312345, tlf 99887766, epost test@kristiansand.kommune.no"
+    raw_prompt = "Attestasjon for saksbehandler Ola Nordmann, FNR 01020312345, tlf 99887766, epost test@example.com"
     clean = sanitize_pii(raw_prompt)
     assert "01020312345" not in clean
     assert "99887766" not in clean
-    assert "test@kristiansand.kommune.no" not in clean
+    assert "test@example.com" not in clean
     assert "[SKJERMET_FNR]" in clean
     assert "[SKJERMET_TLF]" in clean
     assert "[SKJERMET_EPOST]" in clean

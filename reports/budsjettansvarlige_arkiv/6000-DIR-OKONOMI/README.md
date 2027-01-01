@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Sentral Økonomistab & Finansforvaltning
-**Ansvar:** `6000-DIR-OKONOMI` | **Leder:** Terje Fjellvang (Økonomidirektør)  
-**E-post:** terje.fjellvang@kristiansand.kommune.no | **Telefon:** +47 38 00 70 15 | **Kontorsted:** Rådhuset, Rådhusgata 18, 4611 Kristiansand  
+**Ansvar:** `6000-DIR-OKONOMI` | **Leder:** Økonomidirektør  
+**E-post:** 6000-dir-okonomi@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Rådhuset, Rådhusgata 18, 4611 Kristiansand  
 **Sektor:** Økonomi og virksomhetsstyring | **KOSTRA-funksjon:** Funksjon 100, 130  
 **Delegeringsfullmakt:** kr 50,000,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

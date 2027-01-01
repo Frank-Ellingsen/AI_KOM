@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Grunnskoleavdelingen (28 skoler) (Ansvar 4100-OMR-SKOLE)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Svein Tore Kvernes (Skolesjef Grunnskole)
+* **Budsjettansvarlig:** Skolesjef Grunnskole
 * **Sektor / Paraply:** Oppvekst-paraplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 19,760,117 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 19,760,117 YTD. I
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Svein Tore Kvernes (svein.tore.kvernes@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kristin Eidet Robstad)
+1. **Attestert av fagcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)
+2. **Signert av ansvarlig leder:** Skolesjef Grunnskole (4100-omr-skole@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kommunalsjef Oppvekst og utdanning)

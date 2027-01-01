@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: IKT- og Digitaliseringsavdelingen
-**Ansvar:** `1100-DIR-IKT` | **Leder:** Siri Bentsen (IKT- og Digitaliseringsdirektør)  
-**E-post:** siri.bentsen@kristiansand.kommune.no | **Telefon:** +47 38 00 75 20 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
+**Ansvar:** `1100-DIR-IKT` | **Leder:** IKT- og Digitaliseringsdirektør  
+**E-post:** 1100-dir-ikt@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
 **Sektor:** Organisasjon og teknologi | **KOSTRA-funksjon:** Funksjon 120 (Administrasjonslokaler & IKT)  
 **Delegeringsfullmakt:** kr 8,000,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

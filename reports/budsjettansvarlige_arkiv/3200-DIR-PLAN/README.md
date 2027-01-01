@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Plan- og bygningsetaten
-**Ansvar:** `3200-DIR-PLAN` | **Leder:** Einar Jørgensen (Områdeleder Byplan & Byggesak)  
-**E-post:** einar.jorgensen@kristiansand.kommune.no | **Telefon:** +47 38 00 73 30 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
+**Ansvar:** `3200-DIR-PLAN` | **Leder:** Områdeleder Byplan & Byggesak  
+**E-post:** 3200-dir-plan@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
 **Sektor:** By- og stedsutvikling | **KOSTRA-funksjon:** Funksjon 301 (Planlegging), Funksjon 312 (Byggesaksbehandling)  
 **Delegeringsfullmakt:** kr 6,000,000  
-**Sektorcontroller:** Knut Arnesen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Byutvikling (okonomi.controller@example.com)  
 
 ---
 

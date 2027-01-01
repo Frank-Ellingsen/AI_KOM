@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Kommunalsjefens fagstab Oppvekst og utdanning
-**Ansvar:** `4000-SJEF-OPPV` | **Leder:** Kristin Eidet Robstad (Kommunalsjef Oppvekst og utdanning)  
-**E-post:** kristin.eidet.robstad@kristiansand.kommune.no | **Telefon:** +47 38 00 72 10 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
+**Ansvar:** `4000-SJEF-OPPV` | **Leder:** Kommunalsjef Oppvekst og utdanning  
+**E-post:** 4000-sjef-oppv@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 201, 202, 211  
 **Delegeringsfullmakt:** kr 25,000,000  
-**Sektorcontroller:** Frank Ellingsen / Erik Henriksen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller / Sektorcontroller Oppvekst og utdanning (controller@example.com)  
 
 ---
 

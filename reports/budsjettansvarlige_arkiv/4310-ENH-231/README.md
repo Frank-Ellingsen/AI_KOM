@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Barnevernstjenesten Kristiansand
-**Ansvar:** `4310-ENH-231` | **Leder:** Heidi Vimme (Barnevernsleder)  
-**E-post:** heidi.vimme@kristiansand.kommune.no | **Telefon:** +47 38 00 73 50 | **Kontorsted:** Torridalsveien 18, 4630 Kristiansand  
+**Ansvar:** `4310-ENH-231` | **Leder:** Barnevernsleder  
+**E-post:** 4310-enh-231@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Torridalsveien 18, 4630 Kristiansand  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 244 (Barnevern), Funksjon 251 (Tiltak i hjemmet)  
 **Delegeringsfullmakt:** kr 2,500,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

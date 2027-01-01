@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Innbyggertorg og Frivillighetssentraler (Ansvar 2400-ENH-104)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Lars Erik Lørdahl (Enhetsleder Innbyggertorg)
+* **Budsjettansvarlig:** Enhetsleder Innbyggertorg
 * **Sektor / Paraply:** Kultur- og dialogparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 1,360,613 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 1,360,613 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Silje Nordbø (okonomi.controller@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Lars Erik Lørdahl (lars.erik.lordahl@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Kultur og innbyggerdialog (Camilla Jarlsby)
+1. **Attestert av fagcontroller:** Sektorcontroller Kultur (okonomi.controller@example.com)
+2. **Signert av ansvarlig leder:** Enhetsleder Innbyggertorg (2400-enh-104@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Kultur og innbyggerdialog

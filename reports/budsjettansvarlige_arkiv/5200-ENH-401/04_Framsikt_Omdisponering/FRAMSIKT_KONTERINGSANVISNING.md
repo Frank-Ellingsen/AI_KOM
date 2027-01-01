@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Strai Sykehjem & Omsorgsboliger (Ansvar 5200-ENH-401)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Solveig Grimstad (Enhetsleder Strai Sykehjem)
+* **Budsjettansvarlig:** Enhetsleder Strai Sykehjem
 * **Sektor / Paraply:** Helse- og mestringsparaplyen
 * **Status YTD:** 🔴 Merforbruk (Kritisk underskudd)
 * **Beregnet avvik:** kr -1,005,062 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et negativt avvik (merforbruk/underskudd) på kr -1,005,062 YTD. Ett
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Solveig Grimstad (solveig.grimstad@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Helse og mestring (Brede Skeie)
+1. **Attestert av fagcontroller:** Senior Financial Controller (controller@example.com)
+2. **Signert av ansvarlig leder:** Enhetsleder Strai Sykehjem (5200-enh-401@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Helse og mestring

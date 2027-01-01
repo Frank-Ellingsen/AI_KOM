@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Havn og Maritim Infrastruktur (Ansvar 3420-ENH-312)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Thomas Gran (Havnesjef)
+* **Budsjettansvarlig:** Havnesjef
 * **Sektor / Paraply:** Byutviklingsparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 1,523,886 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 1,523,886 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Knut Arnesen (okonomi.controller@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Thomas Gran (thomas.gran@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef By- og stedsutvikling (Ragnar Evensen)
+1. **Attestert av fagcontroller:** Sektorcontroller Byutvikling (okonomi.controller@example.com)
+2. **Signert av ansvarlig leder:** Havnesjef (3420-enh-312@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef By- og stedsutvikling

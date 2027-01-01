@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Boligstiftelsen & Sosiale Boliger
-**Ansvar:** `3430-ENH-313` | **Leder:** Ingrid Solheim (Daglig leder Boligstiftelsen)  
-**E-post:** ingrid.solheim@kristiansand.kommune.no | **Telefon:** +47 38 00 73 99 | **Kontorsted:** Kirkegata 18, 4612 Kristiansand  
+**Ansvar:** `3430-ENH-313` | **Leder:** Daglig leder Boligstiftelsen  
+**E-post:** 3430-enh-313@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Kirkegata 18, 4612 Kristiansand  
 **Sektor:** By- og stedsutvikling | **KOSTRA-funksjon:** Funksjon 365 (Boligtilskudd og utleieboliger)  
 **Delegeringsfullmakt:** kr 1,500,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

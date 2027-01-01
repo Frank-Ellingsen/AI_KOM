@@ -8817,7 +8817,7 @@ Dataene viser at gjeldende driftsrammer overholdes innenfor &plusmn; 2.0 % for 1
                 "NIVA1": {
                     levelTitle: "Nivå 1: Seksjons- / Avdelingsleder (Rektor)",
                     unitName: "Enhet 202: Lovisenlev Skole",
-                    leader: "Trond Jensen (Rektor / Enhetsleder)",
+                    leader: "Rektor / Enhetsleder Lovisenlev Skole (Rektor / Enhetsleder)",
                     advisor: "Frank Ellingsen (Senior Controller & Rådgiver)",
                     cadence: "M10 Månedlig Oppfølgingsmøte (Oktober 2026)",
                     hjemmel: "Kommuneloven § 14-5, Opplæringsloven § 8-2, HTA § 4",
@@ -8864,7 +8864,7 @@ Dataene viser at gjeldende driftsrammer overholdes innenfor &plusmn; 2.0 % for 1
                 "NIVA2": {
                     levelTitle: "Nivå 2: Kommunalsjef",
                     unitName: "Sektor: Oppvekst og Utdanning (28 Skoler & 54 Barnehager)",
-                    leader: "Svein Tore Kvernes (Kommunalsjef Skole og Utdanning)",
+                    leader: "Skolesjef Grunnskole (Kommunalsjef Skole og Utdanning)",
                     advisor: "Frank Ellingsen (Senior Controller & Rådgiver)",
                     cadence: "M10 Sektormøte — Porteføljestyring & Sektoromstilling (Oktober 2026)",
                     hjemmel: "Kommuneloven § 14-5, Barnehageloven § 19, Opplæringsloven kap. 5",
@@ -8909,7 +8909,7 @@ Dataene viser at gjeldende driftsrammer overholdes innenfor &plusmn; 2.0 % for 1
                 "NIVA3": {
                     levelTitle: "Nivå 3: Kommunaldirektør",
                     unitName: "Virksomhetsområde: Oppvekst & Utdanning (Toppledelse)",
-                    leader: "Kristin Eidet Robstad (Kommunaldirektør Oppvekst) / Camilla Dunsæd",
+                    leader: "Kommunalsjef Oppvekst og utdanning (Kommunaldirektør Oppvekst) / Kommunedirektør",
                     advisor: "Frank Ellingsen (Senior Controller & Rådgiver)",
                     cadence: "M10 Toppledermøte — Strategisk Styring & Rammevedtak (Oktober 2026)",
                     hjemmel: "Kommuneloven § 14-5, § 14-6, Forvaltningsloven § 28",
@@ -9041,7 +9041,7 @@ Dataene viser at gjeldende driftsrammer overholdes innenfor &plusmn; 2.0 % for 1
                 "NIVA3": {
                     levelTitle: "Nivå 3: Kommunaldirektør",
                     unitName: "Virksomhetsområde: Helse og Mestring (Toppledelse)",
-                    leader: "Brede Holt (Kommunaldirektør Helse og Mestring) / Camilla Dunsæd",
+                    leader: "Brede Holt (Kommunaldirektør Helse og Mestring) / Kommunedirektør",
                     advisor: "Frank Ellingsen (Senior Controller & Rådgiver)",
                     cadence: "M10 Toppledermøte — Strategisk Styring & Rammevedtak (Oktober 2026)",
                     hjemmel: "Kommuneloven § 14-5, Samhandlingsavtalen § 11-2, Pasient- og brukerrettighetsloven",
@@ -9128,7 +9128,7 @@ Dataene viser at gjeldende driftsrammer overholdes innenfor &plusmn; 2.0 % for 1
                 "NIVA2": {
                     levelTitle: "Nivå 2: Kommunalsjef",
                     unitName: "Sektor: Bymiljø, Samferdsel & VAR",
-                    leader: "Harald Furre (Kommunalsjef Bymiljø)",
+                    leader: "Virksomhetsleder Kilden (Kommunalsjef Bymiljø)",
                     advisor: "Frank Ellingsen (Senior Controller & Rådgiver)",
                     cadence: "M10 Sektormøte — Portefølje & Gebyrkontroll (Oktober 2026)",
                     hjemmel: "Plan- og bygningsloven § 33-1, Selvkostforskriften § 8, Vegloven",
@@ -9169,7 +9169,7 @@ Dataene viser at gjeldende driftsrammer overholdes innenfor &plusmn; 2.0 % for 1
                 "NIVA3": {
                     levelTitle: "Nivå 3: Kommunaldirektør",
                     unitName: "Virksomhetsområde: By- og Stedsutvikling (Toppledelse)",
-                    leader: "Ragnar Evensen (Kommunaldirektør By- og Stedsutvikling) / Camilla Dunsæd",
+                    leader: "Kommunalsjef By- og stedsutvikling (Kommunaldirektør By- og Stedsutvikling) / Kommunedirektør",
                     advisor: "Frank Ellingsen (Senior Controller & Rådgiver)",
                     cadence: "M10 Toppledermøte — Strategisk Styring & KS2 (Oktober 2026)",
                     hjemmel: "Kommuneloven § 14-5, Selvkostforskriften § 8, NS 8407",
@@ -9289,7 +9289,7 @@ Dataene viser at gjeldende driftsrammer overholdes innenfor &plusmn; 2.0 % for 1
                 "NIVA3": {
                     levelTitle: "Nivå 3: Kommunaldirektør",
                     unitName: "Virksomhetsområde: Kultur og Innbyggerdialog (Toppledelse)",
-                    leader: "Camilla Jarlsby (Kommunaldirektør Kultur) / Camilla Dunsæd",
+                    leader: "Kommunalsjef Kultur og innbyggerdialog (Kommunaldirektør Kultur) / Kommunedirektør",
                     advisor: "Frank Ellingsen (Senior Controller & Rådgiver)",
                     cadence: "M10 Toppledermøte — Strategisk Styring (Oktober 2026)",
                     hjemmel: "Kommuneloven § 14-5, Kulturlova",
@@ -9407,7 +9407,7 @@ Dataene viser at gjeldende driftsrammer overholdes innenfor &plusmn; 2.0 % for 1
                 "NIVA3": {
                     levelTitle: "Nivå 3: Kommunaldirektør",
                     unitName: "Virksomhetsområde: Organisasjon og Teknologi (Toppledelse)",
-                    leader: "Lars Dahlen (Kommunaldirektør Org & Tek) / Camilla Dunsæd",
+                    leader: "Lars Dahlen (Kommunaldirektør Org & Tek) / Kommunedirektør",
                     advisor: "Frank Ellingsen (Senior Controller & Rådgiver)",
                     cadence: "M10 Toppledermøte — Strategisk Portefølje & Gevinstrealisering",
                     hjemmel: "Kommuneloven § 14-5, Digitaliseringsrundskrivet, EU AI Act",
@@ -9524,7 +9524,7 @@ Dataene viser at gjeldende driftsrammer overholdes innenfor &plusmn; 2.0 % for 1
                 "NIVA3": {
                     levelTitle: "Nivå 3: Kommunaldirektør / Kommunedirektør",
                     unitName: "Kristiansand Kommune: Konsernledelse & Formannskap",
-                    leader: "Camilla Dunsæd (Kommunedirektør) / Terje Fjellvang (Finansdirektør)",
+                    leader: "Kommunedirektør / Økonomidirektør (Finansdirektør)",
                     advisor: "Frank Ellingsen (Senior Controller & Rådgiver)",
                     cadence: "M10 Formannskapsmøte — Tertialrapport & Rammeendring",
                     hjemmel: "Kommuneloven § 14-5, § 14-6, § 14-4",

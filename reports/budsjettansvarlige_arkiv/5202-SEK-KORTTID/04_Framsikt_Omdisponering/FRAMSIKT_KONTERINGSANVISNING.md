@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Strai Sykehjem — Somatisk Korttidsavd. (Ansvar 5202-SEK-KORTTID)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Lars Klev (Avdelingsleder Somatikk & Korttid)
+* **Budsjettansvarlig:** Avdelingsleder Korttid (Avdelingsleder Somatikk & Korttid)
 * **Sektor / Paraply:** Helse- og mestringsparaplyen
 * **Status YTD:** 🟡 Merforbruk (Moderat observasjon)
 * **Beregnet avvik:** kr -143,580 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et negativt avvik (merforbruk/underskudd) på kr -143,580 YTD. Etter
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Marianne Tellefsen (marianne.tellefsen@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Lars Klev (lars.klev@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Helse og mestring (Brede Skeie)
+1. **Attestert av fagcontroller:** Sektorcontroller Helse og mestring (controller.helse@example.com)
+2. **Signert av ansvarlig leder:** Avdelingsleder Korttid (avdelingsleder.korttid@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Helse og mestring

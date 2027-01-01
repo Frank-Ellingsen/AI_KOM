@@ -59,13 +59,13 @@ I henhold til Kristiansand kommunes delegeringsreglement er budsjett- og anvisni
 
 | Ansvar ID | Navn | Stillingstittel | Virksomhetsområde | E-post | Telefon | Fullmakt (NOK) | Tilknyttet Mal / Rapport | Returkanal & Frist |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `0000-KOMMDIR` | **Camilla Dunsæd** | Kommunedirektør | Konsern / Bystyret | `camilla.dunsaed@kristiansand.kommune.no` | +47 38 00 70 01 | Ubegrenset | `RAPPORTMAL_KOMMUNEDIREKTOR.docx` | `bystyret.postmottak@...` (M+12 kl 16) |
-| `5000-SJEF-HELSE` | **Brede Skeie** | Kommunalsjef Helse & Mestring | Helse og mestring | `brede.skeie@kristiansand.kommune.no` | +47 38 00 71 10 | 25 000 000 kr | `RAPPORTMAL_KOMMUNALSJEF.docx` | `okonomi.helse@...` (M+8 kl 14) |
-| `4000-SJEF-OPPV` | **Kristin Eidet Robstad** | Kommunalsjef Oppvekst & Utdanning | Oppvekst og utdanning | `kristin.robstad@kristiansand.kommune.no` | +47 38 00 72 10 | 25 000 000 kr | `RAPPORTMAL_KOMMUNALSJEF.docx` | `okonomi.oppvekst@...` (M+8 kl 14) |
-| `3000-SJEF-BYUTV` | **Ragnar Evensen** | Kommunalsjef By- & Stedsutvikling | By- og stedsutvikling | `ragnar.evensen@kristiansand.kommune.no` | +47 38 00 73 10 | 20 000 000 kr | `RAPPORTMAL_KOMMUNALSJEF.docx` | `okonomi.byutvikling@...` (M+8 kl 14) |
-| `2000-SJEF-KULTUR`| **Camilla Jarlsby** | Kommunalsjef Kultur & Dialog | Kultur og innbyggerdialog | `camilla.jarlsby@kristiansand.kommune.no` | +47 38 00 74 10 | 15 000 000 kr | `RAPPORTMAL_KOMMUNALSJEF.docx` | `okonomi.kultur@...` (M+8 kl 14) |
-| `1000-SJEF-ORGTEK`| **Geir A. Askvik** | Kommunalsjef Org & Teknologi | Organisasjon og teknologi | `geir.askvik@kristiansand.kommune.no` | +47 38 00 75 10 | 15 000 000 kr | `RAPPORTMAL_KOMMUNALSJEF.docx` | `okonomi.orgtek@...` (M+8 kl 14) |
-| `6000-DIR-OKONOMI`| **Terje Fjellvang** | Økonomidirektør | Økonomi & virksomhetsstyring | `terje.fjellvang@kristiansand.kommune.no` | +47 38 00 76 10 | 50 000 000 kr | `RAPPORTMAL_KOMMUNEDIREKTOR.docx` | `konsernokonomi@...` (M+9 kl 12) |
+| `0000-KOMMDIR` | **Kommunedirektør** | Kommunedirektør | Konsern / Bystyret | `kommunedirektor@example.com` | +47 00 00 00 00 | Ubegrenset | `RAPPORTMAL_KOMMUNEDIREKTOR.docx` | `bystyret.postmottak@...` (M+12 kl 16) |
+| `5000-SJEF-HELSE` | **Kommunalsjef Helse og mestring** | Kommunalsjef Helse & Mestring | Helse og mestring | `5000-sjef-helse@example.com` | +47 00 00 00 00 | 25 000 000 kr | `RAPPORTMAL_KOMMUNALSJEF.docx` | `okonomi.helse@...` (M+8 kl 14) |
+| `4000-SJEF-OPPV` | **Kommunalsjef Oppvekst og utdanning** | Kommunalsjef Oppvekst & Utdanning | Oppvekst og utdanning | `4000-sjef-oppv@example.com` | +47 00 00 00 00 | 25 000 000 kr | `RAPPORTMAL_KOMMUNALSJEF.docx` | `okonomi.oppvekst@...` (M+8 kl 14) |
+| `3000-SJEF-BYUTV` | **Kommunalsjef By- og stedsutvikling** | Kommunalsjef By- & Stedsutvikling | By- og stedsutvikling | `3000-sjef-byutv@example.com` | +47 00 00 00 00 | 20 000 000 kr | `RAPPORTMAL_KOMMUNALSJEF.docx` | `okonomi.byutvikling@...` (M+8 kl 14) |
+| `2000-SJEF-KULTUR`| **Kommunalsjef Kultur og innbyggerdialog** | Kommunalsjef Kultur & Dialog | Kultur og innbyggerdialog | `2000-sjef-kultur@example.com` | +47 00 00 00 00 | 15 000 000 kr | `RAPPORTMAL_KOMMUNALSJEF.docx` | `okonomi.kultur@...` (M+8 kl 14) |
+| `1000-SJEF-ORGTEK`| **Kommunalsjef Organisasjon og teknologi** | Kommunalsjef Org & Teknologi | Organisasjon og teknologi | `1000-sjef-orgtek@example.com` | +47 00 00 00 00 | 15 000 000 kr | `RAPPORTMAL_KOMMUNALSJEF.docx` | `okonomi.orgtek@...` (M+8 kl 14) |
+| `6000-DIR-OKONOMI`| **Økonomidirektør** | Økonomidirektør | Økonomi & virksomhetsstyring | `6000-dir-okonomi@example.com` | +47 00 00 00 00 | 50 000 000 kr | `RAPPORTMAL_KOMMUNEDIREKTOR.docx` | `konsernokonomi@...` (M+9 kl 12) |
 
 ---
 
@@ -73,14 +73,14 @@ I henhold til Kristiansand kommunes delegeringsreglement er budsjett- og anvisni
 
 | Ansvar ID | Navn | Stillingstittel | Virksomhetsområde | E-post | Telefon | Fullmakt (NOK) | Oppfølgingsfokus | Returfrist |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `5100-OMR-SYKEHJEM` | **Mette Syvertsen** | Områdeleder Institusjon | Helse og mestring | `mette.syvertsen@kristiansand.kommune.no` | +47 38 00 71 20 | 10 000 000 kr | Døgnbemanning, sykehjem, vikarbyrå art 10200 | M+7 virkedag kl 14 |
-| `5200-OMR-HJEMME` | **Arve Sætre** | Områdeleder Hjemmetjenester | Helse og mestring | `arve.saetre@kristiansand.kommune.no` | +47 38 00 71 30 | 8 000 000 kr | Kjøreruter, helgetillegg art 10400, velferdsteknologi | M+7 virkedag kl 14 |
-| `4100-OMR-SKOLE` | **Svein Tore Kvernes** | Skolesjef Grunnskole | Oppvekst og utdanning | `svein.tore.kvernes@kristiansand.kommune.no` | +47 38 00 72 20 | 10 000 000 kr | 28 skoler, lærernorm § 8-2, felles vikarring | M+7 virkedag kl 14 |
-| `4200-OMR-BHG` | **Anne Lise Tønnessen** | Barnehagesjef | Oppvekst og utdanning | `anne.lise.tonnessen@kristiansand.kommune.no` | +47 38 00 72 30 | 8 000 000 kr | 54 barnehager, private tilskudd jf. § 19 | M+7 virkedag kl 14 |
-| `3100-DIR-VAR` | **Helge Møller** | VA-sjef & Kommunalteknisk Sjef | By- og stedsutvikling | `helge.moller@kristiansand.kommune.no` | +47 38 00 73 30 | 10 000 000 kr | 5-års selvkostfond, Capex Lund renseanlegg | M+7 virkedag kl 14 |
-| `3200-DIR-PLAN` | **Einar Jørgensen** | Områdeleder Plan & Byggesak | By- og stedsutvikling | `einar.jorgensen@kristiansand.kommune.no` | +47 38 00 73 20 | 6 000 000 kr | Gebyrsvikt byggesak art 16200, arealplaner | M+7 virkedag kl 14 |
-| `1100-DIR-IKT` | **Siri Bentsen** | IKT- og Digitaliseringsdirektør | Organisasjon og teknologi | `siri.bentsen@kristiansand.kommune.no` | +47 38 00 75 20 | 8 000 000 kr | FinOps M365 sanering, konsulenter art 11950 | M+7 virkedag kl 14 |
-| `6100-DIR-REGNSKAP`| **Bente Gundersen** | Konsernregnskapssjef | Økonomi & virksomhetsstyring | `bente.gundersen@kristiansand.kommune.no` | +47 38 00 76 20 | 10 000 000 kr | Månedsavstemming, periodelukking, MVA | M+5 virkedag kl 15 |
+| `5100-OMR-SYKEHJEM` | **Områdeleder Institusjon & Døgnpleie** | Områdeleder Institusjon | Helse og mestring | `5100-omr-sykehjem@example.com` | +47 00 00 00 00 | 10 000 000 kr | Døgnbemanning, sykehjem, vikarbyrå art 10200 | M+7 virkedag kl 14 |
+| `5200-OMR-HJEMME` | **Områdeleder Hjemmetjenester** | Områdeleder Hjemmetjenester | Helse og mestring | `5200-omr-hjemme@example.com` | +47 00 00 00 00 | 8 000 000 kr | Kjøreruter, helgetillegg art 10400, velferdsteknologi | M+7 virkedag kl 14 |
+| `4100-OMR-SKOLE` | **Skolesjef Grunnskole** | Skolesjef Grunnskole | Oppvekst og utdanning | `4100-omr-skole@example.com` | +47 00 00 00 00 | 10 000 000 kr | 28 skoler, lærernorm § 8-2, felles vikarring | M+7 virkedag kl 14 |
+| `4200-OMR-BHG` | **Barnehagesjef** | Barnehagesjef | Oppvekst og utdanning | `4200-omr-bhg@example.com` | +47 00 00 00 00 | 8 000 000 kr | 54 barnehager, private tilskudd jf. § 19 | M+7 virkedag kl 14 |
+| `3100-DIR-VAR` | **VA-sjef & Kommunalteknisk Direktør** | VA-sjef & Kommunalteknisk Sjef | By- og stedsutvikling | `3100-dir-var@example.com` | +47 00 00 00 00 | 10 000 000 kr | 5-års selvkostfond, Capex Lund renseanlegg | M+7 virkedag kl 14 |
+| `3200-DIR-PLAN` | **Områdeleder Byplan & Byggesak** | Områdeleder Plan & Byggesak | By- og stedsutvikling | `3200-dir-plan@example.com` | +47 00 00 00 00 | 6 000 000 kr | Gebyrsvikt byggesak art 16200, arealplaner | M+7 virkedag kl 14 |
+| `1100-DIR-IKT` | **IKT- og Digitaliseringsdirektør** | IKT- og Digitaliseringsdirektør | Organisasjon og teknologi | `1100-dir-ikt@example.com` | +47 00 00 00 00 | 8 000 000 kr | FinOps M365 sanering, konsulenter art 11950 | M+7 virkedag kl 14 |
+| `6100-DIR-REGNSKAP`| **Konsernregnskapssjef** | Konsernregnskapssjef | Økonomi & virksomhetsstyring | `6100-dir-regnskap@example.com` | +47 00 00 00 00 | 10 000 000 kr | Månedsavstemming, periodelukking, MVA | M+5 virkedag kl 15 |
 
 ---
 
@@ -88,19 +88,19 @@ I henhold til Kristiansand kommunes delegeringsreglement er budsjett- og anvisni
 
 | Ansvar ID | Navn | Stillingstittel & Enhet | Sektor | E-post | Telefon | Fullmakt | Primær Skjemamal | Returfrist |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `5200-ENH-401` | **Solveig Grimstad** | Enhetsleder Strai Sykehjem | Helse | `solveig.grimstad@kristiansand.kommune.no` | +47 38 00 84 01 | 2 000 000 kr | `MAL_AVVIKSNOTAT_OG_TILTAKSPLAN_ENHETSLEDER.docx` | M+6 kl 12:00 |
-| `5210-ENH-402` | **Berit Olsen** | Enhetsleder Hjemmetjeneste Vågsbygd | Helse | `berit.olsen@kristiansand.kommune.no` | +47 38 00 84 02 | 1 500 000 kr | `MAL_AVVIKSNOTAT_OG_TILTAKSPLAN_ENHETSLEDER.docx` | M+6 kl 12:00 |
-| `5220-ENH-403` | **Christian Holte** | Enhetsleder Bo- og Miljøtjenester | Helse | `christian.holte@kristiansand.kommune.no` | +47 38 00 84 03 | 1 800 000 kr | `MAL_AVVIKSNOTAT_OG_TILTAKSPLAN_ENHETSLEDER.docx` | M+6 kl 12:00 |
-| `5230-ENH-404` | **Kari Vesterhus** | Enhetsleder Presteheia Omsorgssenter | Helse | `kari.vesterhus@kristiansand.kommune.no` | +47 38 00 84 04 | 1 500 000 kr | `MAL_AVVIKSNOTAT_OG_TILTAKSPLAN_ENHETSLEDER.docx` | M+6 kl 12:00 |
-| `4100-ENH-202` | **Trond Jensen** | Rektor Lovisenlev Skole | Oppvekst | `trond.jensen@kristiansand.kommune.no` | +47 38 00 82 02 | 2 000 000 kr | `MAL_AVVIKSNOTAT_OG_TILTAKSPLAN_ENHETSLEDER.docx` | M+6 kl 12:00 |
-| `4101-ENH-203` | **Mona Lindstrøm** | Rektor Vågsbygd Skole | Oppvekst | `mona.lindstrom@kristiansand.kommune.no` | +47 38 00 82 03 | 1 800 000 kr | `MAL_AVVIKSNOTAT_OG_TILTAKSPLAN_ENHETSLEDER.docx` | M+6 kl 12:00 |
-| `4102-ENH-204` | **Espen Birkeland**| Rektor Grim Ungdomsskole | Oppvekst | `espen.birkeland@kristiansand.kommune.no` | +47 38 00 82 04 | 1 800 000 kr | `MAL_AVVIKSNOTAT_OG_TILTAKSPLAN_ENHETSLEDER.docx` | M+6 kl 12:00 |
-| `4210-ENH-211` | **Grete Hovden** | Styrer Lund Barnehage | Oppvekst | `grete.hovden@kristiansand.kommune.no` | +47 38 00 82 11 | 1 200 000 kr | `MAL_AVVIKSNOTAT_OG_TILTAKSPLAN_ENHETSLEDER.docx` | M+6 kl 12:00 |
-| `3300-ENH-301` | **Hans Petter Vik**| Enhetsleder Byggesak & Tilsyn | Byutvikling | `hans.petter.vik@kristiansand.kommune.no` | +47 38 00 83 01 | 1 500 000 kr | `MAL_AVVIKSNOTAT_OG_TILTAKSPLAN_ENHETSLEDER.docx` | M+6 kl 12:00 |
-| `3100-ENH-302` | **Inger Johanne Foss**| Enhetsleder VAR Ingeniørvesen | Byutvikling | `inger.foss@kristiansand.kommune.no` | +47 38 00 83 02 | 3 000 000 kr | `MAL_AVVIKSNOTAT_OG_TILTAKSPLAN_ENHETSLEDER.docx` | M+6 kl 12:00 |
-| `2200-ENH-101` | **Hege Gabrielsen**| Biblioteksjef Folkebiblioteket | Kultur | `hege.gabrielsen@kristiansand.kommune.no` | +47 38 00 81 01 | 1 000 000 kr | `MAL_AVVIKSNOTAT_OG_TILTAKSPLAN_ENHETSLEDER.docx` | M+6 kl 12:00 |
-| `1110-ENH-501` | **Kenneth Dale** | IKT Driftssjef Brukerstøtte | Org & Tek | `kenneth.dale@kristiansand.kommune.no` | +47 38 00 85 01 | 2 500 000 kr | `MAL_AVVIKSNOTAT_OG_TILTAKSPLAN_ENHETSLEDER.docx` | M+6 kl 12:00 |
-| `6200-ENH-601` | **Knut Ingebrigtsen**| Finans- og Gjeldsforvalter | Økonomi | `knut.ingebrigtsen@kristiansand.kommune.no` | +47 38 00 86 01 | 5 000 000 kr | `MAL_PERIODELUKKING_OG_AVSTEMMING.docx` | M+5 kl 14:00 |
+| `5200-ENH-401` | **Enhetsleder Strai Sykehjem** | Enhetsleder Strai Sykehjem | Helse | `5200-enh-401@example.com` | +47 00 00 00 00 | 2 000 000 kr | `MAL_AVVIKSNOTAT_OG_TILTAKSPLAN_ENHETSLEDER.docx` | M+6 kl 12:00 |
+| `5210-ENH-402` | **Enhetsleder Hjemmetjeneste Vågsbygd** | Enhetsleder Hjemmetjeneste Vågsbygd | Helse | `5210-enh-402@example.com` | +47 00 00 00 00 | 1 500 000 kr | `MAL_AVVIKSNOTAT_OG_TILTAKSPLAN_ENHETSLEDER.docx` | M+6 kl 12:00 |
+| `5220-ENH-403` | **Enhetsleder Bo & Miljø** | Enhetsleder Bo- og Miljøtjenester | Helse | `5220-enh-403@example.com` | +47 00 00 00 00 | 1 800 000 kr | `MAL_AVVIKSNOTAT_OG_TILTAKSPLAN_ENHETSLEDER.docx` | M+6 kl 12:00 |
+| `5230-ENH-404` | **Enhetsleder Presteheia Omsorgssenter** | Enhetsleder Presteheia Omsorgssenter | Helse | `5230-enh-404@example.com` | +47 00 00 00 00 | 1 500 000 kr | `MAL_AVVIKSNOTAT_OG_TILTAKSPLAN_ENHETSLEDER.docx` | M+6 kl 12:00 |
+| `4100-ENH-202` | **Rektor / Enhetsleder Lovisenlev Skole** | Rektor Lovisenlev Skole | Oppvekst | `4100-enh-202@example.com` | +47 00 00 00 00 | 2 000 000 kr | `MAL_AVVIKSNOTAT_OG_TILTAKSPLAN_ENHETSLEDER.docx` | M+6 kl 12:00 |
+| `4101-ENH-203` | **Rektor Vågsbygd Skole** | Rektor Vågsbygd Skole | Oppvekst | `4101-enh-203@example.com` | +47 00 00 00 00 | 1 800 000 kr | `MAL_AVVIKSNOTAT_OG_TILTAKSPLAN_ENHETSLEDER.docx` | M+6 kl 12:00 |
+| `4102-ENH-204` | **Rektor Grim Ungdomsskole**| Rektor Grim Ungdomsskole | Oppvekst | `4102-enh-204@example.com` | +47 00 00 00 00 | 1 800 000 kr | `MAL_AVVIKSNOTAT_OG_TILTAKSPLAN_ENHETSLEDER.docx` | M+6 kl 12:00 |
+| `4210-ENH-211` | **Styrer Lund Barnehage** | Styrer Lund Barnehage | Oppvekst | `4210-enh-211@example.com` | +47 00 00 00 00 | 1 200 000 kr | `MAL_AVVIKSNOTAT_OG_TILTAKSPLAN_ENHETSLEDER.docx` | M+6 kl 12:00 |
+| `3300-ENH-301` | **Enhetsleder Byggesak & Tilsyn**| Enhetsleder Byggesak & Tilsyn | Byutvikling | `3300-enh-301@example.com` | +47 00 00 00 00 | 1 500 000 kr | `MAL_AVVIKSNOTAT_OG_TILTAKSPLAN_ENHETSLEDER.docx` | M+6 kl 12:00 |
+| `3100-ENH-302` | **Enhetsleder VAR Ingeniørvesen**| Enhetsleder VAR Ingeniørvesen | Byutvikling | `3100-enh-302@example.com` | +47 00 00 00 00 | 3 000 000 kr | `MAL_AVVIKSNOTAT_OG_TILTAKSPLAN_ENHETSLEDER.docx` | M+6 kl 12:00 |
+| `2200-ENH-101` | **Biblioteksjef**| Biblioteksjef Folkebiblioteket | Kultur | `2200-enh-101@example.com` | +47 00 00 00 00 | 1 000 000 kr | `MAL_AVVIKSNOTAT_OG_TILTAKSPLAN_ENHETSLEDER.docx` | M+6 kl 12:00 |
+| `1110-ENH-501` | **IKT Driftssjef Brukerstøtte** | IKT Driftssjef Brukerstøtte | Org & Tek | `1110-enh-501@example.com` | +47 00 00 00 00 | 2 500 000 kr | `MAL_AVVIKSNOTAT_OG_TILTAKSPLAN_ENHETSLEDER.docx` | M+6 kl 12:00 |
+| `6200-ENH-601` | **Finans- og Gjeldsforvalter**| Finans- og Gjeldsforvalter | Økonomi | `6200-enh-601@example.com` | +47 00 00 00 00 | 5 000 000 kr | `MAL_PERIODELUKKING_OG_AVSTEMMING.docx` | M+5 kl 14:00 |
 
 ---
 
@@ -108,12 +108,12 @@ I henhold til Kristiansand kommunes delegeringsreglement er budsjett- og anvisni
 
 | Ansvar ID | Navn | Stilling & Avdeling | Enhet | E-post | Telefon | Fullmakt | Operativ Oppgave | Returfrist |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `5201-SEK-DEMENS` | **Tone Røyseland** | Avdelingsleder Demens | Strai Sykehjem | `tone.royseland@...` | +47 38 00 84 11 | 250 000 kr | Gat turnusavvik, vikarattest | M+3 kl 12:00 |
-| `5202-SEK-KORTTID`| **Lars Klev** | Avdelingsleder Korttid | Strai Sykehjem | `lars.klev@...` | +47 38 00 84 12 | 250 000 kr | Overtidslogg art 10900 | M+3 kl 12:00 |
-| `4103-SEK-SFO` | **Cathrine Solberg** | Avdelingsleder SFO | Lovisenlev Skole | `cathrine.solberg@...` | +47 38 00 82 12 | 150 000 kr | Assistenttimer og kostpenger | M+3 kl 12:00 |
-| `4104-SEK-INSP` | **Bjarne Wiig** | Inspektør 1.–4. trinn | Lovisenlev Skole | `bjarne.wiig@...` | +47 38 00 82 13 | 200 000 kr | Timelærervikarer art 10200 | M+3 kl 12:00 |
-| `3101-SEK-AVLOP` | **Vidar Aanensen** | Seksjonsleder Avløp | Renseanlegg Lund | `vidar.aanensen@...` | +47 38 00 83 11 | 350 000 kr | Driftsfakturaer og kjemikalier | M+3 kl 12:00 |
-| `1111-SEK-FINOPS` | **Thomas Berge** | Seksjonsleder FinOps | IKT Drift | `thomas.berge@...` | +47 38 00 85 11 | 300 000 kr | Azure/SaaS fakturakontroll | M+3 kl 12:00 |
+| `5201-SEK-DEMENS` | **Avdelingsleder Demens** | Avdelingsleder Demens | Strai Sykehjem | `tone.royseland@...` | +47 00 00 00 00 | 250 000 kr | Gat turnusavvik, vikarattest | M+3 kl 12:00 |
+| `5202-SEK-KORTTID`| **Avdelingsleder Korttid** | Avdelingsleder Korttid | Strai Sykehjem | `lars.klev@...` | +47 00 00 00 00 | 250 000 kr | Overtidslogg art 10900 | M+3 kl 12:00 |
+| `4103-SEK-SFO` | **Avdelingsleder SFO** | Avdelingsleder SFO | Lovisenlev Skole | `cathrine.solberg@...` | +47 00 00 00 00 | 150 000 kr | Assistenttimer og kostpenger | M+3 kl 12:00 |
+| `4104-SEK-INSP` | **Inspektør 1.–4. trinn** | Inspektør 1.–4. trinn | Lovisenlev Skole | `bjarne.wiig@...` | +47 00 00 00 00 | 200 000 kr | Timelærervikarer art 10200 | M+3 kl 12:00 |
+| `3101-SEK-AVLOP` | **Seksjonsleder Avløp** | Seksjonsleder Avløp | Renseanlegg Lund | `vidar.aanensen@...` | +47 00 00 00 00 | 350 000 kr | Driftsfakturaer og kjemikalier | M+3 kl 12:00 |
+| `1111-SEK-FINOPS` | **Seksjonsleder FinOps** | Seksjonsleder FinOps | IKT Drift | `thomas.berge@...` | +47 00 00 00 00 | 300 000 kr | Azure/SaaS fakturakontroll | M+3 kl 12:00 |
 
 ---
 
@@ -121,11 +121,11 @@ I henhold til Kristiansand kommunes delegeringsreglement er budsjett- og anvisni
 
 | Ansvar ID | Navn | Fagområde / Sektoransvar | E-post | Telefon | Kontorsted | Primæroppgaver |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| `6001-CTRL-FRANK` | **Frank Ellingsen** | **Senior Controller & Fagkoordinator** | `frank.ellingsen@kristiansand.kommune.no` | +47 38 00 76 50 | Rådhuset, Rom 214 | Overordnet EPM, Monte Carlo prognoser, Stage-Gate Port 9, Bystyresaker |
-| `6002-CTRL-MARIANNE`| **Marianne Tellefsen**| Sektorcontroller Helse og Mestring | `marianne.tellefsen@kristiansand.kommune.no` | +47 38 00 76 51 | Kvartal 35, 4. etasje | Månedsrapporter sykehjem, Gat turnuskontroll, HTA § 4 bistand |
-| `6003-CTRL-ERIK` | **Erik Halvorsen** | Sektorcontroller Oppvekst og Utdanning | `erik.halvorsen@kristiansand.kommune.no` | +47 38 00 76 52 | Kvartal 35, 4. etasje | Lærernormberegning, vikarring, barnehagetilskudd |
-| `6004-CTRL-KNUT` | **Knut Arild Vike** | Sektorcontroller Byutvikling & VAR | `knut.arild.vike@kristiansand.kommune.no` | +47 38 00 76 53 | Tangen 8, 3. etasje | Selvkostkalkyler vann/avløp, Capex KS2 prosjektoppfølging |
-| `6005-CTRL-SILJE` | **Silje Mæland** | Sektorcontroller Kultur, Dialog & Felles | `silje.maeland@kristiansand.kommune.no` | +47 38 00 76 54 | Gyldenløves gate 23 | FinOps lisensoptimalisering, bibliotek- og idrettsanalyser |
+| `6001-CTRL-KONSERN` | **Frank Ellingsen** | **Senior Controller & Fagkoordinator** | `controller@example.com` | +47 00 00 00 00 | Rådhuset, Rom 214 | Overordnet EPM, Monte Carlo prognoser, Stage-Gate Port 9, Bystyresaker |
+| `6002-CTRL-HELSE`| **Sektorcontroller Helse og mestring**| Sektorcontroller Helse og Mestring | `controller.helse@example.com` | +47 00 00 00 00 | Kvartal 35, 4. etasje | Månedsrapporter sykehjem, Gat turnuskontroll, HTA § 4 bistand |
+| `6003-CTRL-OPPV` | **Sektorcontroller Oppvekst og utdanning** | Sektorcontroller Oppvekst og Utdanning | `controller.oppvekst@example.com` | +47 00 00 00 00 | Kvartal 35, 4. etasje | Lærernormberegning, vikarring, barnehagetilskudd |
+| `6004-CTRL-BYUTV` | **Sektorcontroller Byutvikling** | Sektorcontroller Byutvikling & VAR | `controller.byutvikling@example.com` | +47 00 00 00 00 | Tangen 8, 3. etasje | Selvkostkalkyler vann/avløp, Capex KS2 prosjektoppfølging |
+| `6005-CTRL-KULTUR` | **Sektorcontroller Kultur** | Sektorcontroller Kultur, Dialog & Felles | `controller.kultur@example.com` | +47 00 00 00 00 | Gyldenløves gate 23 | FinOps lisensoptimalisering, bibliotek- og idrettsanalyser |
 
 ---
 

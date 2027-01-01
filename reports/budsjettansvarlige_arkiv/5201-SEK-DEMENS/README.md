@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Strai Sykehjem — Avd. Demens
-**Ansvar:** `5201-SEK-DEMENS` | **Leder:** Tone Røyseland (Avdelingsleder Demensavdelingen)  
-**E-post:** tone.royseland@kristiansand.kommune.no | **Telefon:** +47 38 00 84 11 | **Kontorsted:** Strai Helsehus, 2. etasje  
+**Ansvar:** `5201-SEK-DEMENS` | **Leder:** Avdelingsleder Demens (Avdelingsleder Demensavdelingen)  
+**E-post:** avdelingsleder.demens@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Strai Helsehus, 2. etasje  
 **Sektor:** Helse og mestring | **KOSTRA-funksjon:** 254 Skjermet enhet demens  
 **Delegeringsfullmakt:** kr 250,000  
-**Sektorcontroller:** Marianne Tellefsen (marianne.tellefsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Helse og mestring (controller.helse@example.com)  
 
 ---
 
@@ -32,5 +32,5 @@
    - Interaktivt nettleserdashboard for denne enheten
 
 ---
-*Returkanal for avviksnotater:* `solveig.grimstad@kristiansand.kommune.no (Enhetsleder)`  
+*Returkanal for avviksnotater:* `5200-enh-401@example.com (Enhetsleder)`  
 *Returfrist:* **M+3 virkedag kl. 12:00**

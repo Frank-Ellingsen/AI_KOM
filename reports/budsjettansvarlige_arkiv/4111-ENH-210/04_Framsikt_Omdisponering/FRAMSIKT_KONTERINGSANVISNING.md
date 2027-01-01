@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Wilds Minne Skole (Ansvar 4111-ENH-210)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Inger Lise Olsen (Rektor Wilds Minne Skole)
+* **Budsjettansvarlig:** Rektor Wilds Minne Skole
 * **Sektor / Paraply:** Oppvekst-paraplyen
 * **Status YTD:** 🟡 Merforbruk (Moderat observasjon)
 * **Beregnet avvik:** kr -169,429 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et negativt avvik (merforbruk/underskudd) på kr -169,429 YTD. Etter
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Inger Lise Olsen (inger.lise.olsen@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kristin Eidet Robstad)
+1. **Attestert av fagcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)
+2. **Signert av ansvarlig leder:** Rektor Wilds Minne Skole (4111-enh-210@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kommunalsjef Oppvekst og utdanning)

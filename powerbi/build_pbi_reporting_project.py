@@ -259,10 +259,10 @@ relationship AuditResponsibility
 \t\t\tVAR CurrentUser = USERPRINCIPALNAME()
 \t\t\tVAR IsControllerAdmin =
 \t\t\t    CurrentUser IN {
-\t\t\t        "frank.ellingsen@kristiansand.kommune.no",
-\t\t\t        "admin@kristiansand.kommune.no",
-\t\t\t        "camilla.dunsaed@kristiansand.kommune.no",
-\t\t\t        "terje.fjellvang@kristiansand.kommune.no"
+\t\t\t        "controller@example.com",
+\t\t\t        "admin@example.com",
+\t\t\t        "kommunedirektor@example.com",
+\t\t\t        "6000-dir-okonomi@example.com"
 \t\t\t    }
 \t\t\t    ||
 \t\t\t    CALCULATE(
@@ -1068,7 +1068,7 @@ relationship AuditResponsibility
 
 \tmeasure 'Gjeldende Bruker UPN' = USERPRINCIPALNAME()
 
-\tmeasure 'RLS Aktiv Sikkerhetskontekst' = VAR CurrentUser = USERPRINCIPALNAME() VAR MatchUser = FILTER(Dim_Sikkerhet_RLS, Dim_Sikkerhet_RLS[bruker_upn] == CurrentUser) VAR UserNavn = SELECTCOLUMNS(MatchUser, "Navn", Dim_Sikkerhet_RLS[navn]) VAR UserTittel = SELECTCOLUMNS(MatchUser, "Tittel", Dim_Sikkerhet_RLS[tittel]) RETURN IF(CurrentUser IN { "frank.ellingsen@kristiansand.kommune.no", "admin@kristiansand.kommune.no" } || CONTAINS(MatchUser, [har_full_tilgang], 1), "Frank Ellingsen (Senior Controller) — Full Konserntilgang (Showcase)", IF(COUNTROWS(MatchUser) > 0, CONCATENATEX(UserNavn, [Navn], ", ") & " (" & CONCATENATEX(UserTittel, [Tittel], ", ") & ")", CurrentUser & " (Standard kommunalt innsyn)"))
+\tmeasure 'RLS Aktiv Sikkerhetskontekst' = VAR CurrentUser = USERPRINCIPALNAME() VAR MatchUser = FILTER(Dim_Sikkerhet_RLS, Dim_Sikkerhet_RLS[bruker_upn] == CurrentUser) VAR UserNavn = SELECTCOLUMNS(MatchUser, "Navn", Dim_Sikkerhet_RLS[navn]) VAR UserTittel = SELECTCOLUMNS(MatchUser, "Tittel", Dim_Sikkerhet_RLS[tittel]) RETURN IF(CurrentUser IN { "controller@example.com", "admin@example.com" } || CONTAINS(MatchUser, [har_full_tilgang], 1), "Frank Ellingsen (Senior Controller) — Full Konserntilgang (Showcase)", IF(COUNTROWS(MatchUser) > 0, CONCATENATEX(UserNavn, [Navn], ", ") & " (" & CONCATENATEX(UserTittel, [Tittel], ", ") & ")", CurrentUser & " (Standard kommunalt innsyn)"))
 
 \tmeasure 'Teams Distribusjonskanal Visning' = VAR CurrentUser = USERPRINCIPALNAME() VAR MatchUser = FILTER(Dim_Sikkerhet_RLS, Dim_Sikkerhet_RLS[bruker_upn] == CurrentUser) VAR TeamNavn = SELECTCOLUMNS(MatchUser, "Team", Dim_Sikkerhet_RLS[teams_team_navn]) VAR KanalNavn = SELECTCOLUMNS(MatchUser, "Kanal", Dim_Sikkerhet_RLS[teams_kanal]) RETURN IF(COUNTROWS(MatchUser) > 0, CONCATENATEX(TeamNavn, [Team], ", ") & " ➜ Kanal: " & CONCATENATEX(KanalNavn, [Kanal], ", "), "Teams - Kristiansand Kommune ➜ Kanal: Generell Økonomi")
 """

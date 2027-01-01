@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Kristiansand Folkebibliotek (Ansvar 2200-ENH-101)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Hege Gabrielsen (Biblioteksjef)
+* **Budsjettansvarlig:** Biblioteksjef
 * **Sektor / Paraply:** Kultur- og dialogparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 3,070,309 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 3,070,309 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Silje Nordbø (okonomi.controller@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Hege Gabrielsen (hege.gabrielsen@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Kultur og innbyggerdialog (Camilla Jarlsby)
+1. **Attestert av fagcontroller:** Sektorcontroller Kultur (okonomi.controller@example.com)
+2. **Signert av ansvarlig leder:** Biblioteksjef (2200-enh-101@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Kultur og innbyggerdialog

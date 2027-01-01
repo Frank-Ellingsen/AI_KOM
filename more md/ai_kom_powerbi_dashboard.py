@@ -224,7 +224,7 @@ def main():
         df_filtered = df_filtered[df_filtered["Enhet_Navn"].str.contains(search_query, case=False, na=False)]
 
     st.sidebar.markdown("---")
-    st.sidebar.caption("🔑 **Brukeridentitet**: controller@kristiansand.kommune.no")
+    st.sidebar.caption("🔑 **Brukeridentitet**: controller@example.com")
 
     # ==========================================
     # 4. EXECUTIVE POWER BI KPI CARDS
@@ -434,13 +434,13 @@ SWITCH(
         c_act1, c_act2 = st.columns(2)
         if c_act1.button("✅ Godkjenn Tiltak & Generer SHA-256 Stempel"):
             rec_str = f"Avvik på {audit_row['Avvik_MNOK']:.2f} MNOK vurdert for {audit_row['Enhet_Navn']}."
-            audit_entry = generate_audit_seal("controller@kristiansand.kommune.no", audit_row["Enhet_Navn"], rec_str, "APPROVED")
+            audit_entry = generate_audit_seal("controller@example.com", audit_row["Enhet_Navn"], rec_str, "APPROVED")
             st.success("Beslutning registrert i SHA-256 Audit Ledger!")
             st.json(audit_entry)
 
         if c_act2.button("⚠️ Krever Endring / Behandles i Formannskapet"):
             rec_str = f"Avvik på {audit_row['Avvik_MNOK']:.2f} MNOK vurdert for {audit_row['Enhet_Navn']}."
-            audit_entry = generate_audit_seal("controller@kristiansand.kommune.no", audit_row["Enhet_Navn"], rec_str, "MODIFIED_FOR_POLITICAL_HEARING")
+            audit_entry = generate_audit_seal("controller@example.com", audit_row["Enhet_Navn"], rec_str, "MODIFIED_FOR_POLITICAL_HEARING")
             st.warning("Sak flagget for politisk behandling i Formannskapet.")
             st.json(audit_entry)
 

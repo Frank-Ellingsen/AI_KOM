@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Forebyggende Helsetjenester Barn & Unge (Ansvar 4320-ENH-232)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Liv Jorunn Foss (Enhetsleder Forebygging)
+* **Budsjettansvarlig:** Enhetsleder Forebygging
 * **Sektor / Paraply:** Oppvekst-paraplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 2,068,131 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 2,068,131 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Liv Jorunn Foss (liv.jorunn.foss@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kristin Eidet Robstad)
+1. **Attestert av fagcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)
+2. **Signert av ansvarlig leder:** Enhetsleder Forebygging (4320-enh-232@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kommunalsjef Oppvekst og utdanning)

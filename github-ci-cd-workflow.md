@@ -159,7 +159,7 @@ jobs:
           import hashlib, json
 
           sample_audit_entry = {
-              'user_upn': 'controller@kristiansand.kommune.no',
+              'user_upn': 'controller@example.com',
               'query_hash': hashlib.sha256(b'Test Query').hexdigest(),
               'decision': 'APPROVED'
           }

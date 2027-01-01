@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Kommunalsjefens stab Kultur og innbyggerdialog
-**Ansvar:** `2000-SJEF-KULTUR` | **Leder:** Camilla Jarlsby (Kommunalsjef Kultur og innbyggerdialog)  
-**E-post:** camilla.jarlsby@kristiansand.kommune.no | **Telefon:** +47 38 00 74 10 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
+**Ansvar:** `2000-SJEF-KULTUR` | **Leder:** Kommunalsjef Kultur og innbyggerdialog  
+**E-post:** 2000-sjef-kultur@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
 **Sektor:** Kultur og innbyggerdialog | **KOSTRA-funksjon:** Funksjon 370, 380, 385  
 **Delegeringsfullmakt:** kr 15,000,000  
-**Sektorcontroller:** Frank Ellingsen / Silje Nordbø (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller / Sektorcontroller Kultur (controller@example.com)  
 
 ---
 

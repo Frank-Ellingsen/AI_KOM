@@ -507,7 +507,7 @@ def locate_hub_resource(resource_type: str = "powerbi", sector: str = "helse") -
                 "title": "Månedlig Kontoutskrift: Enhet 202 Lovisenlev Skole",
                 "file_path": "reports/kontoutskrifter/KONTOUTSKRIFT_4100_ENH_202_M10.html",
                 "spec_guide": "reports/kontoutskrifter/KONTOUTSKRIFT_MAL_ENHETSLEDER_2026.xlsx",
-                "unit": "Enhet 202 (Rektor Trond Jensen)",
+                "unit": "Enhet 202 (Rektor Rektor / Enhetsleder Lovisenlev Skole)",
                 "action_token": "[NAV:konto:4100-ENH-202_10:Åpne Kontoutskrift Lovisenlev Skole]",
                 "description": "Nettbank-kontoutskrift med disponibel saldo, månedens uttak og konkrete råd for ledere uten økonomibakgrunn."
             }
@@ -519,7 +519,7 @@ def locate_hub_resource(resource_type: str = "powerbi", sector: str = "helse") -
                 "title": "Månedlig Kontoutskrift: Enhet 301 Byggesak og Tilsyn",
                 "file_path": "reports/kontoutskrifter/KONTOUTSKRIFT_3300_ENH_301_M10.html",
                 "spec_guide": "reports/kontoutskrifter/KONTOUTSKRIFT_MAL_ENHETSLEDER_2026.xlsx",
-                "unit": "Enhet 301 (Hans Petter Vik)",
+                "unit": "Enhet 301 (Enhetsleder Byggesak & Tilsyn)",
                 "action_token": "[NAV:konto:3300-ENH-301_10:Åpne Kontoutskrift Byggesak]",
                 "description": "Nettbank-kontoutskrift med disponibel saldo, månedens uttak og gebyrinntekter."
             }
@@ -531,7 +531,7 @@ def locate_hub_resource(resource_type: str = "powerbi", sector: str = "helse") -
                 "title": "Månedlig Kontoutskrift: Enhet 401 Strai Sykehjem",
                 "file_path": "reports/kontoutskrifter/KONTOUTSKRIFT_5200_ENH_401_M10.html",
                 "spec_guide": "reports/kontoutskrifter/KONTOUTSKRIFT_MAL_ENHETSLEDER_2026.xlsx",
-                "unit": "Enhet 401 (Solveig Grimstad)",
+                "unit": "Enhet 401 (Enhetsleder Strai Sykehjem)",
                 "action_token": "[NAV:konto:5200-ENH-401_10:Åpne Kontoutskrift Strai Sykehjem]",
                 "description": "Nettbank-kontoutskrift med disponibel saldo, månedens uttak og pedagogiske råd mot vikarmerforbruk."
             }

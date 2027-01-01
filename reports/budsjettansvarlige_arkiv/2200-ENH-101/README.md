@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Kristiansand Folkebibliotek
-**Ansvar:** `2200-ENH-101` | **Leder:** Hege Gabrielsen (Biblioteksjef)  
-**E-post:** hege.gabrielsen@kristiansand.kommune.no | **Telefon:** +47 38 12 49 00 | **Kontorsted:** Rådhusgata 11, 4611 Kristiansand  
+**Ansvar:** `2200-ENH-101` | **Leder:** Biblioteksjef  
+**E-post:** 2200-enh-101@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Rådhusgata 11, 4611 Kristiansand  
 **Sektor:** Kultur og innbyggerdialog | **KOSTRA-funksjon:** Funksjon 370 (Bibliotek)  
 **Delegeringsfullmakt:** kr 1,000,000  
-**Sektorcontroller:** Silje Nordbø (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Kultur (okonomi.controller@example.com)  
 
 ---
 

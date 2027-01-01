@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Tangvall Skole (Ansvar 4107-ENH-206)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Knut Helge Møller (Rektor Tangvall Skole)
+* **Budsjettansvarlig:** Rektor Tangvall Skole
 * **Sektor / Paraply:** Oppvekst-paraplyen
 * **Status YTD:** 🟡 Merforbruk (Moderat observasjon)
 * **Beregnet avvik:** kr -198,268 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et negativt avvik (merforbruk/underskudd) på kr -198,268 YTD. Etter
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Knut Helge Møller (knut.helge.moller@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kristin Eidet Robstad)
+1. **Attestert av fagcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)
+2. **Signert av ansvarlig leder:** Rektor Tangvall Skole (4107-enh-206@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kommunalsjef Oppvekst og utdanning)

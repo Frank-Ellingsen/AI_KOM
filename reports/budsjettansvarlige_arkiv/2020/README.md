@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Lovisenlev Skole (Enhet 2020)
-**Ansvar:** `2020` | **Leder:** Trond Jensen (Rektor / Enhetsleder)  
-**E-post:** trond.jensen@kristiansand.kommune.no | **Telefon:** +47 38 14 42 00 | **Kontorsted:** Marviksveien 90, 4632 Kristiansand (Lund)  
+**Ansvar:** `2020` | **Leder:** Rektor / Enhetsleder Lovisenlev Skole (Rektor / Enhetsleder)  
+**E-post:** 4100-enh-202@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Marviksveien 90, 4632 Kristiansand (Lund)  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 202 (Grunnskole), Funksjon 215 (SFO)  
 **Delegeringsfullmakt:** kr 2,000,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

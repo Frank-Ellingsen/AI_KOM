@@ -85,73 +85,73 @@ SEASONAL_WEIGHTS = [w / total_w for w in SEASONAL_WEIGHTS]
 SEKTOR_MAP = {
     "OPPVEKST": {
         "navn": "Oppvekst og utdanning",
-        "leder": "Kristin Eidet Robstad",
+        "leder": "Kommunalsjef Oppvekst og utdanning",
         "leder_tittel": "Kommunalsjef Oppvekst",
-        "leder_upn": "kristin.robstad@kristiansand.kommune.no",
+        "leder_upn": "4000-sjef-oppv@example.com",
         "paraply_buffer_ansvar": "4000-SJEF-OPPV",
         "paraply_navn": "Oppvekst-paraplyen",
-        "controller": "Frank Ellingsen / Erik Halvorsen",
-        "controller_upn": "frank.ellingsen@kristiansand.kommune.no"
+        "controller": "Senior Financial Controller / Sektorcontroller Oppvekst og utdanning",
+        "controller_upn": "controller@example.com"
     },
     "HELSE": {
         "navn": "Helse og mestring",
-        "leder": "Brede Skeie",
+        "leder": "Kommunalsjef Helse og mestring",
         "leder_tittel": "Kommunalsjef Helse og mestring",
-        "leder_upn": "brede.skeie@kristiansand.kommune.no",
+        "leder_upn": "5000-sjef-helse@example.com",
         "paraply_buffer_ansvar": "5000-SJEF-HELSE",
         "paraply_navn": "Helse- og mestringsparaplyen",
-        "controller": "Frank Ellingsen / Marianne Tellefsen",
-        "controller_upn": "frank.ellingsen@kristiansand.kommune.no"
+        "controller": "Senior Financial Controller / Sektorcontroller Helse og mestring",
+        "controller_upn": "controller@example.com"
     },
     "BYUTVIKLING": {
         "navn": "By- og stedsutvikling",
-        "leder": "Ragnar Evensen",
+        "leder": "Kommunalsjef By- og stedsutvikling",
         "leder_tittel": "Kommunalsjef By- og stedsutvikling",
-        "leder_upn": "ragnar.evensen@kristiansand.kommune.no",
+        "leder_upn": "3000-sjef-byutv@example.com",
         "paraply_buffer_ansvar": "3000-SJEF-BYUTV",
         "paraply_navn": "Byutviklingsparaplyen",
-        "controller": "Frank Ellingsen / Knut Arild Vike",
-        "controller_upn": "frank.ellingsen@kristiansand.kommune.no"
+        "controller": "Senior Financial Controller / Sektorcontroller Byutvikling",
+        "controller_upn": "controller@example.com"
     },
     "KULTUR": {
         "navn": "Kultur og innbyggerdialog",
-        "leder": "Camilla Jarlsby",
+        "leder": "Kommunalsjef Kultur og innbyggerdialog",
         "leder_tittel": "Kommunalsjef Kultur og innbyggerdialog",
-        "leder_upn": "camilla.jarlsby@kristiansand.kommune.no",
+        "leder_upn": "2000-sjef-kultur@example.com",
         "paraply_buffer_ansvar": "2000-SJEF-KULTUR",
         "paraply_navn": "Kultur- og dialogparaplyen",
-        "controller": "Frank Ellingsen / Silje Mæland",
-        "controller_upn": "frank.ellingsen@kristiansand.kommune.no"
+        "controller": "Senior Financial Controller / Sektorcontroller Kultur",
+        "controller_upn": "controller@example.com"
     },
     "ORG_TEK": {
         "navn": "Organisasjon og teknologi",
-        "leder": "Geir A. Askvik",
+        "leder": "Kommunalsjef Organisasjon og teknologi",
         "leder_tittel": "Kommunalsjef Organisasjon og teknologi",
-        "leder_upn": "geir.askvik@kristiansand.kommune.no",
+        "leder_upn": "1000-sjef-orgtek@example.com",
         "paraply_buffer_ansvar": "1000-SJEF-ORGTEK",
         "paraply_navn": "Organisasjons- og teknologiparaplyen",
-        "controller": "Frank Ellingsen / Silje Mæland",
-        "controller_upn": "frank.ellingsen@kristiansand.kommune.no"
+        "controller": "Senior Financial Controller / Sektorcontroller Kultur",
+        "controller_upn": "controller@example.com"
     },
     "OKONOMI": {
         "navn": "Økonomi og virksomhetsstyring",
-        "leder": "Terje Fjellvang",
+        "leder": "Økonomidirektør",
         "leder_tittel": "Økonomidirektør",
-        "leder_upn": "terje.fjellvang@kristiansand.kommune.no",
+        "leder_upn": "6000-dir-okonomi@example.com",
         "paraply_buffer_ansvar": "6000-DIR-OKONOMI",
         "paraply_navn": "Konsern- og finansparaplyen",
-        "controller": "Frank Ellingsen (Senior Controller)",
-        "controller_upn": "frank.ellingsen@kristiansand.kommune.no"
+        "controller": "Senior Financial Controller (Senior Controller)",
+        "controller_upn": "controller@example.com"
     },
     "KONSERN": {
         "navn": "Konsernledelsen / Bystyret",
-        "leder": "Camilla Dunsæd",
+        "leder": "Kommunedirektør",
         "leder_tittel": "Kommunedirektør",
-        "leder_upn": "camilla.dunsaed@kristiansand.kommune.no",
+        "leder_upn": "kommunedirektor@example.com",
         "paraply_buffer_ansvar": "0000-KOMMDIR",
         "paraply_navn": "Totalrammeparaplyen Kristiansand",
-        "controller": "Frank Ellingsen (Senior Controller)",
-        "controller_upn": "frank.ellingsen@kristiansand.kommune.no"
+        "controller": "Senior Financial Controller (Senior Controller)",
+        "controller_upn": "controller@example.com"
     }
 }
 

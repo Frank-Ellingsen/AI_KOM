@@ -286,7 +286,7 @@ def generate_audit_seal(
     and persists the record to SQLite (Audit_AI_Actions).
     """
     timestamp = datetime.now(timezone.utc).isoformat()
-    clean_upn = user_upn.strip() or "ukjent.saksbehandler@kristiansand.kommune.no"
+    clean_upn = user_upn.strip() or "ukjent.saksbehandler@example.com"
     clean_note = mask_pii(user_note)
     clean_rec = mask_pii(recommendation)
 
@@ -384,7 +384,7 @@ def main() -> None:
     # Sidebar
     st.sidebar.header("🔑 Saksbehandler & RLS")
     user_upn = st.sidebar.text_input(
-        "Saksbehandler UPN", "helse.controller@kristiansand.kommune.no"
+        "Saksbehandler UPN", "helse.controller@example.com"
     )
     st.sidebar.info(
         "📌 **Modul:** Ansvar 5200 Helse og Mestring  \n"

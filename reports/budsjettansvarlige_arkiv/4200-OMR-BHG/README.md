@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Barnehageavdelingen (54 barnehager)
-**Ansvar:** `4200-OMR-BHG` | **Leder:** Anne Lise Tønnessen (Barnehagesjef)  
-**E-post:** anne.lise.tonnessen@kristiansand.kommune.no | **Telefon:** +47 38 00 72 30 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
+**Ansvar:** `4200-OMR-BHG` | **Leder:** Barnehagesjef  
+**E-post:** 4200-omr-bhg@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 201 (Barnehager)  
 **Delegeringsfullmakt:** kr 8,000,000  
-**Sektorcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)  
 
 ---
 

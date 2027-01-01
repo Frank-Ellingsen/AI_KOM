@@ -34,14 +34,14 @@ class TestHelseMestringMVP(unittest.TestCase):
     def test_port4_pii_masking_fnr_dnr_account_phone_email(self):
         raw_text = (
             "Saksbehandler Ola Nordmann, fnr 120588 12345, D-nr 52058812345, "
-            "konto 1234.56.78901, tlf +47 987 65 432, epost: test@kristiansand.kommune.no"
+            "konto 1234.56.78901, tlf +47 987 65 432, epost: test@example.com"
         )
         masked = mask_pii(raw_text)
         self.assertNotIn("120588 12345", masked)
         self.assertNotIn("52058812345", masked)
         self.assertNotIn("1234.56.78901", masked)
         self.assertNotIn("987 65 432", masked)
-        self.assertNotIn("test@kristiansand.kommune.no", masked)
+        self.assertNotIn("test@example.com", masked)
         self.assertIn("[SKJERMET_FNR]", masked)
         self.assertIn("[SKJERMET_KONTO]", masked)
         self.assertIn("[SKJERMET_TLF]", masked)
@@ -101,7 +101,7 @@ class TestHelseMestringMVP(unittest.TestCase):
     def test_sha256_audit_seal_and_sqlite_persistence(self):
         with tempfile.TemporaryDirectory() as tmpdir:
             tmp_db = Path(tmpdir) / "test_audit.db"
-            user = "test.controller@kristiansand.kommune.no"
+            user = "test.controller@example.com"
             funksjon = "254"
             rec = "TEST_RECOMMENDATION"
             note = "Kontakt fnr 120588 12345 kontrollert."

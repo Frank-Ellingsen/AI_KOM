@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Døgnomsorg og Sykehjem (Ansvar 5100-OMR-SYKEHJEM)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Mette Syvertsen (Områdeleder Institusjon & Døgnpleie)
+* **Budsjettansvarlig:** Områdeleder Institusjon & Døgnpleie
 * **Sektor / Paraply:** Helse- og mestringsparaplyen
 * **Status YTD:** 🔴 Merforbruk (Kritisk underskudd)
 * **Beregnet avvik:** kr -3,709,159 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et negativt avvik (merforbruk/underskudd) på kr -3,709,159 YTD. Ett
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Mette Syvertsen (mette.syvertsen@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Helse og mestring (Brede Skeie)
+1. **Attestert av fagcontroller:** Senior Financial Controller (controller@example.com)
+2. **Signert av ansvarlig leder:** Områdeleder Institusjon & Døgnpleie (5100-omr-sykehjem@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Helse og mestring

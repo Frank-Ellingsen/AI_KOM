@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Tangvall Skole
-**Ansvar:** `4107-ENH-206` | **Leder:** Knut Helge Møller (Rektor Tangvall Skole)  
-**E-post:** knut.helge.moller@kristiansand.kommune.no | **Telefon:** +47 38 05 52 00 | **Kontorsted:** Hølleveien 210, 4640 Søgne  
+**Ansvar:** `4107-ENH-206` | **Leder:** Rektor Tangvall Skole  
+**E-post:** 4107-enh-206@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Hølleveien 210, 4640 Søgne  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 202  
 **Delegeringsfullmakt:** kr 1,900,000  
-**Sektorcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)  
 
 ---
 

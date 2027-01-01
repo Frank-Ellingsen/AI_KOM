@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Innbyggertorg og Frivillighetssentraler
-**Ansvar:** `2400-ENH-104` | **Leder:** Lars Erik Lørdahl (Enhetsleder Innbyggertorg)  
-**E-post:** lars.erik.lordahl@kristiansand.kommune.no | **Telefon:** +47 38 00 70 00 | **Kontorsted:** Rådhusgata 18, 4611 Kristiansand  
+**Ansvar:** `2400-ENH-104` | **Leder:** Enhetsleder Innbyggertorg  
+**E-post:** 2400-enh-104@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Rådhusgata 18, 4611 Kristiansand  
 **Sektor:** Kultur og innbyggerdialog | **KOSTRA-funksjon:** Funksjon 385 (Frivillighet og innbyggerdialog)  
 **Delegeringsfullmakt:** kr 1,200,000  
-**Sektorcontroller:** Silje Nordbø (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Kultur (okonomi.controller@example.com)  
 
 ---
 

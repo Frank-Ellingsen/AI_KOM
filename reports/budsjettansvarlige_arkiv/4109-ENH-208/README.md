@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Karl Johans Minne Skole
-**Ansvar:** `4109-ENH-208` | **Leder:** Anne Grethe Dahl (Rektor Karl Johans Minne)  
-**E-post:** anne.grethe.dahl@kristiansand.kommune.no | **Telefon:** +47 38 00 49 00 | **Kontorsted:** Tollbodgata 70, 4614 Kristiansand (Kvadraturen)  
+**Ansvar:** `4109-ENH-208` | **Leder:** Rektor Karl Johans Minne  
+**E-post:** 4109-enh-208@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Tollbodgata 70, 4614 Kristiansand (Kvadraturen)  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 202  
 **Delegeringsfullmakt:** kr 1,600,000  
-**Sektorcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)  
 
 ---
 

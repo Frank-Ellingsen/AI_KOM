@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Knuden — Kristiansand Kulturskole
-**Ansvar:** `2310-ENH-103` | **Leder:** Anne Torill Hovden (Rektor Kulturskolen)  
-**E-post:** anne.torill.hovden@kristiansand.kommune.no | **Telefon:** +47 38 14 87 00 | **Kontorsted:** Silokaia 4, 4610 Kristiansand (Knuden)  
+**Ansvar:** `2310-ENH-103` | **Leder:** Rektor Kulturskolen  
+**E-post:** 2310-enh-103@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Silokaia 4, 4610 Kristiansand (Knuden)  
 **Sektor:** Kultur og innbyggerdialog | **KOSTRA-funksjon:** Funksjon 383 (Kulturskole)  
 **Delegeringsfullmakt:** kr 1,400,000  
-**Sektorcontroller:** Silje Nordbø (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Kultur (okonomi.controller@example.com)  
 
 ---
 

@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Ingeniørvesenet (Vann, Avløp & Renovasjon) (Ansvar 3100-DIR-VAR)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Helge Møller (VA-sjef & Kommunalteknisk Direktør)
+* **Budsjettansvarlig:** VA-sjef & Kommunalteknisk Direktør
 * **Sektor / Paraply:** Byutviklingsparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 11,291,495 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 11,291,495 YTD. I
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Knut Arnesen (okonomi.controller@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Helge Møller (helge.moller@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef By- og stedsutvikling (Ragnar Evensen)
+1. **Attestert av fagcontroller:** Sektorcontroller Byutvikling (okonomi.controller@example.com)
+2. **Signert av ansvarlig leder:** VA-sjef & Kommunalteknisk Direktør (3100-dir-var@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef By- og stedsutvikling

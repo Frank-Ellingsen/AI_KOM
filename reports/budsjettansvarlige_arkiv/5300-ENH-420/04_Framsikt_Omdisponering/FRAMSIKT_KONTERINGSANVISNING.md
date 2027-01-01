@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Kristiansand Legevakt & Akuttjeneste (Ansvar 5300-ENH-420)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Dr. Jan Erik Nilsen (Legevaktsjef / Enhetsleder)
+* **Budsjettansvarlig:** Legevaktsjef / Enhetsleder
 * **Sektor / Paraply:** Helse- og mestringsparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 3,156,622 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 3,156,622 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Dr. Jan Erik Nilsen (jan.erik.nilsen@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Helse og mestring (Brede Skeie)
+1. **Attestert av fagcontroller:** Senior Financial Controller (controller@example.com)
+2. **Signert av ansvarlig leder:** Legevaktsjef / Enhetsleder (5300-enh-420@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Helse og mestring

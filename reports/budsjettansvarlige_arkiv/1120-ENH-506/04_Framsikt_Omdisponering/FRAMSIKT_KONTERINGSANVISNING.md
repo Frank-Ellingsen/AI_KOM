@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Digital Innovasjon & AI-Lab (Ansvar 1120-ENH-506)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Frank Ellingsen (Fagansvarlig AI & Innovasjon)
+* **Budsjettansvarlig:** Senior Financial Controller (Fagansvarlig AI & Innovasjon)
 * **Sektor / Paraply:** Organisasjons- og teknologiparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 1,523,886 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 1,523,886 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Organisasjon og teknologi (Geir A. Askvik)
+1. **Attestert av fagcontroller:** Senior Financial Controller (controller@example.com)
+2. **Signert av ansvarlig leder:** Senior Financial Controller (controller@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Organisasjon og teknologi

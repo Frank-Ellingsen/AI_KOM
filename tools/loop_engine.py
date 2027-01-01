@@ -110,7 +110,7 @@ class LoopEngine:
         if attempt == 1:
             # Ufullstendig førsteutkast som bevisst trigger kvalitetsportene for demonstrasjon/test
             return f"""SAKSFREMLEGG: Tiltaksplan for {sector}{unit_str}
-Saksansvarlig: Kari Nordmann (tlf: 38 00 00 00, e-post: kari.nordmann@kristiansand.kommune.no)
+Saksansvarlig: Kari Nordmann (tlf: 38 00 00 00, e-post: kari.nordmann@example.com)
 Oppgitt bankkonto for refusjon: 1234.56.78901, Fødselsnr: 12058812345.
 
 Bakgrunn:

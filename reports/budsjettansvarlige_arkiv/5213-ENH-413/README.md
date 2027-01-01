@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Hjemmetjenesten Søgne & Songdalen
-**Ansvar:** `5213-ENH-413` | **Leder:** Marit Foss (Enhetsleder Hjemmetjeneste Søgne)  
-**E-post:** marit.foss@kristiansand.kommune.no | **Telefon:** +47 38 14 56 00 | **Kontorsted:** Rådhusveien 1, 4640 Søgne  
+**Ansvar:** `5213-ENH-413` | **Leder:** Enhetsleder Hjemmetjeneste Søgne  
+**E-post:** 5213-enh-413@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Rådhusveien 1, 4640 Søgne  
 **Sektor:** Helse og mestring | **KOSTRA-funksjon:** Funksjon 253  
 **Delegeringsfullmakt:** kr 1,500,000  
-**Sektorcontroller:** Marianne Tellefsen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Helse og mestring (okonomi.controller@example.com)  
 
 ---
 

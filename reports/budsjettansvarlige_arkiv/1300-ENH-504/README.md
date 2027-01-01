@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Kommunikasjon, Presse og Mediekontakt
-**Ansvar:** `1300-ENH-504` | **Leder:** Ingeborg Aas (Kommunikasjonssjef)  
-**E-post:** ingeborg.aas@kristiansand.kommune.no | **Telefon:** +47 38 00 70 70 | **Kontorsted:** Rådhuset, Rådhusgata 18, 4611 Kristiansand  
+**Ansvar:** `1300-ENH-504` | **Leder:** Kommunikasjonssjef  
+**E-post:** 1300-enh-504@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Rådhuset, Rådhusgata 18, 4611 Kristiansand  
 **Sektor:** Organisasjon og teknologi | **KOSTRA-funksjon:** Funksjon 180 (Informasjon og webformidling)  
 **Delegeringsfullmakt:** kr 1,500,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

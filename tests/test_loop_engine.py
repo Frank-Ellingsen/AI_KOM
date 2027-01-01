@@ -9,13 +9,13 @@ from tools.loop_engine import LoopEngine, mask_pii_text, EvaluatorReport
 
 
 def test_pii_masking():
-    raw_text = "Saksbehandler Ola Nordmann (12058812345, ola@kristiansand.kommune.no) konto 1234.56.78901."
+    raw_text = "Saksbehandler Ola Nordmann (12058812345, ola@example.com) konto 1234.56.78901."
     masked = mask_pii_text(raw_text)
     assert "12058812345" not in masked
     assert "[SKJERMET_FNR]" in masked
     assert "1234.56.78901" not in masked
     assert "[SKJERMET_KONTO]" in masked
-    assert "ola@kristiansand.kommune.no" not in masked
+    assert "ola@example.com" not in masked
     assert "[SKJERMET_EPOST]" in masked
 
 

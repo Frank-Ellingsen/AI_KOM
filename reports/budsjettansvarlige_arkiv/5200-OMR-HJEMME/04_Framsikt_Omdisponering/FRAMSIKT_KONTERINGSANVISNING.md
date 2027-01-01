@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Hjemmetjenester og rehabilitering (Ansvar 5200-OMR-HJEMME)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Arve Sætre (Områdeleder Hjemmetjenester)
+* **Budsjettansvarlig:** Områdeleder Hjemmetjenester
 * **Sektor / Paraply:** Helse- og mestringsparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 11,291,495 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 11,291,495 YTD. I
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Marianne Tellefsen (okonomi.controller@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Arve Sætre (arve.saetre@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Helse og mestring (Brede Skeie)
+1. **Attestert av fagcontroller:** Sektorcontroller Helse og mestring (okonomi.controller@example.com)
+2. **Signert av ansvarlig leder:** Områdeleder Hjemmetjenester (5200-omr-hjemme@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Helse og mestring

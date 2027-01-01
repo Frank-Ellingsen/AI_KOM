@@ -52,7 +52,7 @@ if __name__ == "__main__":
     # Eksempel på typisk bilagstekst fra Visma/Agresso i en kommune:
     test_bilag = (
         "Ref: Ole Hansen, fnr 12058412345. Utbetaling av sykelønnsrefusjon til kontonr 1234.56.78903. "
-        "Ved spørsmål kontakt saksbehandler på ole.hansen@kristiansand.kommune.no eller tlf 98765432."
+        "Ved spørsmål kontakt saksbehandler på ole.hansen@example.com eller tlf 98765432."
     )
     
     print("======================================================================")

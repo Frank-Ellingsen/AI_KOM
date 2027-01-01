@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Byplan og Samfunnsutvikling
-**Ansvar:** `3210-ENH-303` | **Leder:** Tor-Inge Hjemdal (Enhetsleder Byplan)  
-**E-post:** tor.inge.hjemdal@kristiansand.kommune.no | **Telefon:** +47 38 00 73 70 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
+**Ansvar:** `3210-ENH-303` | **Leder:** Enhetsleder Byplan  
+**E-post:** 3210-enh-303@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
 **Sektor:** By- og stedsutvikling | **KOSTRA-funksjon:** Funksjon 301  
 **Delegeringsfullmakt:** kr 1,500,000  
-**Sektorcontroller:** Knut Arnesen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Byutvikling (okonomi.controller@example.com)  
 
 ---
 

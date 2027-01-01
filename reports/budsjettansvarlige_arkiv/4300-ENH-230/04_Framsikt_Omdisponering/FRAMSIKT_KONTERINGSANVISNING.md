@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Pedagogisk-Psykologisk Tjeneste (PPT) (Ansvar 4300-ENH-230)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Gisle Eikeland (Leder PPT)
+* **Budsjettansvarlig:** Leder PPT
 * **Sektor / Paraply:** Oppvekst-paraplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 2,068,131 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 2,068,131 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Gisle Eikeland (gisle.eikeland@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kristin Eidet Robstad)
+1. **Attestert av fagcontroller:** Senior Financial Controller (controller@example.com)
+2. **Signert av ansvarlig leder:** Leder PPT (4300-enh-230@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kommunalsjef Oppvekst og utdanning)

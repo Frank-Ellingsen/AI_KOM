@@ -48,9 +48,9 @@ SEKTOR_META = {
         "navn": "Helse og mestring",
         "kode": "HELSE",
         "sjef_ansvar": "5000-SJEF-HELSE",
-        "sjef_navn": "Brede Skeie",
-        "sjef_epost": "brede.skeie@kristiansand.kommune.no",
-        "controller": "Frank Ellingsen",
+        "sjef_navn": "Kommunalsjef Helse og mestring",
+        "sjef_epost": "5000-sjef-helse@example.com",
+        "controller": "Senior Financial Controller",
         "buffer_nok": 18500000.0,
         "funksjon": "254"
     },
@@ -58,9 +58,9 @@ SEKTOR_META = {
         "navn": "Oppvekst og utdanning",
         "kode": "OPPVEKST",
         "sjef_ansvar": "4000-SJEF-OPPV",
-        "sjef_navn": "Kristin Eidet Robstad",
-        "sjef_epost": "kristin.eidet.robstad@kristiansand.kommune.no",
-        "controller": "Frank Ellingsen",
+        "sjef_navn": "Kommunalsjef Oppvekst og utdanning",
+        "sjef_epost": "4000-sjef-oppv@example.com",
+        "controller": "Senior Financial Controller",
         "buffer_nok": 14200000.0,
         "funksjon": "202"
     },
@@ -68,9 +68,9 @@ SEKTOR_META = {
         "navn": "By- og stedsutvikling",
         "kode": "BYUTVIKLING",
         "sjef_ansvar": "3000-SJEF-BYUTV",
-        "sjef_navn": "Ragnar Evensen",
-        "sjef_epost": "ragnar.evensen@kristiansand.kommune.no",
-        "controller": "Frank Ellingsen",
+        "sjef_navn": "Kommunalsjef By- og stedsutvikling",
+        "sjef_epost": "3000-sjef-byutv@example.com",
+        "controller": "Senior Financial Controller",
         "buffer_nok": 9500000.0,
         "funksjon": "301"
     },
@@ -78,9 +78,9 @@ SEKTOR_META = {
         "navn": "Kultur og innbyggerdialog",
         "kode": "KULTUR",
         "sjef_ansvar": "2000-SJEF-KULTUR",
-        "sjef_navn": "Camilla Jarlsby",
-        "sjef_epost": "camilla.jarlsby@kristiansand.kommune.no",
-        "controller": "Frank Ellingsen",
+        "sjef_navn": "Kommunalsjef Kultur og innbyggerdialog",
+        "sjef_epost": "2000-sjef-kultur@example.com",
+        "controller": "Senior Financial Controller",
         "buffer_nok": 4800000.0,
         "funksjon": "231"
     },
@@ -88,9 +88,9 @@ SEKTOR_META = {
         "navn": "Organisasjon og teknologi",
         "kode": "ORG_TEK",
         "sjef_ansvar": "1000-SJEF-ORGTEK",
-        "sjef_navn": "Geir Askvik",
-        "sjef_epost": "geir.askvik@kristiansand.kommune.no",
-        "controller": "Frank Ellingsen",
+        "sjef_navn": "Kommunalsjef Organisasjon og teknologi",
+        "sjef_epost": "1000-sjef-orgtek@example.com",
+        "controller": "Senior Financial Controller",
         "buffer_nok": 5200000.0,
         "funksjon": "120"
     },
@@ -98,9 +98,9 @@ SEKTOR_META = {
         "navn": "Konsernledelse & Finans",
         "kode": "KONSERN",
         "sjef_ansvar": "0000-KOMMDIR",
-        "sjef_navn": "Camilla Dunsæd",
-        "sjef_epost": "camilla.dunsaed@kristiansand.kommune.no",
-        "controller": "Frank Ellingsen",
+        "sjef_navn": "Kommunedirektør",
+        "sjef_epost": "kommunedirektor@example.com",
+        "controller": "Senior Financial Controller",
         "buffer_nok": 35000000.0,
         "funksjon": "100"
     }
@@ -146,23 +146,23 @@ def compute_omdisponering_for_sector(sektor_kode: str, periode: str = "2026-M10"
     if not niva3_units:
         if sektor_kode == "HELSE":
             niva3_units = [
-                {"ansvar_id": "5200-ENH-401", "enhet_navn": "Strai Sykehjem & Omsorgsboliger", "navn": "Solveig Grimstad", "aarsbudsjett_kr": 38500000.0, "kostra_funksjon": "254"},
-                {"ansvar_id": "5230-ENH-404", "enhet_navn": "Presteheia Omsorgssenter", "navn": "Kari Vesterhus", "aarsbudsjett_kr": 29400000.0, "kostra_funksjon": "254"},
-                {"ansvar_id": "5220-ENH-403", "enhet_navn": "Bo- og Miljøtjenester Sørlandsparken", "navn": "Christian Holte", "aarsbudsjett_kr": 42000000.0, "kostra_funksjon": "253"},
-                {"ansvar_id": "5210-ENH-402", "enhet_navn": "Hjemmetjenesten Vågsbygd", "navn": "Berit Olsen", "aarsbudsjett_kr": 34000000.0, "kostra_funksjon": "254"},
-                {"ansvar_id": "5211-ENH-411", "enhet_navn": "Hjemmetjenesten Lund & Sentrum", "navn": "Kirsten Moe", "aarsbudsjett_kr": 36000000.0, "kostra_funksjon": "254"}
+                {"ansvar_id": "5200-ENH-401", "enhet_navn": "Strai Sykehjem & Omsorgsboliger", "navn": "Enhetsleder Strai Sykehjem", "aarsbudsjett_kr": 38500000.0, "kostra_funksjon": "254"},
+                {"ansvar_id": "5230-ENH-404", "enhet_navn": "Presteheia Omsorgssenter", "navn": "Enhetsleder Presteheia Omsorgssenter", "aarsbudsjett_kr": 29400000.0, "kostra_funksjon": "254"},
+                {"ansvar_id": "5220-ENH-403", "enhet_navn": "Bo- og Miljøtjenester Sørlandsparken", "navn": "Enhetsleder Bo & Miljø", "aarsbudsjett_kr": 42000000.0, "kostra_funksjon": "253"},
+                {"ansvar_id": "5210-ENH-402", "enhet_navn": "Hjemmetjenesten Vågsbygd", "navn": "Enhetsleder Hjemmetjeneste Vågsbygd", "aarsbudsjett_kr": 34000000.0, "kostra_funksjon": "254"},
+                {"ansvar_id": "5211-ENH-411", "enhet_navn": "Hjemmetjenesten Lund & Sentrum", "navn": "Enhetsleder Hjemmetjeneste Lund", "aarsbudsjett_kr": 36000000.0, "kostra_funksjon": "254"}
             ]
         elif sektor_kode == "OPPVEKST":
             niva3_units = [
-                {"ansvar_id": "4100-ENH-202", "enhet_navn": "Lovisenlund Skole", "navn": "Trond Jensen", "aarsbudsjett_kr": 45000000.0, "kostra_funksjon": "202"},
+                {"ansvar_id": "4100-ENH-202", "enhet_navn": "Lovisenlund Skole", "navn": "Rektor / Enhetsleder Lovisenlev Skole", "aarsbudsjett_kr": 45000000.0, "kostra_funksjon": "202"},
                 {"ansvar_id": "4101-ENH-203", "enhet_navn": "Vågsbygd Skole", "navn": "Marianne Lauvås", "aarsbudsjett_kr": 52000000.0, "kostra_funksjon": "202"},
                 {"ansvar_id": "4102-ENH-204", "enhet_navn": "Havlimyra Ungdomsskole", "navn": "Knut Erik Tangen", "aarsbudsjett_kr": 38000000.0, "kostra_funksjon": "202"},
                 {"ansvar_id": "4210-ENH-211", "enhet_navn": "Lund Barnehage", "navn": "Eva Gran", "aarsbudsjett_kr": 22000000.0, "kostra_funksjon": "211"}
             ]
         else:
             niva3_units = [
-                {"ansvar_id": "3300-ENH-301", "enhet_navn": "Byggesak og Tilsyn", "navn": "Hans Petter Vik", "aarsbudsjett_kr": 32000000.0, "kostra_funksjon": "301"},
-                {"ansvar_id": "3100-ENH-302", "enhet_navn": "VAR Ingeniørvesen", "navn": "Inger Johanne Foss", "aarsbudsjett_kr": 145000000.0, "kostra_funksjon": "340"}
+                {"ansvar_id": "3300-ENH-301", "enhet_navn": "Byggesak og Tilsyn", "navn": "Enhetsleder Byggesak & Tilsyn", "aarsbudsjett_kr": 32000000.0, "kostra_funksjon": "301"},
+                {"ansvar_id": "3100-ENH-302", "enhet_navn": "VAR Ingeniørvesen", "navn": "Enhetsleder VAR Ingeniørvesen", "aarsbudsjett_kr": 145000000.0, "kostra_funksjon": "340"}
             ]
 
     # Modellering av avvik per enhet for M10
@@ -282,7 +282,7 @@ def compute_omdisponering_for_sector(sektor_kode: str, periode: str = "2026-M10"
                 "belop_nok": -u["surplus_given"],
                 "tekst": f"Frigjøring av mindreforbruk {u['enhet_navn']} til sektorbuffer",
                 "attestant_upn": meta["sjef_epost"],
-                "controller_upn": "frank.ellingsen@kristiansand.kommune.no",
+                "controller_upn": "controller@example.com",
                 "status": "FORSLAG_TIL_KOMMUNALSJEF"
             })
             # Mottaker: Kommunalsjefens buffer
@@ -297,7 +297,7 @@ def compute_omdisponering_for_sector(sektor_kode: str, periode: str = "2026-M10"
                 "belop_nok": u["surplus_given"],
                 "tekst": f"Tilførsel felles reservepott {meta['navn']}",
                 "attestant_upn": meta["sjef_epost"],
-                "controller_upn": "frank.ellingsen@kristiansand.kommune.no",
+                "controller_upn": "controller@example.com",
                 "status": "FORSLAG_TIL_KOMMUNALSJEF"
             })
 
@@ -321,7 +321,7 @@ def compute_omdisponering_for_sector(sektor_kode: str, periode: str = "2026-M10"
                 "belop_nok": -allocation,
                 "tekst": f"Omdisponering fra bufferpott {meta['navn']} jf. § 14-5",
                 "attestant_upn": meta["sjef_epost"],
-                "controller_upn": "frank.ellingsen@kristiansand.kommune.no",
+                "controller_upn": "controller@example.com",
                 "status": "FORSLAG_TIL_KOMMUNALSJEF"
             })
             # Mottaker: Enheten
@@ -336,7 +336,7 @@ def compute_omdisponering_for_sector(sektor_kode: str, periode: str = "2026-M10"
                 "belop_nok": allocation,
                 "tekst": f"Rammestyrking vikarbudsjett {u['enhet_navn']} etter lokale tiltak",
                 "attestant_upn": meta["sjef_epost"],
-                "controller_upn": "frank.ellingsen@kristiansand.kommune.no",
+                "controller_upn": "controller@example.com",
                 "status": "FORSLAG_TIL_KOMMUNALSJEF"
             })
 

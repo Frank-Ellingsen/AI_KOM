@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Strai Sykehjem — Somatisk Korttidsavd.
-**Ansvar:** `5202-SEK-KORTTID` | **Leder:** Lars Klev (Avdelingsleder Somatikk & Korttid)  
-**E-post:** lars.klev@kristiansand.kommune.no | **Telefon:** +47 38 00 84 12 | **Kontorsted:** Strai Helsehus, 1. etasje  
+**Ansvar:** `5202-SEK-KORTTID` | **Leder:** Avdelingsleder Korttid (Avdelingsleder Somatikk & Korttid)  
+**E-post:** avdelingsleder.korttid@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Strai Helsehus, 1. etasje  
 **Sektor:** Helse og mestring | **KOSTRA-funksjon:** 254 Somatisk pleie  
 **Delegeringsfullmakt:** kr 250,000  
-**Sektorcontroller:** Marianne Tellefsen (marianne.tellefsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Helse og mestring (controller.helse@example.com)  
 
 ---
 
@@ -32,5 +32,5 @@
    - Interaktivt nettleserdashboard for denne enheten
 
 ---
-*Returkanal for avviksnotater:* `solveig.grimstad@kristiansand.kommune.no`  
+*Returkanal for avviksnotater:* `5200-enh-401@example.com`  
 *Returfrist:* **M+3 virkedag kl. 12:00**

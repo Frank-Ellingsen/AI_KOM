@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Vågsbygd Skole
-**Ansvar:** `4101-ENH-203` | **Leder:** Mona Lindstrøm (Rektor Vågsbygd Skole)  
-**E-post:** mona.lindstrom@kristiansand.kommune.no | **Telefon:** +47 38 00 41 00 | **Kontorsted:** Vågsbygd Ringvei 100, 4621 Kristiansand  
+**Ansvar:** `4101-ENH-203` | **Leder:** Rektor Vågsbygd Skole  
+**E-post:** 4101-enh-203@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Vågsbygd Ringvei 100, 4621 Kristiansand  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 202  
 **Delegeringsfullmakt:** kr 1,800,000  
-**Sektorcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)  
 
 ---
 

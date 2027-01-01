@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Avlastningstjenesten og Barneboliger
-**Ansvar:** `5225-ENH-425` | **Leder:** Silje Nordbø (Enhetsleder Avlastning)  
-**E-post:** silje.nordbo@kristiansand.kommune.no | **Telefon:** +47 38 00 75 00 | **Kontorsted:** Justnesveien 14, 4634 Kristiansand  
+**Ansvar:** `5225-ENH-425` | **Leder:** Enhetsleder Avlastning  
+**E-post:** 5225-enh-425@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Justnesveien 14, 4634 Kristiansand  
 **Sektor:** Helse og mestring | **KOSTRA-funksjon:** Funksjon 253  
 **Delegeringsfullmakt:** kr 1,400,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

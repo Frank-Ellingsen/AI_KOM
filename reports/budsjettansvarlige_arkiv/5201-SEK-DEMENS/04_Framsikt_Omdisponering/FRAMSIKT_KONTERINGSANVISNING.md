@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Strai Sykehjem — Avd. Demens (Ansvar 5201-SEK-DEMENS)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Tone Røyseland (Avdelingsleder Demensavdelingen)
+* **Budsjettansvarlig:** Avdelingsleder Demens (Avdelingsleder Demensavdelingen)
 * **Sektor / Paraply:** Helse- og mestringsparaplyen
 * **Status YTD:** 🟡 Merforbruk (Moderat observasjon)
 * **Beregnet avvik:** kr -143,580 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et negativt avvik (merforbruk/underskudd) på kr -143,580 YTD. Etter
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Marianne Tellefsen (marianne.tellefsen@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Tone Røyseland (tone.royseland@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Helse og mestring (Brede Skeie)
+1. **Attestert av fagcontroller:** Sektorcontroller Helse og mestring (controller.helse@example.com)
+2. **Signert av ansvarlig leder:** Avdelingsleder Demens (avdelingsleder.demens@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Helse og mestring

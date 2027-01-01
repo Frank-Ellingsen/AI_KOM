@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Grim Ungdomsskole
-**Ansvar:** `4102-ENH-204` | **Leder:** Espen Birkeland (Rektor Grim Ungdomsskole)  
-**E-post:** espen.birkeland@kristiansand.kommune.no | **Telefon:** +47 38 00 43 00 | **Kontorsted:** Møllevannsveien 52, 4617 Kristiansand  
+**Ansvar:** `4102-ENH-204` | **Leder:** Rektor Grim Ungdomsskole  
+**E-post:** 4102-enh-204@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Møllevannsveien 52, 4617 Kristiansand  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 202  
 **Delegeringsfullmakt:** kr 1,800,000  
-**Sektorcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)  
 
 ---
 

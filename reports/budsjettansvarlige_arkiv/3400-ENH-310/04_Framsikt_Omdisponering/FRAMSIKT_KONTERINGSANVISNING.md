@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Eiendomsforvaltning & Drift (Ansvar 3400-ENH-310)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Kari Anne Krog (Enhetsleder Eiendom)
+* **Budsjettansvarlig:** Enhetsleder Eiendom
 * **Sektor / Paraply:** Byutviklingsparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 5,986,696 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 5,986,696 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Kari Anne Krog (kari.anne.krog@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef By- og stedsutvikling (Ragnar Evensen)
+1. **Attestert av fagcontroller:** Senior Financial Controller (controller@example.com)
+2. **Signert av ansvarlig leder:** Enhetsleder Eiendom (3400-enh-310@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef By- og stedsutvikling

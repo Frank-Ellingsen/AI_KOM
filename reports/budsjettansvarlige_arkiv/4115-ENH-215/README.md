@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Slettheia Skole
-**Ansvar:** `4115-ENH-215` | **Leder:** Kari Mette Vike (Rektor Slettheia Skole)  
-**E-post:** kari.mette.vike@kristiansand.kommune.no | **Telefon:** +47 38 00 55 00 | **Kontorsted:** Gislemyrveien 2, 4626 Kristiansand  
+**Ansvar:** `4115-ENH-215` | **Leder:** Rektor Slettheia Skole  
+**E-post:** 4115-enh-215@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Gislemyrveien 2, 4626 Kristiansand  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 202  
 **Delegeringsfullmakt:** kr 1,500,000  
-**Sektorcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)  
 
 ---
 

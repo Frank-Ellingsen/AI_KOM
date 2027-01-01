@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Plan- og bygningsetaten (Ansvar 3200-DIR-PLAN)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Einar Jørgensen (Områdeleder Byplan & Byggesak)
+* **Budsjettansvarlig:** Områdeleder Byplan & Byggesak
 * **Sektor / Paraply:** Byutviklingsparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 4,234,311 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 4,234,311 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Knut Arnesen (okonomi.controller@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Einar Jørgensen (einar.jorgensen@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef By- og stedsutvikling (Ragnar Evensen)
+1. **Attestert av fagcontroller:** Sektorcontroller Byutvikling (okonomi.controller@example.com)
+2. **Signert av ansvarlig leder:** Områdeleder Byplan & Byggesak (3200-dir-plan@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef By- og stedsutvikling

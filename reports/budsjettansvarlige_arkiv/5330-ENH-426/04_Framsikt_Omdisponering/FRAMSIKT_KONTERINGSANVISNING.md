@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Hverdagsrehabilitering & Velferdsteknologi (Ansvar 5330-ENH-426)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Knut Arild Moe (Enhetsleder Hverdagsrehab)
+* **Budsjettansvarlig:** Enhetsleder Hverdagsrehab
 * **Sektor / Paraply:** Helse- og mestringsparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 1,741,584 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 1,741,584 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Marianne Tellefsen (okonomi.controller@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Knut Arild Moe (knut.arild.moe@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Helse og mestring (Brede Skeie)
+1. **Attestert av fagcontroller:** Sektorcontroller Helse og mestring (okonomi.controller@example.com)
+2. **Signert av ansvarlig leder:** Enhetsleder Hverdagsrehab (5330-enh-426@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Helse og mestring

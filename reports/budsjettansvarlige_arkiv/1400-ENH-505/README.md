@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Politisk Sekretariat og Juridisk Kontor
-**Ansvar:** `1400-ENH-505` | **Leder:** Magne Håland (Bystyresekretær / Juridisk sjef)  
-**E-post:** magne.haland@kristiansand.kommune.no | **Telefon:** +47 38 00 70 30 | **Kontorsted:** Rådhuset, Rådhusgata 18, 4611 Kristiansand  
+**Ansvar:** `1400-ENH-505` | **Leder:** Bystyresekretær / Juridisk sjef  
+**E-post:** 1400-enh-505@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Rådhuset, Rådhusgata 18, 4611 Kristiansand  
 **Sektor:** Organisasjon og teknologi | **KOSTRA-funksjon:** Funksjon 100 (Politisk sekretariat og bystyresaker)  
 **Delegeringsfullmakt:** kr 1,800,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

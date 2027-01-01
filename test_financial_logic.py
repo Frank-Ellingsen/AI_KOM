@@ -157,7 +157,7 @@ class TestFinancialLogicAndGovernance(unittest.TestCase):
 
     def test_audit_log_sha256_verification(self):
         """Verify cryptographic SHA-256 seal integrity for EU AI Act compliance."""
-        record = generate_audit_record("controller@kristiansand.kommune.no", "Sjekk avvik på ansvar 202", "APPROVED")
+        record = generate_audit_record("controller@example.com", "Sjekk avvik på ansvar 202", "APPROVED")
         
         payload = f"{record['timestamp']}|{record['user_upn']}|{record['query_hash']}|{record['decision']}"
         expected_seal = hashlib.sha256(payload.encode("utf-8")).hexdigest()

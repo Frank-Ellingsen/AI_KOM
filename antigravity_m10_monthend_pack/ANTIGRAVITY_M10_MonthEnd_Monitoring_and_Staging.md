@@ -85,7 +85,7 @@ Authorization: Bearer <Controller_JWT_Token>
 
 {
   "periode": "2026-M10",
-  "approved_by": "frank.ellingsen@kristiansand.kommune.no",
+  "approved_by": "controller@example.com",
   "role": "Senior_Controller",
   "run_options": {
     "scrub_pii": true,

@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Hånes Skole (Ansvar 4114-ENH-214)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Rune Simonsen (Rektor Hånes Skole)
+* **Budsjettansvarlig:** Rektor Hånes Skole
 * **Sektor / Paraply:** Oppvekst-paraplyen
 * **Status YTD:** 🟡 Merforbruk (Moderat observasjon)
 * **Beregnet avvik:** kr -158,614 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et negativt avvik (merforbruk/underskudd) på kr -158,614 YTD. Etter
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Rune Simonsen (rune.simonsen@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kristin Eidet Robstad)
+1. **Attestert av fagcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)
+2. **Signert av ansvarlig leder:** Rektor Hånes Skole (4114-enh-214@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kommunalsjef Oppvekst og utdanning)

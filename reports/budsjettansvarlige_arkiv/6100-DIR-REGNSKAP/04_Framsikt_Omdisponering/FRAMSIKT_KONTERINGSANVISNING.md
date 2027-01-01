@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Konsernregnskap & Finansforvaltning (Ansvar 6100-DIR-REGNSKAP)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Bente Gundersen (Konsernregnskapssjef)
+* **Budsjettansvarlig:** Konsernregnskapssjef
 * **Sektor / Paraply:** Konsern- og finansparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 13,643,890 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 13,643,890 YTD. I
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Bente Gundersen (bente.gundersen@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Økonomidirektør (Terje Fjellvang)
+1. **Attestert av fagcontroller:** Senior Financial Controller (controller@example.com)
+2. **Signert av ansvarlig leder:** Konsernregnskapssjef (6100-dir-regnskap@example.com)
+3. **Endelig rammegodkjenning:** Økonomidirektør

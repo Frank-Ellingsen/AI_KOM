@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Geodata og Oppmåling
-**Ansvar:** `3220-ENH-304` | **Leder:** Stian Arnesen (Enhetsleder Geodata)  
-**E-post:** stian.arnesen@kristiansand.kommune.no | **Telefon:** +47 38 00 73 95 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
+**Ansvar:** `3220-ENH-304` | **Leder:** Enhetsleder Geodata  
+**E-post:** 3220-enh-304@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
 **Sektor:** By- og stedsutvikling | **KOSTRA-funksjon:** Funksjon 312  
 **Delegeringsfullmakt:** kr 1,200,000  
-**Sektorcontroller:** Knut Arnesen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Byutvikling (okonomi.controller@example.com)  
 
 ---
 

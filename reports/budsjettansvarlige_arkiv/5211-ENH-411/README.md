@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Hjemmetjenesten Lund & Sentrum
-**Ansvar:** `5211-ENH-411` | **Leder:** Kirsten Moe (Enhetsleder Hjemmetjeneste Lund)  
-**E-post:** kirsten.moe@kristiansand.kommune.no | **Telefon:** +47 38 00 72 00 | **Kontorsted:** Marviksveien 18, 4631 Kristiansand  
+**Ansvar:** `5211-ENH-411` | **Leder:** Enhetsleder Hjemmetjeneste Lund  
+**E-post:** 5211-enh-411@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Marviksveien 18, 4631 Kristiansand  
 **Sektor:** Helse og mestring | **KOSTRA-funksjon:** Funksjon 253  
 **Delegeringsfullmakt:** kr 1,500,000  
-**Sektorcontroller:** Marianne Tellefsen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Helse og mestring (okonomi.controller@example.com)  
 
 ---
 

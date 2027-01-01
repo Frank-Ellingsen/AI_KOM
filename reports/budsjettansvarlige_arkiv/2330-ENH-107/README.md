@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Sørlandets Kunstmuseum / Kunstsilo
-**Ansvar:** `2330-ENH-107` | **Leder:** Eva Danielsen (Virksomhetskoordinator)  
-**E-post:** eva.danielsen@kristiansand.kommune.no | **Telefon:** +47 38 07 49 00 | **Kontorsted:** Silokaia 2, 4610 Kristiansand (Kunstsilo)  
+**Ansvar:** `2330-ENH-107` | **Leder:** Virksomhetskoordinator  
+**E-post:** 2330-enh-107@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Silokaia 2, 4610 Kristiansand (Kunstsilo)  
 **Sektor:** Kultur og innbyggerdialog | **KOSTRA-funksjon:** Funksjon 375 (Museum og galleri)  
 **Delegeringsfullmakt:** kr 1,200,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

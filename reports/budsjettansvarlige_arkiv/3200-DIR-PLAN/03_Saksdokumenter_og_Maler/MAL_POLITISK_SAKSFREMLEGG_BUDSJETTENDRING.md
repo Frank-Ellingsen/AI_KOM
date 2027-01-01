@@ -1,6 +1,6 @@
 # 🏛️ SAKSFREMLEGG: BUDSJETTENDRING OG OMDISPONERING
 **Arkivsak:** 26/08940-1 | **Møtedato:** 28. september 2026 | **Utvalg:** Formannskapet / Bystyret  
-**Saksbehandler:** Rådgiver Økonomistyring / Frank Ellingsen  
+**Saksbehandler:** Rådgiver Økonomistyring / Senior Financial Controller  
 **Hjemmel:** Kommuneloven § 14-5 (Handleplikt) & § 14-6 (Bruttoprinsippet)
 
 ---

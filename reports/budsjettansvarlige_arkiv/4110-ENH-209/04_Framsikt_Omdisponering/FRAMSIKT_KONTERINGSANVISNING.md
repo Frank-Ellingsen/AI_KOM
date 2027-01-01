@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Presteheia Skole (Ansvar 4110-ENH-209)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Helge Torvund (Rektor Presteheia Skole)
+* **Budsjettansvarlig:** Rektor Presteheia Skole
 * **Sektor / Paraply:** Oppvekst-paraplyen
 * **Status YTD:** 🟡 Merforbruk (Moderat observasjon)
 * **Beregnet avvik:** kr -162,219 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et negativt avvik (merforbruk/underskudd) på kr -162,219 YTD. Etter
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Helge Torvund (helge.torvund@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kristin Eidet Robstad)
+1. **Attestert av fagcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)
+2. **Signert av ansvarlig leder:** Rektor Presteheia Skole (4110-enh-209@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kommunalsjef Oppvekst og utdanning)

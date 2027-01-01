@@ -87,7 +87,7 @@ def test_rag_eval_pii_zero_leakage():
     syntetiske_personopplysninger = [
         ("Ansatt Kari Nordmann med fnr 12058512345 har overtid.", "12058512345", "[SKJERMET FNR]"),
         ("Kontakt enhetsleder på tlf 99887766 for godkjenning.", "99887766", "[SKJERMET TLF]"),
-        ("Send bekreftelse til saksbehandler frank.ellingsen@kristiansand.kommune.no snarest.", "frank.ellingsen@kristiansand.kommune.no", "[SKJERMET E-POST]"),
+        ("Send bekreftelse til saksbehandler controller@example.com snarest.", "controller@example.com", "[SKJERMET E-POST]"),
     ]
 
     for raw, secret, masked_token in syntetiske_personopplysninger:

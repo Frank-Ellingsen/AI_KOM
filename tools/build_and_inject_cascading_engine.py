@@ -105,12 +105,12 @@ def enrich_unit(u):
         c['p50'] = c['eac']
         c['p90'] = int(c['eac'] * 1.015)
         c['forbrukPct'] = round(c['ac'] / c['ramme'] * 100, 1)
-        c['epost'] = f"{c['id'].lower()}@kristiansand.kommune.no"
-        c['telefon'] = "+47 38 00 70 00"
+        c['epost'] = f"{c['id'].lower()}@example.com"
+        c['telefon'] = "+47 00 00 00 00"
         c['controller'] = "Frank Ellingsen"
         c['kontor'] = "Kristiansand"
         c['returfrist'] = "M+10 virkedag"
-        c['returkanal'] = "okonomi@kristiansand.kommune.no"
+        c['returkanal'] = "okonomi@example.com"
         c['sparkline'] = [round(c['pv']/9/1000000, 1)] * 9
         c['diagnose'] = {"summary": diag_summary, "drivers": diag_drivers, "lovhjemmel": "Kommuneloven § 14-5"}
         c['prognose'] = {"eac": f"{c['eac']:,}".replace(',', ' ') + " kr", "vac": f"{c['vac']:,}".replace(',', ' ') + " kr", "status": status_txt}
@@ -128,12 +128,12 @@ def enrich_unit(u):
         "ansvar": u['ansvar'],
         "kostra": u['kostra'],
         "fullmakt": u['fullmakt'],
-        "epost": f"{u['leder'].lower().replace(' ', '.').replace('ø','o').replace('å','a').replace('æ','ae')}@kristiansand.kommune.no",
-        "telefon": "+47 38 00 70 00",
-        "controller": "Frank Ellingsen",
+        "epost": f"{u['leder'].lower().replace(' ', '.').replace('ø','o').replace('å','a').replace('æ','ae')}@example.com",
+        "telefon": "+47 00 00 00 00",
+        "controller": "Senior Financial Controller",
         "kontor": "Kristiansand",
         "returfrist": "M+10 virkedag",
-        "returkanal": "okonomi@kristiansand.kommune.no",
+        "returkanal": "okonomi@example.com",
         "ramme": ramme,
         "pv": pv,
         "ac": ac,
@@ -360,7 +360,7 @@ function updateUnitMetaPill(unitId, sectorKey) {
         }
         if (leaderText) {
             const secData = typeof SEKTOR_DATA !== 'undefined' ? (SEKTOR_DATA[sectorKey] || SEKTOR_DATA["ALL"]) : null;
-            leaderText.textContent = sectorKey === "ALL" ? "Camilla Dunsæd (Kommunedirektør)" : (secData ? `${secData.leder} (${secData.tittel})` : "Kommunalsjef");
+            leaderText.textContent = sectorKey === "ALL" ? "Kommunedirektør" : (secData ? `${secData.leder} (${secData.tittel})` : "Kommunalsjef");
         }
         if (notice) {
             notice.className = "cascade-tag";
@@ -1048,7 +1048,7 @@ function jumpToTriageForNode(nodeId) {
 function contactControllerForNode(nodeId) {
     const node = findFramsiktNodeById(nodeId);
     if (!node) return;
-    alert(`Controller-kontakt for ${node.name}:\\n\\nAnsvarlig Controller: ${node.controller}\\nE-post: frank.ellingsen@kristiansand.kommune.no\\nTelefon: +47 38 00 70 00\\nReturkanal: ${node.returkanal}\\nReturfrist: ${node.returfrist}`);
+    alert(`Controller-kontakt for ${node.name}:\\n\\nAnsvarlig Controller: ${node.controller}\\nE-post: controller@example.com\\nTelefon: +47 00 00 00 00\\nReturkanal: ${node.returkanal}\\nReturfrist: ${node.returfrist}`);
 }
 
 function sealFramsiktAssessment(nodeId) {

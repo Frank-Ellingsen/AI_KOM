@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: HR og Arbeidsgiverpolitikk
-**Ansvar:** `1200-ENH-502` | **Leder:** Tove Simonsen (Personalsjef / HR-sjef)  
-**E-post:** tove.simonsen@kristiansand.kommune.no | **Telefon:** +47 38 00 75 30 | **Kontorsted:** Rådhusgata 18, 4611 Kristiansand  
+**Ansvar:** `1200-ENH-502` | **Leder:** Personalsjef / HR-sjef  
+**E-post:** 1200-enh-502@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Rådhusgata 18, 4611 Kristiansand  
 **Sektor:** Organisasjon og teknologi | **KOSTRA-funksjon:** Funksjon 180 (Arbeidsgiverpolitikk og tariff)  
 **Delegeringsfullmakt:** kr 2,000,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

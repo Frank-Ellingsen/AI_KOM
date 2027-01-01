@@ -93,7 +93,7 @@ Enhver AI-assistert budsjettanbefaling eller avviksvurdering forsegles med SHA-2
 ```json
 {
   "timestamp": "2026-10-18T14:30:00Z",
-  "controller_upn": "frank.ellingsen@kristiansand.kommune.no",
+  "controller_upn": "controller@example.com",
   "sector_id": "OMR-01",
   "unit_id": "ENH-002",
   "query_hash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",

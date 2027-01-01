@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Karuss Skole
-**Ansvar:** `4117-ENH-217` | **Leder:** Mette Løvland (Rektor Karuss Skole)  
-**E-post:** mette.lovland@kristiansand.kommune.no | **Telefon:** +47 38 00 57 00 | **Kontorsted:** Karussveien 20, 4620 Kristiansand  
+**Ansvar:** `4117-ENH-217` | **Leder:** Rektor Karuss Skole  
+**E-post:** 4117-enh-217@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Karussveien 20, 4620 Kristiansand  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 202  
 **Delegeringsfullmakt:** kr 1,700,000  
-**Sektorcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)  
 
 ---
 

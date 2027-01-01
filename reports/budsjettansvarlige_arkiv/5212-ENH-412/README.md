@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Hjemmetjenesten Grim & Torridal
-**Ansvar:** `5212-ENH-412` | **Leder:** Ole Petter Vik (Enhetsleder Hjemmetjeneste Grim)  
-**E-post:** ole.petter.vik@kristiansand.kommune.no | **Telefon:** +47 38 00 73 00 | **Kontorsted:** Grim Torv 3, 4616 Kristiansand  
+**Ansvar:** `5212-ENH-412` | **Leder:** Enhetsleder Hjemmetjeneste Grim  
+**E-post:** 5212-enh-412@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Grim Torv 3, 4616 Kristiansand  
 **Sektor:** Helse og mestring | **KOSTRA-funksjon:** Funksjon 253  
 **Delegeringsfullmakt:** kr 1,500,000  
-**Sektorcontroller:** Marianne Tellefsen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Helse og mestring (okonomi.controller@example.com)  
 
 ---
 

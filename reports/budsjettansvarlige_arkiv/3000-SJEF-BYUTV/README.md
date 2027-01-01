@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Kommunalsjefens stab By- og stedsutvikling
-**Ansvar:** `3000-SJEF-BYUTV` | **Leder:** Ragnar Evensen (Kommunalsjef By- og stedsutvikling)  
-**E-post:** ragnar.evensen@kristiansand.kommune.no | **Telefon:** +47 38 00 73 10 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
+**Ansvar:** `3000-SJEF-BYUTV` | **Leder:** Kommunalsjef By- og stedsutvikling  
+**E-post:** 3000-sjef-byutv@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
 **Sektor:** By- og stedsutvikling | **KOSTRA-funksjon:** Funksjon 301, 312, 340  
 **Delegeringsfullmakt:** kr 20,000,000  
-**Sektorcontroller:** Frank Ellingsen / Knut Arnesen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller / Sektorcontroller Byutvikling (controller@example.com)  
 
 ---
 

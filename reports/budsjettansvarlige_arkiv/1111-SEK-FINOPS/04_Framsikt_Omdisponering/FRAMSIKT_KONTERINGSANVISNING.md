@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for IKT Drift — Cloud & FinOps (Ansvar 1111-SEK-FINOPS)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Thomas Berge (Seksjonsleder Skyløsninger & FinOps)
+* **Budsjettansvarlig:** Seksjonsleder FinOps (Seksjonsleder Skyløsninger & FinOps)
 * **Sektor / Paraply:** Organisasjons- og teknologiparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 653,094 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 653,094 YTD. I he
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Silje Mæland (silje.maeland@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Thomas Berge (thomas.berge@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Organisasjon og teknologi (Geir A. Askvik)
+1. **Attestert av fagcontroller:** Sektorcontroller Kultur (controller.kultur@example.com)
+2. **Signert av ansvarlig leder:** Seksjonsleder FinOps (seksjonsleder.finops@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Organisasjon og teknologi

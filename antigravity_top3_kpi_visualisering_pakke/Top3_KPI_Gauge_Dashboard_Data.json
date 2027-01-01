@@ -237,7 +237,7 @@
           }
         },
         {
-          "enhet_id": "6003-CTRL-ERIK",
+          "enhet_id": "6003-CTRL-OPPV",
           "enhet_navn": "Økonomitjenesten Oppvekst",
           "leder": "Enhetsleder",
           "ramme_ytd_nok": 15000000.0,
@@ -421,7 +421,7 @@
           }
         },
         {
-          "enhet_id": "6002-CTRL-MARIANNE",
+          "enhet_id": "6002-CTRL-HELSE",
           "enhet_navn": "Økonomitjenesten Helse",
           "leder": "Enhetsleder",
           "ramme_ytd_nok": 14000000.0,
@@ -544,7 +544,7 @@
           }
         },
         {
-          "enhet_id": "6004-CTRL-KNUT",
+          "enhet_id": "6004-CTRL-BYUTV",
           "enhet_navn": "Økonomitjenesten Byutvikling",
           "leder": "Enhetsleder",
           "ramme_ytd_nok": 15000000.0,
@@ -607,7 +607,7 @@
           }
         },
         {
-          "enhet_id": "6005-CTRL-SILJE",
+          "enhet_id": "6005-CTRL-KULTUR",
           "enhet_navn": "Økonomitjenesten Kultur & Felles",
           "leder": "Enhetsleder",
           "ramme_ytd_nok": 10000000.0,
@@ -793,7 +793,7 @@
           }
         },
         {
-          "enhet_id": "6001-CTRL-FRANK",
+          "enhet_id": "6001-CTRL-KONSERN",
           "enhet_navn": "Sentrale Økonomitjenester / Hub Koord.",
           "leder": "Enhetsleder",
           "ramme_ytd_nok": 30000000.0,

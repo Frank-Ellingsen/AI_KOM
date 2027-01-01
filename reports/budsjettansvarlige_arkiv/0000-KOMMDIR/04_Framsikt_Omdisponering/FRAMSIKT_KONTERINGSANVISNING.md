@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Kommunedirektørens stab (Ansvar 0000-KOMMDIR)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Camilla Dunsæd (Kommunedirektør)
+* **Budsjettansvarlig:** Kommunedirektør
 * **Sektor / Paraply:** Totalrammeparaplyen Kristiansand
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 340,626,773 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 340,626,773 YTD. 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Camilla Dunsæd (camilla.dunsaed@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunedirektør (Camilla Dunsæd)
+1. **Attestert av fagcontroller:** Senior Financial Controller (controller@example.com)
+2. **Signert av ansvarlig leder:** Kommunedirektør (kommunedirektor@example.com)
+3. **Endelig rammegodkjenning:** Kommunedirektør

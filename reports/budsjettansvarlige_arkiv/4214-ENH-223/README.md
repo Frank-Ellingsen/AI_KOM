@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Søgne Barnehage
-**Ansvar:** `4214-ENH-223` | **Leder:** Ellen Sandnes (Styrer Søgne Barnehage)  
-**E-post:** ellen.sandnes@kristiansand.kommune.no | **Telefon:** +47 38 05 56 00 | **Kontorsted:** Toftelandveien 8, 4640 Søgne  
+**Ansvar:** `4214-ENH-223` | **Leder:** Styrer Søgne Barnehage  
+**E-post:** 4214-enh-223@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Toftelandveien 8, 4640 Søgne  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 201  
 **Delegeringsfullmakt:** kr 1,200,000  
-**Sektorcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)  
 
 ---
 

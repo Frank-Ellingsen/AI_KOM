@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Fiskå Skole
-**Ansvar:** `4108-ENH-207` | **Leder:** Lars Bentsen (Rektor Fiskå Skole)  
-**E-post:** lars.bentsen@kristiansand.kommune.no | **Telefon:** +47 38 00 48 00 | **Kontorsted:** Fiskåveien 98, 4621 Kristiansand  
+**Ansvar:** `4108-ENH-207` | **Leder:** Rektor Fiskå Skole  
+**E-post:** 4108-enh-207@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Fiskåveien 98, 4621 Kristiansand  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 202  
 **Delegeringsfullmakt:** kr 1,700,000  
-**Sektorcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)  
 
 ---
 

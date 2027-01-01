@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Kommunal Grunnskole (Legacy) (Ansvar KOMSKOLE)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Trond Jensen (Rektor)
+* **Budsjettansvarlig:** Rektor / Enhetsleder Lovisenlev Skole (Rektor)
 * **Sektor / Paraply:** Oppvekst-paraplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 2,830,075 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 2,830,075 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Trond Jensen (trond.jensen@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kristin Eidet Robstad)
+1. **Attestert av fagcontroller:** Senior Financial Controller (controller@example.com)
+2. **Signert av ansvarlig leder:** Rektor / Enhetsleder Lovisenlev Skole (4100-enh-202@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kommunalsjef Oppvekst og utdanning)

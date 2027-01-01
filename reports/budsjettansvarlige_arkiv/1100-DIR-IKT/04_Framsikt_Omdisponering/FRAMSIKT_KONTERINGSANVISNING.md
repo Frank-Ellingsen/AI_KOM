@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for IKT- og Digitaliseringsavdelingen (Ansvar 1100-DIR-IKT)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Siri Bentsen (IKT- og Digitaliseringsdirektør)
+* **Budsjettansvarlig:** IKT- og Digitaliseringsdirektør
 * **Sektor / Paraply:** Organisasjons- og teknologiparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 7,057,185 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 7,057,185 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Siri Bentsen (siri.bentsen@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Organisasjon og teknologi (Geir A. Askvik)
+1. **Attestert av fagcontroller:** Senior Financial Controller (controller@example.com)
+2. **Signert av ansvarlig leder:** IKT- og Digitaliseringsdirektør (1100-dir-ikt@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Organisasjon og teknologi

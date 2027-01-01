@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Sentral Økonomistab & Finansforvaltning (Ansvar 6000-DIR-OKONOMI)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Terje Fjellvang (Økonomidirektør)
+* **Budsjettansvarlig:** Økonomidirektør
 * **Sektor / Paraply:** Konsern- og finansparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 12,279,501 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 12,279,501 YTD. I
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Terje Fjellvang (terje.fjellvang@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Økonomidirektør (Terje Fjellvang)
+1. **Attestert av fagcontroller:** Senior Financial Controller (controller@example.com)
+2. **Signert av ansvarlig leder:** Økonomidirektør (6000-dir-okonomi@example.com)
+3. **Endelig rammegodkjenning:** Økonomidirektør

@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Psykisk Helse og Rustjenester (Ansvar 5320-ENH-422)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Morten Danielsen (Enhetsleder Psykisk Helse)
+* **Budsjettansvarlig:** Enhetsleder Psykisk Helse
 * **Sektor / Paraply:** Helse- og mestringsparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 2,938,924 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 2,938,924 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Morten Danielsen (morten.danielsen@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Helse og mestring (Brede Skeie)
+1. **Attestert av fagcontroller:** Senior Financial Controller (controller@example.com)
+2. **Signert av ansvarlig leder:** Enhetsleder Psykisk Helse (5320-enh-422@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Helse og mestring

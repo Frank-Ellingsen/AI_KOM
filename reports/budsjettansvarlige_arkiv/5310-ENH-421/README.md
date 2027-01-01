@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Fysio- og Ergoterapitjenesten
-**Ansvar:** `5310-ENH-421` | **Leder:** Lene Haugen (Enhetsleder Fysioterapi)  
-**E-post:** lene.haugen@kristiansand.kommune.no | **Telefon:** +47 38 00 74 10 | **Kontorsted:** Gyldenløves gate 23, 4611 Kristiansand  
+**Ansvar:** `5310-ENH-421` | **Leder:** Enhetsleder Fysioterapi  
+**E-post:** 5310-enh-421@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Gyldenløves gate 23, 4611 Kristiansand  
 **Sektor:** Helse og mestring | **KOSTRA-funksjon:** Funksjon 241  
 **Delegeringsfullmakt:** kr 1,200,000  
-**Sektorcontroller:** Marianne Tellefsen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Helse og mestring (okonomi.controller@example.com)  
 
 ---
 

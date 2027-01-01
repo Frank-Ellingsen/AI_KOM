@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Presteheia Skole
-**Ansvar:** `4110-ENH-209` | **Leder:** Helge Torvund (Rektor Presteheia Skole)  
-**E-post:** helge.torvund@kristiansand.kommune.no | **Telefon:** +47 38 00 50 00 | **Kontorsted:** Presteheia 31, 4633 Kristiansand  
+**Ansvar:** `4110-ENH-209` | **Leder:** Rektor Presteheia Skole  
+**E-post:** 4110-enh-209@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Presteheia 31, 4633 Kristiansand  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 202  
 **Delegeringsfullmakt:** kr 1,600,000  
-**Sektorcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)  
 
 ---
 

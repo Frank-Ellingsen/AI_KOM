@@ -514,7 +514,7 @@ def generate_bystyret_deck(output_path: Optional[str] = None) -> str:
 
     # Signaturfelt
     p_sig = tf_v.add_paragraph()
-    p_sig.text = "Kristiansand, " + now_str + "  •  Camilla Dunsæd, Kommunedirektør  /  Frank Ellingsen, Senior Controller"
+    p_sig.text = "Kristiansand, " + now_str + "  •  Kommunedirektør  /  Frank Ellingsen, Senior Controller"
     p_sig.font.size = Pt(10)
     p_sig.font.italic = True
     p_sig.font.color.rgb = COLOR_MUTED
@@ -579,7 +579,7 @@ def generate_konsern_deck(output_path: Optional[str] = None) -> str:
     p3.space_before = Pt(8)
 
     p4 = tf1.add_paragraph()
-    p4.text = f"Dato: {now_str}  •  Camilla Dunsæd, Kommunedirektør  /  Frank Ellingsen, Senior Controller"
+    p4.text = f"Dato: {now_str}  •  Kommunedirektør  /  Frank Ellingsen, Senior Controller"
     p4.font.size = Pt(11.5)
     p4.font.color.rgb = RGBColor(0xBF, 0xDB, 0xFE)
     p4.space_before = Pt(28)
@@ -883,7 +883,7 @@ def generate_konsern_deck(output_path: Optional[str] = None) -> str:
         pd.space_before = Pt(10)
 
     p_sig = tf_vb7.add_paragraph()
-    p_sig.text = "Kristiansand, " + now_str + "  •  Camilla Dunsæd, Kommunedirektør  /  Frank Ellingsen, Senior Controller"
+    p_sig.text = "Kristiansand, " + now_str + "  •  Kommunedirektør  /  Frank Ellingsen, Senior Controller"
     p_sig.font.size = Pt(10)
     p_sig.font.italic = True
     p_sig.font.color.rgb = COLOR_MUTED

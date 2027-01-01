@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Tannhelse og Samfunnsmedisin
-**Ansvar:** `5340-ENH-427` | **Leder:** Dr. Camilla Sundt (Kommuneoverlege / Enhetsleder)  
-**E-post:** camilla.sundt@kristiansand.kommune.no | **Telefon:** +47 38 00 70 80 | **Kontorsted:** Rådhusgata 18, 4611 Kristiansand  
+**Ansvar:** `5340-ENH-427` | **Leder:** Kommuneoverlege / Enhetsleder  
+**E-post:** 5340-enh-427@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Rådhusgata 18, 4611 Kristiansand  
 **Sektor:** Helse og mestring | **KOSTRA-funksjon:** Funksjon 241  
 **Delegeringsfullmakt:** kr 1,500,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

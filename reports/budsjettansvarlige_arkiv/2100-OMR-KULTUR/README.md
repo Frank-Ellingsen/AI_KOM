@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Kulturinstitusjoner & Scene
-**Ansvar:** `2100-OMR-KULTUR` | **Leder:** Knut Ragnar Nilsen (Områdeleder Kultur & Scene)  
-**E-post:** knut.ragnar.nilsen@kristiansand.kommune.no | **Telefon:** +47 38 00 74 20 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
+**Ansvar:** `2100-OMR-KULTUR` | **Leder:** Områdeleder Kultur & Scene  
+**E-post:** 2100-omr-kultur@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
 **Sektor:** Kultur og innbyggerdialog | **KOSTRA-funksjon:** Funksjon 370, 375  
 **Delegeringsfullmakt:** kr 8,000,000  
-**Sektorcontroller:** Silje Nordbø (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Kultur (okonomi.controller@example.com)  
 
 ---
 

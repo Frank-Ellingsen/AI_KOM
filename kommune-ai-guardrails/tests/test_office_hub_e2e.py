@@ -97,13 +97,13 @@ def test_stage_gate_port4_pii_and_port9_hitl_signoff():
     """Verify Stage-Gate Port 4 PII scrubbing and Port 9 HITL SHA-256 SQLite logging."""
     raw_input = (
         "Saksbehandler med FNR 12058512345 og D-nr 52058512345, "
-        "tlf +47 987 65 432, e-post frank.ellingsen@kristiansand.kommune.no."
+        "tlf +47 987 65 432, e-post controller@example.com."
     )
     scrubbed = sanitize_pii(raw_input)
     assert "12058512345" not in scrubbed
     assert "52058512345" not in scrubbed
     assert "987 65 432" not in scrubbed
-    assert "frank.ellingsen@kristiansand.kommune.no" not in scrubbed
+    assert "controller@example.com" not in scrubbed
     assert "[SKJERMET FNR]" in scrubbed
     assert "[SKJERMET TLF]" in scrubbed
     assert "[SKJERMET E-POST]" in scrubbed

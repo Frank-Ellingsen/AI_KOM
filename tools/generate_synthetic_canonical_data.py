@@ -210,7 +210,7 @@ def get_sector_unit_spec() -> List[Dict]:
                     "driver_navn": "Kompetanseutvikling lærere",
                 },
                 {
-                    "ansvar_key": "6003-CTRL-ERIK",
+                    "ansvar_key": "6003-CTRL-OPPV",
                     "enhet_navn": "Økonomitjenesten Oppvekst",
                     "ramme_ytd": 15000000.0,
                     "forbruk_ytd": 15500000.0,
@@ -339,7 +339,7 @@ def get_sector_unit_spec() -> List[Dict]:
                     "driver_navn": "Spesialisering sykepleie",
                 },
                 {
-                    "ansvar_key": "6002-CTRL-MARIANNE",
+                    "ansvar_key": "6002-CTRL-HELSE",
                     "enhet_navn": "Økonomitjenesten Helse",
                     "ramme_ytd": 14000000.0,
                     "forbruk_ytd": 14500000.0,
@@ -427,7 +427,7 @@ def get_sector_unit_spec() -> List[Dict]:
                     "driver_navn": "Renovasjonstransport Avfall Sør",
                 },
                 {
-                    "ansvar_key": "6004-CTRL-KNUT",
+                    "ansvar_key": "6004-CTRL-BYUTV",
                     "enhet_navn": "Økonomitjenesten Byutvikling",
                     "ramme_ytd": 15000000.0,
                     "forbruk_ytd": 15000000.0,
@@ -475,7 +475,7 @@ def get_sector_unit_spec() -> List[Dict]:
                     "driver_navn": "Idrettshaller & Kilden tilskudd",
                 },
                 {
-                    "ansvar_key": "6005-CTRL-SILJE",
+                    "ansvar_key": "6005-CTRL-KULTUR",
                     "enhet_navn": "Økonomitjenesten Kultur & Felles",
                     "ramme_ytd": 10000000.0,
                     "forbruk_ytd": 10000000.0,
@@ -611,7 +611,7 @@ def get_sector_unit_spec() -> List[Dict]:
                     "driver_navn": "Konsernavsetninger & fellestjenester",
                 },
                 {
-                    "ansvar_key": "6001-CTRL-FRANK",
+                    "ansvar_key": "6001-CTRL-KONSERN",
                     "enhet_navn": "Sentrale Økonomitjenester / Hub Koord.",
                     "ramme_ytd": 30000000.0,
                     "forbruk_ytd": 30000000.0,

@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Politisk Sekretariat og Juridisk Kontor (Ansvar 1400-ENH-505)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Magne Håland (Bystyresekretær / Juridisk sjef)
+* **Budsjettansvarlig:** Bystyresekretær / Juridisk sjef
 * **Sektor / Paraply:** Organisasjons- og teknologiparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 1,904,858 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 1,904,858 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Magne Håland (magne.haland@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Organisasjon og teknologi (Geir A. Askvik)
+1. **Attestert av fagcontroller:** Senior Financial Controller (controller@example.com)
+2. **Signert av ansvarlig leder:** Bystyresekretær / Juridisk sjef (1400-enh-505@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Organisasjon og teknologi

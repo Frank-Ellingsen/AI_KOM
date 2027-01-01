@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Kommunalsjefens stab Organisasjon og teknologi
-**Ansvar:** `1000-SJEF-ORGTEK` | **Leder:** Geir A. Askvik (Kommunalsjef Organisasjon og teknologi)  
-**E-post:** geir.askvik@kristiansand.kommune.no | **Telefon:** +47 38 00 75 10 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
+**Ansvar:** `1000-SJEF-ORGTEK` | **Leder:** Kommunalsjef Organisasjon og teknologi  
+**E-post:** 1000-sjef-orgtek@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
 **Sektor:** Organisasjon og teknologi | **KOSTRA-funksjon:** Funksjon 120, 180  
 **Delegeringsfullmakt:** kr 15,000,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

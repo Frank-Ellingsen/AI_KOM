@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Samsen Kulturhus for Ungdom
-**Ansvar:** `2320-ENH-106` | **Leder:** Morten Jørgensen (Daglig leder Samsen)  
-**E-post:** morten.jorgensen@kristiansand.kommune.no | **Telefon:** +47 38 12 36 00 | **Kontorsted:** Vesterveien 2, 4613 Kristiansand (Samsen)  
+**Ansvar:** `2320-ENH-106` | **Leder:** Daglig leder Samsen  
+**E-post:** 2320-enh-106@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Vesterveien 2, 4613 Kristiansand (Samsen)  
 **Sektor:** Kultur og innbyggerdialog | **KOSTRA-funksjon:** Funksjon 385 (Ungdomsklubber og fritidssentre)  
 **Delegeringsfullmakt:** kr 1,200,000  
-**Sektorcontroller:** Silje Nordbø (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Kultur (okonomi.controller@example.com)  
 
 ---
 

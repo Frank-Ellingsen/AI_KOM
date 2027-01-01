@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Ingeniørvesenet (Vann, Avløp & Renovasjon)
-**Ansvar:** `3100-DIR-VAR` | **Leder:** Helge Møller (VA-sjef & Kommunalteknisk Direktør)  
-**E-post:** helge.moller@kristiansand.kommune.no | **Telefon:** +47 38 00 73 20 | **Kontorsted:** Marviksveien 120, 4632 Kristiansand  
+**Ansvar:** `3100-DIR-VAR` | **Leder:** VA-sjef & Kommunalteknisk Direktør  
+**E-post:** 3100-dir-var@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Marviksveien 120, 4632 Kristiansand  
 **Sektor:** By- og stedsutvikling | **KOSTRA-funksjon:** Funksjon 340 (Vannforsyning), Funksjon 345 (Avløp)  
 **Delegeringsfullmakt:** kr 10,000,000  
-**Sektorcontroller:** Knut Arnesen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Byutvikling (okonomi.controller@example.com)  
 
 ---
 

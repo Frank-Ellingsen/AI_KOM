@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Fagerholt Skole
-**Ansvar:** `4113-ENH-213` | **Leder:** Hege Sundt (Rektor Fagerholt Skole)  
-**E-post:** hege.sundt@kristiansand.kommune.no | **Telefon:** +47 38 00 53 00 | **Kontorsted:** Fagerholtveien 12, 4638 Kristiansand  
+**Ansvar:** `4113-ENH-213` | **Leder:** Rektor Fagerholt Skole  
+**E-post:** 4113-enh-213@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Fagerholtveien 12, 4638 Kristiansand  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 202  
 **Delegeringsfullmakt:** kr 1,600,000  
-**Sektorcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)  
 
 ---
 

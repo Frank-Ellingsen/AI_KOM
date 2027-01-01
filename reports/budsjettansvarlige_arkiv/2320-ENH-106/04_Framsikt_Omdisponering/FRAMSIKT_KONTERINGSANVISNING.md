@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Samsen Kulturhus for Ungdom (Ansvar 2320-ENH-106)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Morten Jørgensen (Daglig leder Samsen)
+* **Budsjettansvarlig:** Daglig leder Samsen
 * **Sektor / Paraply:** Kultur- og dialogparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 1,197,339 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 1,197,339 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Silje Nordbø (okonomi.controller@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Morten Jørgensen (morten.jorgensen@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Kultur og innbyggerdialog (Camilla Jarlsby)
+1. **Attestert av fagcontroller:** Sektorcontroller Kultur (okonomi.controller@example.com)
+2. **Signert av ansvarlig leder:** Daglig leder Samsen (2320-enh-106@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Kultur og innbyggerdialog

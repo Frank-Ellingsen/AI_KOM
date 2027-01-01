@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Idrettsetaten og Friluftsliv (Ansvar 2500-ENH-105)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Øystein Glad (Idrettssjef)
+* **Budsjettansvarlig:** Idrettssjef
 * **Sektor / Paraply:** Kultur- og dialogparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 2,830,075 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 2,830,075 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Silje Nordbø (okonomi.controller@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Øystein Glad (oystein.glad@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Kultur og innbyggerdialog (Camilla Jarlsby)
+1. **Attestert av fagcontroller:** Sektorcontroller Kultur (okonomi.controller@example.com)
+2. **Signert av ansvarlig leder:** Idrettssjef (2500-enh-105@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Kultur og innbyggerdialog

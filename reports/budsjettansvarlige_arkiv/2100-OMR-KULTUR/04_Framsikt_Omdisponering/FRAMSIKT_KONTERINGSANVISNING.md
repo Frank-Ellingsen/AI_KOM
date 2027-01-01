@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Kulturinstitusjoner & Scene (Ansvar 2100-OMR-KULTUR)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Knut Ragnar Nilsen (Områdeleder Kultur & Scene)
+* **Budsjettansvarlig:** Områdeleder Kultur & Scene
 * **Sektor / Paraply:** Kultur- og dialogparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 4,610,694 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 4,610,694 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Silje Nordbø (okonomi.controller@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Knut Ragnar Nilsen (knut.ragnar.nilsen@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Kultur og innbyggerdialog (Camilla Jarlsby)
+1. **Attestert av fagcontroller:** Sektorcontroller Kultur (okonomi.controller@example.com)
+2. **Signert av ansvarlig leder:** Områdeleder Kultur & Scene (2100-omr-kultur@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Kultur og innbyggerdialog

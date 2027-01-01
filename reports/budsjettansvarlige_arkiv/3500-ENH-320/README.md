@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Klima og Miljøforvaltning
-**Ansvar:** `3500-ENH-320` | **Leder:** Elisabeth Engemyr (Miljøvernsjef)  
-**E-post:** elisabeth.engemyr@kristiansand.kommune.no | **Telefon:** +47 38 00 73 98 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
+**Ansvar:** `3500-ENH-320` | **Leder:** Miljøvernsjef  
+**E-post:** 3500-enh-320@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
 **Sektor:** By- og stedsutvikling | **KOSTRA-funksjon:** Funksjon 360 (Naturforvaltning og friluftsområder)  
 **Delegeringsfullmakt:** kr 1,200,000  
-**Sektorcontroller:** Knut Arnesen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Byutvikling (okonomi.controller@example.com)  
 
 ---
 

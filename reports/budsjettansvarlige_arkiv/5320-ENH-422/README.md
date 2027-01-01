@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Psykisk Helse og Rustjenester
-**Ansvar:** `5320-ENH-422` | **Leder:** Morten Danielsen (Enhetsleder Psykisk Helse)  
-**E-post:** morten.danielsen@kristiansand.kommune.no | **Telefon:** +47 38 00 74 50 | **Kontorsted:** Dronningens gate 45, 4610 Kristiansand  
+**Ansvar:** `5320-ENH-422` | **Leder:** Enhetsleder Psykisk Helse  
+**E-post:** 5320-enh-422@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Dronningens gate 45, 4610 Kristiansand  
 **Sektor:** Helse og mestring | **KOSTRA-funksjon:** Funksjon 253  
 **Delegeringsfullmakt:** kr 1,500,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Hånes Barnehage
-**Ansvar:** `4213-ENH-222` | **Leder:** Tone Myhre (Styrer Hånes Barnehage)  
-**E-post:** tone.myhre@kristiansand.kommune.no | **Telefon:** +47 38 00 65 00 | **Kontorsted:** Hånestangen 12, 4635 Kristiansand  
+**Ansvar:** `4213-ENH-222` | **Leder:** Styrer Hånes Barnehage  
+**E-post:** 4213-enh-222@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Hånestangen 12, 4635 Kristiansand  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 201  
 **Delegeringsfullmakt:** kr 1,200,000  
-**Sektorcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)  
 
 ---
 

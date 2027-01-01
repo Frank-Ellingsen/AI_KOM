@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Hjemmetjenester og rehabilitering
-**Ansvar:** `5200-OMR-HJEMME` | **Leder:** Arve Sætre (Områdeleder Hjemmetjenester)  
-**E-post:** arve.saetre@kristiansand.kommune.no | **Telefon:** +47 38 00 71 30 | **Kontorsted:** Kvartal 35, Tollbodgata 22, 4611 Kristiansand  
+**Ansvar:** `5200-OMR-HJEMME` | **Leder:** Områdeleder Hjemmetjenester  
+**E-post:** 5200-omr-hjemme@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Kvartal 35, Tollbodgata 22, 4611 Kristiansand  
 **Sektor:** Helse og mestring | **KOSTRA-funksjon:** Funksjon 253 (Pleie og omsorg i hjemmet)  
 **Delegeringsfullmakt:** kr 8,000,000  
-**Sektorcontroller:** Marianne Tellefsen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Helse og mestring (okonomi.controller@example.com)  
 
 ---
 

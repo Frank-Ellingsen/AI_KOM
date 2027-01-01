@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Innkjøp og Offentlige Anskaffelser
-**Ansvar:** `6300-ENH-602` | **Leder:** Bård Krossen (Innkjøpssjef)  
-**E-post:** bard.krossen@kristiansand.kommune.no | **Telefon:** +47 38 00 70 55 | **Kontorsted:** Rådhuset, Rådhusgata 18, 4611 Kristiansand  
+**Ansvar:** `6300-ENH-602` | **Leder:** Innkjøpssjef  
+**E-post:** 6300-enh-602@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Rådhuset, Rådhusgata 18, 4611 Kristiansand  
 **Sektor:** Økonomi og virksomhetsstyring | **KOSTRA-funksjon:** Funksjon 130 (Anskaffelser og rammeavtaler)  
 **Delegeringsfullmakt:** kr 2,500,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

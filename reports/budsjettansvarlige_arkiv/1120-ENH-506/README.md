@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Digital Innovasjon & AI-Lab
-**Ansvar:** `1120-ENH-506` | **Leder:** Frank Ellingsen (Fagansvarlig AI & Innovasjon)  
-**E-post:** frank.ellingsen@kristiansand.kommune.no | **Telefon:** +47 38 00 75 60 | **Kontorsted:** Kvartal 35, Tollbodgata 22, 4611 Kristiansand  
+**Ansvar:** `1120-ENH-506` | **Leder:** Senior Financial Controller (Fagansvarlig AI & Innovasjon)  
+**E-post:** controller@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Kvartal 35, Tollbodgata 22, 4611 Kristiansand  
 **Sektor:** Organisasjon og teknologi | **KOSTRA-funksjon:** Funksjon 120  
 **Delegeringsfullmakt:** kr 2,000,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

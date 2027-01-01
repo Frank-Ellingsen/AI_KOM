@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Byggesak og Tilsyn
-**Ansvar:** `3300-ENH-301` | **Leder:** Hans Petter Vik (Enhetsleder Byggesak & Tilsyn)  
-**E-post:** hans.petter.vik@kristiansand.kommune.no | **Telefon:** +47 38 00 73 40 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
+**Ansvar:** `3300-ENH-301` | **Leder:** Enhetsleder Byggesak & Tilsyn  
+**E-post:** 3300-enh-301@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Tollbodgata 22, 4611 Kristiansand  
 **Sektor:** By- og stedsutvikling | **KOSTRA-funksjon:** Funksjon 312  
 **Delegeringsfullmakt:** kr 1,500,000  
-**Sektorcontroller:** Knut Arnesen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Byutvikling (okonomi.controller@example.com)  
 
 ---
 

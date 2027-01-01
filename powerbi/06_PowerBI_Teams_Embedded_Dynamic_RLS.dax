@@ -15,8 +15,8 @@
 //   Dim_Budsjettansvarlige (Sikkerhetsbro / Delegeringskatalog)
 //   ├── Ansvar_ID        (PK: f.eks. "5200-ENH-401", "4100-ENH-202")
 //   ├── Enhet_Navn       (f.eks. "Strai Sykehjem", "Lovisenlev Skole")
-//   ├── Leder_Navn       (f.eks. "Solveig Grimstad", "Trond Jensen")
-//   ├── Leder_Epost      (UPN: "solveig.grimstad@kristiansand.kommune.no")
+//   ├── Leder_Navn       (f.eks. "Enhetsleder Strai Sykehjem", "Rektor / Enhetsleder Lovisenlev Skole")
+//   ├── Leder_Epost      (UPN: "5200-enh-401@example.com")
 //   ├── Sektor_Kode      (f.eks. "5000-HELSE", "4000-OPPV", "3000-BYUTV")
 //   ├── Sektor_Navn      (f.eks. "Helse og mestring", "Oppvekst og utdanning")
 //   ├── Niva             (1 = Toppledelse, 2 = Område, 3 = Enhet, 4 = Avdeling)
@@ -59,15 +59,15 @@ RETURN
         
         // ----------------------------------------------------------------------
         // NIVÅ A: KONSENRCONTROLLER & TOPPLEDELSE (Fullt innsyn: 7.24 mrd NOK)
-        // Brukere: Camilla Dunsæd (Komm.dir), Frank Ellingsen (Sr Controller), 
-        // Terje Fjellvang (Økonomidir), Kommunerevisjonen
+        // Brukere: Kommunedirektør (Komm.dir), Frank Ellingsen (Sr Controller), 
+        // Økonomidirektør (Økonomidir), Kommunerevisjonen
         // ----------------------------------------------------------------------
         UserRole IN {"CONTROLLER", "TOPPLEDELSE", "REVISJON"},
         TRUE(),
         
         // ----------------------------------------------------------------------
         // NIVÅ B: KOMMUNALSJEFER (Nivå 1 Sektorramme: f.eks. Helse 1.4 mrd NOK)
-        // Brukere: Brede Skeie (Helse), Kristin Robstad (Oppvekst), Ragnar Evensen (Byutv)
+        // Brukere: Kommunalsjef Helse og mestring (Helse), Kommunalsjef Oppvekst og utdanning (Oppvekst), Kommunalsjef By- og stedsutvikling (Byutv)
         // Ser samtlige enheter underlagt eget virksomhetsområde
         // ----------------------------------------------------------------------
         UserRole = "SEKTORSJEF",
@@ -75,7 +75,7 @@ RETURN
         
         // ----------------------------------------------------------------------
         // NIVÅ C: OMRÅDELEDERE (Nivå 2 Portefølje: f.eks. Skolesjef, VA-sjef)
-        // Brukere: Svein Tore Kvernes (Skoler), Mette Syvertsen (Sykehjem)
+        // Brukere: Skolesjef Grunnskole (Skoler), Områdeleder Institusjon & Døgnpleie (Sykehjem)
         // Ser alle enheter innenfor sitt funksjonsområde
         // ----------------------------------------------------------------------
         UserRole = "OMRADELEDER",
@@ -83,8 +83,8 @@ RETURN
         
         // ----------------------------------------------------------------------
         // NIVÅ D: ENHETSLEDERE & REKTORER (Nivå 3: 1–3 MNOK driftsramme)
-        // Brukere: Solveig Grimstad (Strai), Trond Jensen (Lovisenlev Skole),
-        // Hans Petter Vik (Byggesak), Camilla Jarlsby (Kultur)
+        // Brukere: Enhetsleder Strai Sykehjem (Strai), Rektor / Enhetsleder Lovisenlev Skole (Lovisenlev Skole),
+        // Enhetsleder Byggesak & Tilsyn (Byggesak), Kommunalsjef Kultur og innbyggerdialog (Kultur)
         // Ser KUN sin egen enhet / KOSTRA-ansvar! Andre enheter filtreres 100 % ut.
         // ----------------------------------------------------------------------
         UserRole = "ENHETSLEDER",
@@ -170,10 +170,10 @@ RETURN
 // 1. I Power BI Desktop: Gå til "Modeling" -> "View as".
 // 2. Huk av for rollen "RLS_Budsjettansvarlig_Teams".
 // 3. Huk av for "Other user" og tast inn testbruker:
-//    - Test Enhetsleder: solveig.grimstad@kristiansand.kommune.no (skal kun se Strai Sykehjem, 14.8M)
-//    - Test Rektor: trond.jensen@kristiansand.kommune.no (skal kun se Lovisenlev Skole, 50.3M)
-//    - Test Kommunalsjef: brede.skeie@kristiansand.kommune.no (skal se alle 12 helseenheter, 1.4 mrd)
-//    - Test Controller: frank.ellingsen@kristiansand.kommune.no (skal se alle 81 enheter, 7.24 mrd)
+//    - Test Enhetsleder: 5200-enh-401@example.com (skal kun se Strai Sykehjem, 14.8M)
+//    - Test Rektor: 4100-enh-202@example.com (skal kun se Lovisenlev Skole, 50.3M)
+//    - Test Kommunalsjef: 5000-sjef-helse@example.com (skal se alle 12 helseenheter, 1.4 mrd)
+//    - Test Controller: controller@example.com (skal se alle 81 enheter, 7.24 mrd)
 // 4. Publisering til Teams:
 //    - Publiser .pbip til Power BI Workspace: "Kristiansand Kommune - Økonomi & Virksomhetsstyring".
 //    - I Microsoft Teams: Gå til kanal "Helse og mestring" -> Klikk '+' -> Velg 'Power BI'.

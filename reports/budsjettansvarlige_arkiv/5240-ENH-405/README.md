@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Valhalla Omsorgssenter
-**Ansvar:** `5240-ENH-405` | **Leder:** Inger Marie Løvland (Enhetsleder Valhalla Omsorgssenter)  
-**E-post:** inger.marie.lovland@kristiansand.kommune.no | **Telefon:** +47 38 10 88 00 | **Kontorsted:** Valhallagata 15, 4632 Kristiansand (Lund)  
+**Ansvar:** `5240-ENH-405` | **Leder:** Enhetsleder Valhalla Omsorgssenter  
+**E-post:** 5240-enh-405@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Valhallagata 15, 4632 Kristiansand (Lund)  
 **Sektor:** Helse og mestring | **KOSTRA-funksjon:** Funksjon 254  
 **Delegeringsfullmakt:** kr 1,800,000  
-**Sektorcontroller:** Marianne Tellefsen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Helse og mestring (okonomi.controller@example.com)  
 
 ---
 

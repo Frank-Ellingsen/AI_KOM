@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Kommunalsjefens fagstab Oppvekst og utdanning (Ansvar 4000-SJEF-OPPV)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Kristin Eidet Robstad (Kommunalsjef Oppvekst og utdanning)
+* **Budsjettansvarlig:** Kommunalsjef Oppvekst og utdanning
 * **Sektor / Paraply:** Oppvekst-paraplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 7,057,185 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 7,057,185 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen / Erik Henriksen (frank.ellingsen@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Kristin Eidet Robstad (kristin.eidet.robstad@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kristin Eidet Robstad)
+1. **Attestert av fagcontroller:** Senior Financial Controller / Sektorcontroller Oppvekst og utdanning (controller@example.com)
+2. **Signert av ansvarlig leder:** Kommunalsjef Oppvekst og utdanning (4000-sjef-oppv@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kommunalsjef Oppvekst og utdanning)

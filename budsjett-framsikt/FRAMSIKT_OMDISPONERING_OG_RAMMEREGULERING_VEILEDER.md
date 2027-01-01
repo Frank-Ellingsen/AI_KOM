@@ -4,7 +4,7 @@ canonical_path: "budsjett-framsikt/FRAMSIKT_OMDISPONERING_OG_RAMMEREGULERING_VEI
 version: "2.1"
 domain: "Kommunal Finans, EPM og Prosjektcontrolling"
 statutory_basis: "Kommuneloven § 14-5, § 14-6, Bystyrets Økonomireglement (11.10.2023)"
-lead_controller: "Frank Ellingsen (Senior Financial Controller)"
+lead_controller: "Senior Financial Controller"
 target_audience: "Kommunalsjefer (Nivå 1), Områdeledere (Nivå 2), Enhetsledere (Nivå 3), Sektorcontrollere"
 summary: "Trinn-for-trinn veiledning for administrativ omdisponering av overskudd og dekning av underskudd under Kommunalsjefens budsjettparaply i Framsikt EPM, med konkrete konteringsregler og CSV batch-format."
 ---
@@ -25,9 +25,9 @@ Bystyret i Kristiansand vedtar årlig samlet rammebevilgning per virksomhetsomr�
 | Nivå | Rolle / Tittel | Eksempler i Kristiansand | Omdisponeringsfullmakt i Framsikt |
 | :--- | :--- | :--- | :--- |
 | **Nivå 0** | Bystyret / Formannskapet | Politisk ledelse | Tilleggsbevilgninger og endringer i samlet netto kommuneramme. |
-| **Nivå 1** | Kommunalsjefer & Kommunedirektør | Kristin Robstad (Oppvekst), Brede Skeie (Helse), Ragnar Evensen (Byutv) | **Full omdisponeringsrett** mellom enheter innenfor eget rammeområde uten politisk behandling (sum endring = 0 NOK). |
-| **Nivå 2** | Områdeledere | Svein Tore Kvernes (Skole), Mette Syvertsen (Institusjon) | Kan foreslå rammeflyttinger mellom underliggende skoler/sykehjem. |
-| **Nivå 3** | Enhetsledere / Rektorer | Trond Jensen (2020 / Lovisenlev), Solveig Grimstad (Strai 401), Hans Petter Vik (Byggesak 301) | Fullmakt til å omdisponere mellom artskonti innenfor **egen tildelt enhetsramme** (art 1000–1270). |
+| **Nivå 1** | Kommunalsjefer & Kommunedirektør | Kommunalsjef Oppvekst og utdanning (Oppvekst), Kommunalsjef Helse og mestring (Helse), Kommunalsjef By- og stedsutvikling (Byutv) | **Full omdisponeringsrett** mellom enheter innenfor eget rammeområde uten politisk behandling (sum endring = 0 NOK). |
+| **Nivå 2** | Områdeledere | Skolesjef Grunnskole (Skole), Områdeleder Institusjon & Døgnpleie (Institusjon) | Kan foreslå rammeflyttinger mellom underliggende skoler/sykehjem. |
+| **Nivå 3** | Enhetsledere / Rektorer | Rektor / Enhetsleder Lovisenlev Skole (2020 / Lovisenlev), Enhetsleder Strai Sykehjem (Strai 401), Enhetsleder Byggesak & Tilsyn (Byggesak 301) | Fullmakt til å omdisponere mellom artskonti innenfor **egen tildelt enhetsramme** (art 1000–1270). |
 
 ---
 

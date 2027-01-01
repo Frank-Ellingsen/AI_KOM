@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Kommunalsjefens fagstab Helse og mestring
-**Ansvar:** `5000-SJEF-HELSE` | **Leder:** Brede Skeie (Kommunalsjef Helse og mestring)  
-**E-post:** brede.skeie@kristiansand.kommune.no | **Telefon:** +47 38 00 71 10 | **Kontorsted:** Kvartal 35, Tollbodgata 22, 4611 Kristiansand  
+**Ansvar:** `5000-SJEF-HELSE` | **Leder:** Kommunalsjef Helse og mestring  
+**E-post:** 5000-sjef-helse@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Kvartal 35, Tollbodgata 22, 4611 Kristiansand  
 **Sektor:** Helse og mestring | **KOSTRA-funksjon:** Funksjon 241, 253, 254  
 **Delegeringsfullmakt:** kr 25,000,000  
-**Sektorcontroller:** Frank Ellingsen / Marianne Tellefsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller / Sektorcontroller Helse og mestring (controller@example.com)  
 
 ---
 

@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Konsernregnskap & Finansforvaltning
-**Ansvar:** `6100-DIR-REGNSKAP` | **Leder:** Bente Gundersen (Konsernregnskapssjef)  
-**E-post:** bente.gundersen@kristiansand.kommune.no | **Telefon:** +47 38 00 70 40 | **Kontorsted:** Rådhuset, Rådhusgata 18, 4611 Kristiansand  
+**Ansvar:** `6100-DIR-REGNSKAP` | **Leder:** Konsernregnskapssjef  
+**E-post:** 6100-dir-regnskap@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Rådhuset, Rådhusgata 18, 4611 Kristiansand  
 **Sektor:** Økonomi og virksomhetsstyring | **KOSTRA-funksjon:** Funksjon 130 (Økonomisk rådgivning og regnskap)  
 **Delegeringsfullmakt:** kr 10,000,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

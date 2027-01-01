@@ -32,11 +32,11 @@ def run_compliance_check() -> int:
     print("=" * 70)
 
     # 1. PII Test
-    test_text = "Enhetsleder Kari Nordmann (fnr: 12058512345, tlf: +47 98765432) melder avvik på art 1020."
+    test_text = "Enhetsleder Kari Nordmann (fnr: 12058512345, tlf: +47 00 00 00 00) melder avvik på art 1020."
     cleaned = sanitize_pii(test_text)
     print(f"\n1. PII Maskeringstest:\n   Original: {test_text}\n   Renset:   {cleaned}")
     assert "12058512345" not in cleaned, "PII Maskeringsfeil: FNR ikke maskert!"
-    assert "+47 98765432" not in cleaned, "PII Maskeringsfeil: Telefon ikke maskert!"
+    assert "+47 00 00 00 00" not in cleaned, "PII Maskeringsfeil: Telefon ikke maskert!"
     print("   ✓ PII-maskering godkjent (FNR og TLF erstattet med tokens)!")
 
     # 2. Token Limiter Test

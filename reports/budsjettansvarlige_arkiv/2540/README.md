@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Kommunal Boenhet 2540
-**Ansvar:** `2540` | **Leder:** Christian Holte (Enhetsleder Kommunal Boenhet 2540)  
-**E-post:** christian.holte@kristiansand.kommune.no | **Telefon:** +47 38 00 84 40 | **Kontorsted:** Skibåsen 12, 4636 Kristiansand  
+**Ansvar:** `2540` | **Leder:** Enhetsleder Bo & Miljø (Enhetsleder Kommunal Boenhet 2540)  
+**E-post:** 5220-enh-403@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Skibåsen 12, 4636 Kristiansand  
 **Sektor:** Helse og mestring | **KOSTRA-funksjon:** 254 Heldøgns omsorgsbolig  
 **Delegeringsfullmakt:** kr 2,000,000  
-**Sektorcontroller:** Frank Ellingsen / Marianne Tellefsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller / Sektorcontroller Helse og mestring (controller@example.com)  
 
 ---
 
@@ -32,5 +32,5 @@
    - Interaktivt nettleserdashboard for denne enheten
 
 ---
-*Returkanal for avviksnotater:* `okonomi.helse@kristiansand.kommune.no`  
+*Returkanal for avviksnotater:* `okonomi.helse@example.com`  
 *Returfrist:* **M+6 virkedag kl. 12:00**

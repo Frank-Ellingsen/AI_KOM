@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Fysio- og Ergoterapitjenesten (Ansvar 5310-ENH-421)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Lene Haugen (Enhetsleder Fysioterapi)
+* **Budsjettansvarlig:** Enhetsleder Fysioterapi
 * **Sektor / Paraply:** Helse- og mestringsparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 1,959,282 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 1,959,282 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Marianne Tellefsen (okonomi.controller@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Lene Haugen (lene.haugen@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Helse og mestring (Brede Skeie)
+1. **Attestert av fagcontroller:** Sektorcontroller Helse og mestring (okonomi.controller@example.com)
+2. **Signert av ansvarlig leder:** Enhetsleder Fysioterapi (5310-enh-421@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Helse og mestring

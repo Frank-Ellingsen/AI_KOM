@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Bo- og Miljøtjenester Sørlandsparken (Enhet 2540) (Ansvar 5220-ENH-403)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Christian Holte (Enhetsleder Bo & Miljø)
+* **Budsjettansvarlig:** Enhetsleder Bo & Miljø
 * **Sektor / Paraply:** Helse- og mestringsparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 5,007,055 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 5,007,055 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Christian Holte (christian.holte@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Helse og mestring (Brede Skeie)
+1. **Attestert av fagcontroller:** Senior Financial Controller (controller@example.com)
+2. **Signert av ansvarlig leder:** Enhetsleder Bo & Miljø (5220-enh-403@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Helse og mestring

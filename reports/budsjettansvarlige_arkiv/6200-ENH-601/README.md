@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Finans- og Gjeldsforvaltning
-**Ansvar:** `6200-ENH-601` | **Leder:** Knut Ingebrigtsen (Finans- og Gjeldsforvalter)  
-**E-post:** knut.ingebrigtsen@kristiansand.kommune.no | **Telefon:** +47 38 00 70 45 | **Kontorsted:** Rådhuset, Rådhusgata 18, 4611 Kristiansand  
+**Ansvar:** `6200-ENH-601` | **Leder:** Finans- og Gjeldsforvalter  
+**E-post:** 6200-enh-601@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Rådhuset, Rådhusgata 18, 4611 Kristiansand  
 **Sektor:** Økonomi og virksomhetsstyring | **KOSTRA-funksjon:** Funksjon 130 (Gjeldsforvaltning og likviditet)  
 **Delegeringsfullmakt:** kr 5,000,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

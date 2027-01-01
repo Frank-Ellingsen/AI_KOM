@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Samferdsel, Vei og Park
-**Ansvar:** `3410-ENH-311` | **Leder:** Rune Fladmark (Enhetsleder Samferdsel)  
-**E-post:** rune.fladmark@kristiansand.kommune.no | **Telefon:** +47 38 00 73 90 | **Kontorsted:** Dalaneveien 25, 4618 Kristiansand  
+**Ansvar:** `3410-ENH-311` | **Leder:** Enhetsleder Samferdsel  
+**E-post:** 3410-enh-311@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Dalaneveien 25, 4618 Kristiansand  
 **Sektor:** By- og stedsutvikling | **KOSTRA-funksjon:** Funksjon 332 (Kommunale veier, gater og parker)  
 **Delegeringsfullmakt:** kr 2,000,000  
-**Sektorcontroller:** Knut Arnesen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Byutvikling (okonomi.controller@example.com)  
 
 ---
 

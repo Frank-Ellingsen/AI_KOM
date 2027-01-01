@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Karl Johans Minne Skole (Ansvar 4109-ENH-208)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Anne Grethe Dahl (Rektor Karl Johans Minne)
+* **Budsjettansvarlig:** Rektor Karl Johans Minne
 * **Sektor / Paraply:** Oppvekst-paraplyen
 * **Status YTD:** 🟡 Merforbruk (Moderat observasjon)
 * **Beregnet avvik:** kr -158,614 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et negativt avvik (merforbruk/underskudd) på kr -158,614 YTD. Etter
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Anne Grethe Dahl (anne.grethe.dahl@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kristin Eidet Robstad)
+1. **Attestert av fagcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)
+2. **Signert av ansvarlig leder:** Rektor Karl Johans Minne (4109-enh-208@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kommunalsjef Oppvekst og utdanning)

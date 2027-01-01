@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: VAR Ingeniørvesen
-**Ansvar:** `3100-ENH-302` | **Leder:** Inger Johanne Foss (Enhetsleder VAR Ingeniørvesen)  
-**E-post:** inger.johanne.foss@kristiansand.kommune.no | **Telefon:** +47 38 00 73 60 | **Kontorsted:** Marviksveien 120, 4632 Kristiansand  
+**Ansvar:** `3100-ENH-302` | **Leder:** Enhetsleder VAR Ingeniørvesen  
+**E-post:** 3100-enh-302@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Marviksveien 120, 4632 Kristiansand  
 **Sektor:** By- og stedsutvikling | **KOSTRA-funksjon:** Funksjon 340, 345 (Selvkost Vann & Avløp)  
 **Delegeringsfullmakt:** kr 3,000,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

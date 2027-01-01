@@ -473,7 +473,7 @@ def handle_m10_month_end_webhook(payload: dict) -> dict:
 def execute_m10_ingestion(payload: dict) -> dict:
     """Kjører manuell saksbehandler-utløst 'PUSH BUTTON' innlesing av M10-regnskap."""
     global M10_STAGING_STATE
-    approved_by = payload.get("approved_by", "frank.ellingsen@kristiansand.kommune.no")
+    approved_by = payload.get("approved_by", "controller@example.com")
     role = payload.get("role", "Senior_Controller")
     ts = time.strftime("%Y-%m-%dT%H:%M:%SZ")
 
@@ -1298,7 +1298,7 @@ class HubApiHandler(BaseHTTPRequestHandler):
             from tools.monthend_pipeline_orchestrator import MonthEndOrchestrator
             m = int(payload.get("month", 10))
             y = int(payload.get("year", 2026))
-            appr = payload.get("approved_by", "frank.ellingsen@kristiansand.kommune.no")
+            appr = payload.get("approved_by", "controller@example.com")
             try:
                 orch = MonthEndOrchestrator(month=m, year=y, approved_by=appr)
                 res = orch.execute_all()

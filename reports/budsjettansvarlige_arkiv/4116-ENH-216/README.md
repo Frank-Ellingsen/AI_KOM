@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Vardåsen Skole
-**Ansvar:** `4116-ENH-216` | **Leder:** Terje Haugland (Rektor Vardåsen Skole)  
-**E-post:** terje.haugland@kristiansand.kommune.no | **Telefon:** +47 38 00 56 00 | **Kontorsted:** Vardåsveien 45, 4637 Kristiansand  
+**Ansvar:** `4116-ENH-216` | **Leder:** Rektor Vardåsen Skole  
+**E-post:** 4116-enh-216@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Vardåsveien 45, 4637 Kristiansand  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 202  
 **Delegeringsfullmakt:** kr 1,600,000  
-**Sektorcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)  
 
 ---
 

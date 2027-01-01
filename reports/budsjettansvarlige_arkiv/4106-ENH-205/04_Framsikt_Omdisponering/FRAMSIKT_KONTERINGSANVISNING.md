@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Havlimyra Ungdomsskole (Ansvar 4106-ENH-205)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Jorunn Tellefsen (Rektor Havlimyra Ungdomsskole)
+* **Budsjettansvarlig:** Rektor Havlimyra Ungdomsskole
 * **Sektor / Paraply:** Oppvekst-paraplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 2,884,499 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 2,884,499 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Jorunn Tellefsen (jorunn.tellefsen@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kristin Eidet Robstad)
+1. **Attestert av fagcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)
+2. **Signert av ansvarlig leder:** Rektor Havlimyra Ungdomsskole (4106-enh-205@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Oppvekst (Kommunalsjef Oppvekst og utdanning)

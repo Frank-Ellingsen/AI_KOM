@@ -19,7 +19,7 @@ class TestPowerBIDashboard(unittest.TestCase):
         self.assertEqual(df["Virksomhetsomrade"].nunique(), 6)
 
     def test_sha256_seal(self):
-        seal = generate_sha256_seal("user@kristiansand.kommune.no", "Sykehjem Enhet 1", "OK", "APPROVED")
+        seal = generate_sha256_seal("user@example.com", "Sykehjem Enhet 1", "OK", "APPROVED")
         self.assertEqual(len(seal["sha256_seal"]), 64)
 
 if __name__ == '__main__':

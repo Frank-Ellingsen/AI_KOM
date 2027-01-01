@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for VAR Ingeniørvesenet — Renseanlegg Lund (Ansvar 3101-SEK-AVLOP)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Vidar Aanensen (Seksjonsleder Lund Renseanlegg)
+* **Budsjettansvarlig:** Seksjonsleder Avløp (Seksjonsleder Lund Renseanlegg)
 * **Sektor / Paraply:** Byutviklingsparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 1,083,638 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 1,083,638 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Knut Arild Vike (knut.arild.vike@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Vidar Aanensen (vidar.aanensen@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef By- og stedsutvikling (Ragnar Evensen)
+1. **Attestert av fagcontroller:** Sektorcontroller Byutvikling (controller.byutvikling@example.com)
+2. **Signert av ansvarlig leder:** Seksjonsleder Avløp (seksjonsleder.avlop@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef By- og stedsutvikling

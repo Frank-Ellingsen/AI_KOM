@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for VAR Ingeniørvesen (Ansvar 3100-ENH-302)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Inger Johanne Foss (Enhetsleder VAR Ingeniørvesen)
+* **Budsjettansvarlig:** Enhetsleder VAR Ingeniørvesen
 * **Sektor / Paraply:** Byutviklingsparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 8,747,242 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 8,747,242 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Inger Johanne Foss (inger.johanne.foss@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef By- og stedsutvikling (Ragnar Evensen)
+1. **Attestert av fagcontroller:** Senior Financial Controller (controller@example.com)
+2. **Signert av ansvarlig leder:** Enhetsleder VAR Ingeniørvesen (3100-enh-302@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef By- og stedsutvikling

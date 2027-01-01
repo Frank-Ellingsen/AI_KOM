@@ -107,7 +107,7 @@ unit_bar_html = """
             </div>
             <div class="global-unit-meta-pill" id="global-unit-meta-pill">
                 <span class="framsikt-level-badge lvl-1" id="global-unit-lvl-badge">Nivå 1: Konsern</span>
-                <span id="global-unit-leader-text" style="font-weight:600; color:var(--navy-dark);">Camilla Dunsæd (Kommunedirektør)</span>
+                <span id="global-unit-leader-text" style="font-weight:600; color:var(--navy-dark);">Kommunedirektør</span>
                 <span id="global-unit-cascade-notice" class="cascade-tag">🔓 Konserninnsyn (Alle 81 enheter)</span>
                 <button type="button" id="global-unit-reset-btn" class="btn btn-sm" onclick="resetUnitToSector()" style="display:none; font-size:10px; padding:2px 8px; margin-left:4px; background:#ffffff; border:1px solid #cbd5e1; font-weight:700;">
                     ↺ Vis hele området

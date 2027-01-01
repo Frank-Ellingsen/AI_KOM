@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Boligstiftelsen & Sosiale Boliger (Ansvar 3430-ENH-313)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Ingrid Solheim (Daglig leder Boligstiftelsen)
+* **Budsjettansvarlig:** Daglig leder Boligstiftelsen
 * **Sektor / Paraply:** Byutviklingsparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 1,741,584 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 1,741,584 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Ingrid Solheim (ingrid.solheim@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef By- og stedsutvikling (Ragnar Evensen)
+1. **Attestert av fagcontroller:** Senior Financial Controller (controller@example.com)
+2. **Signert av ansvarlig leder:** Daglig leder Boligstiftelsen (3430-enh-313@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef By- og stedsutvikling

@@ -5,7 +5,7 @@ Dette dokumentet beskriver den operative oppbyggingen av de 7 standardiserte rap
 ---
 
 ## 🏛️ Layout 1: Executive CFO Control Panel (Toppledelse)
-* **Målgruppe:** Kommunedirektør Camilla Dunsæd, Økonomidirektør & Finansutvalget.
+* **Målgruppe:** Kommunedirektør Kommunedirektør, Økonomidirektør & Finansutvalget.
 * **Hovedhensikt:** Rask 10-sekunders situasjonsforståelse av kommunens samlede finansielle helse.
 * **Nøkkelvisualer:**
   1. **4 Topp-kort (Tufte Cards):** Netto driftsresultat (1,75 % mål), Disposisjonsfond (kr 412 mill. / 8,2 %), YTD Budsjettavvik (+ kr 14,2 mill.), Forventet EOY Sluttbalanse (+ kr 2,8 mill.).

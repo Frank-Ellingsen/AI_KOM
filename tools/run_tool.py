@@ -82,7 +82,7 @@ Eksempler på bruk:
     p_m10 = subparsers.add_parser("m10-ingest", help="M10 Oktober staging og manuell push-button innlesing")
     p_m10.add_argument("--status", action="store_true", help="Vis staging-kø status")
     p_m10.add_argument("--execute", action="store_true", help="Utfør manuell innlesing med SHA-256 stempel")
-    p_m10.add_argument("--approved-by", default="frank.ellingsen@kristiansand.kommune.no", help="Godkjennende saksbehandler")
+    p_m10.add_argument("--approved-by", default="controller@example.com", help="Godkjennende saksbehandler")
     p_m10.add_argument("--role", default="Senior_Controller", help="Rolle for godkjenner")
     p_m10.add_argument("--json", action="store_true", help="Formatér respons som JSON")
 
@@ -176,7 +176,7 @@ Eksempler på bruk:
     p_me.add_argument("--status", action="store_true", help="Vis status for siste månedssluttkjøring")
     p_me.add_argument("--month", type=int, default=10, help="Månedsnummer (standard: 10)")
     p_me.add_argument("--year", type=int, default=2026, help="Årstall (standard: 2026)")
-    p_me.add_argument("--approved-by", default="frank.ellingsen@kristiansand.kommune.no", help="Godkjennende saksbehandler")
+    p_me.add_argument("--approved-by", default="controller@example.com", help="Godkjennende saksbehandler")
     p_me.add_argument("--json", action="store_true", help="Formatér respons som JSON")
 
     # 23. Loop Engineering: Evaluator-Optimizer Engine (Lag 4 i AI Engineering)

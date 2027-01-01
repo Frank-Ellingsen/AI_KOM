@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: VAR Ingeniørvesenet — Renseanlegg Lund
-**Ansvar:** `3101-SEK-AVLOP` | **Leder:** Vidar Aanensen (Seksjonsleder Lund Renseanlegg)  
-**E-post:** vidar.aanensen@kristiansand.kommune.no | **Telefon:** +47 38 00 83 11 | **Kontorsted:** Marviksveien 120, 4632 Kristiansand  
+**Ansvar:** `3101-SEK-AVLOP` | **Leder:** Seksjonsleder Avløp (Seksjonsleder Lund Renseanlegg)  
+**E-post:** seksjonsleder.avlop@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Marviksveien 120, 4632 Kristiansand  
 **Sektor:** By- og stedsutvikling | **KOSTRA-funksjon:** 345 Avløpsrensing  
 **Delegeringsfullmakt:** kr 350,000  
-**Sektorcontroller:** Knut Arild Vike (knut.arild.vike@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Byutvikling (controller.byutvikling@example.com)  
 
 ---
 
@@ -32,5 +32,5 @@
    - Interaktivt nettleserdashboard for denne enheten
 
 ---
-*Returkanal for avviksnotater:* `inger.foss@kristiansand.kommune.no`  
+*Returkanal for avviksnotater:* `3100-enh-302@example.com`  
 *Returfrist:* **M+3 virkedag kl. 12:00**

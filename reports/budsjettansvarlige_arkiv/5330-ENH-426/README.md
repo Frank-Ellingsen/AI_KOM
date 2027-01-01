@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Hverdagsrehabilitering & Velferdsteknologi
-**Ansvar:** `5330-ENH-426` | **Leder:** Knut Arild Moe (Enhetsleder Hverdagsrehab)  
-**E-post:** knut.arild.moe@kristiansand.kommune.no | **Telefon:** +47 38 00 75 20 | **Kontorsted:** Kvartal 35, Tollbodgata 22, 4611 Kristiansand  
+**Ansvar:** `5330-ENH-426` | **Leder:** Enhetsleder Hverdagsrehab  
+**E-post:** 5330-enh-426@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Kvartal 35, Tollbodgata 22, 4611 Kristiansand  
 **Sektor:** Helse og mestring | **KOSTRA-funksjon:** Funksjon 253  
 **Delegeringsfullmakt:** kr 1,200,000  
-**Sektorcontroller:** Marianne Tellefsen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Helse og mestring (okonomi.controller@example.com)  
 
 ---
 

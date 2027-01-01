@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Byggesak og Tilsyn (Ansvar 3300-ENH-301)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Hans Petter Vik (Enhetsleder Byggesak & Tilsyn)
+* **Budsjettansvarlig:** Enhetsleder Byggesak & Tilsyn
 * **Sektor / Paraply:** Byutviklingsparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 3,745,736 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 3,745,736 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Knut Arnesen (okonomi.controller@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Hans Petter Vik (hans.petter.vik@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef By- og stedsutvikling (Ragnar Evensen)
+1. **Attestert av fagcontroller:** Sektorcontroller Byutvikling (okonomi.controller@example.com)
+2. **Signert av ansvarlig leder:** Enhetsleder Byggesak & Tilsyn (3300-enh-301@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef By- og stedsutvikling

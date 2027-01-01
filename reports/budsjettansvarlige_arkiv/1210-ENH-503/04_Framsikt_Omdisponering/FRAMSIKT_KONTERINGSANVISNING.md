@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Organisasjonsutvikling og Kompetanse (Ansvar 1210-ENH-503)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Hege Holmen (Enhetsleder OU)
+* **Budsjettansvarlig:** Enhetsleder OU
 * **Sektor / Paraply:** Organisasjons- og teknologiparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 1,306,188 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 1,306,188 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Hege Holmen (hege.holmen@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Organisasjon og teknologi (Geir A. Askvik)
+1. **Attestert av fagcontroller:** Senior Financial Controller (controller@example.com)
+2. **Signert av ansvarlig leder:** Enhetsleder OU (1210-enh-503@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Organisasjon og teknologi

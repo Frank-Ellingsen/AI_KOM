@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Geodata og Oppmåling (Ansvar 3220-ENH-304)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Stian Arnesen (Enhetsleder Geodata)
+* **Budsjettansvarlig:** Enhetsleder Geodata
 * **Sektor / Paraply:** Byutviklingsparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 1,415,037 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 1,415,037 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Knut Arnesen (okonomi.controller@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Stian Arnesen (stian.arnesen@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef By- og stedsutvikling (Ragnar Evensen)
+1. **Attestert av fagcontroller:** Sektorcontroller Byutvikling (okonomi.controller@example.com)
+2. **Signert av ansvarlig leder:** Enhetsleder Geodata (3220-enh-304@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef By- og stedsutvikling

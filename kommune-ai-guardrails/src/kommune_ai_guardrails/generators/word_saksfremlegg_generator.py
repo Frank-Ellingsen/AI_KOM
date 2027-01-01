@@ -389,7 +389,7 @@ def generate_saksfremlegg_docx(output_path: Optional[str] = None) -> str:
     # Signatur
     p_sig = doc.add_paragraph()
     p_sig.paragraph_format.space_before = Pt(24)
-    p_sig.add_run("Camilla Dunsæd\nKommunedirektør").bold = True
+    p_sig.add_run("Kommunedirektør\nKommunedirektør").bold = True
     p_sig.runs[0].font.name = "Arial"
     p_sig.runs[0].font.size = Pt(10.5)
 
@@ -612,7 +612,7 @@ def generate_raadmann_notat_docx(output_path: Optional[str] = None) -> str:
     p_sig = doc.add_paragraph()
     p_sig.paragraph_format.space_before = Pt(20)
     p_sig.add_run("Kristiansand, " + datetime.datetime.now().strftime("%d.%m.%Y") + "\n\n").italic = True
-    p_sig.add_run("Camilla Dunsæd\nKommunedirektør").bold = True
+    p_sig.add_run("Kommunedirektør\nKommunedirektør").bold = True
 
     doc.save(str(target))
     return str(target)

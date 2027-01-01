@@ -80,8 +80,8 @@ def build_upgrade():
             "5200-ENH-401": {
                 unitId: "5200-ENH-401",
                 unitName: "Strai Sykehjem",
-                leaderName: "Solveig Grimstad",
-                email: "solveig.grimstad@kristiansand.kommune.no",
+                leaderName: "Enhetsleder Strai Sykehjem",
+                email: "5200-enh-401@example.com",
                 sector: "Helse og mestring",
                 bac: 14850000,
                 ac: 12180500,
@@ -94,8 +94,8 @@ def build_upgrade():
             "5210-ENH-402": {
                 unitId: "5210-ENH-402",
                 unitName: "Hjemmetjenesten Vågsbygd",
-                leaderName: "Berit Olsen",
-                email: "berit.olsen@kristiansand.kommune.no",
+                leaderName: "Enhetsleder Hjemmetjeneste Vågsbygd",
+                email: "5210-enh-402@example.com",
                 sector: "Helse og mestring",
                 bac: 32100000,
                 ac: 27600000,
@@ -108,8 +108,8 @@ def build_upgrade():
             "5220-ENH-403": {
                 unitId: "5220-ENH-403",
                 unitName: "Sørlandsparken Bo & Miljø",
-                leaderName: "Christian Holte",
-                email: "christian.holte@kristiansand.kommune.no",
+                leaderName: "Enhetsleder Bo & Miljø",
+                email: "5220-enh-403@example.com",
                 sector: "Helse og mestring",
                 bac: 38600000,
                 ac: 32900000,
@@ -122,8 +122,8 @@ def build_upgrade():
             "5230-ENH-404": {
                 unitId: "5230-ENH-404",
                 unitName: "Presteheia Omsorgssenter",
-                leaderName: "Kari Vesterhus",
-                email: "kari.vesterhus@kristiansand.kommune.no",
+                leaderName: "Enhetsleder Presteheia Omsorgssenter",
+                email: "5230-enh-404@example.com",
                 sector: "Helse og mestring",
                 bac: 29400000,
                 ac: 24200000,
@@ -136,8 +136,8 @@ def build_upgrade():
             "5100-OMR-SYKEHJEM": {
                 unitId: "5100-OMR-SYKEHJEM",
                 unitName: "Område Døgnomsorg & Sykehjem",
-                leaderName: "Mette Syvertsen",
-                email: "mette.syvertsen@kristiansand.kommune.no",
+                leaderName: "Områdeleder Institusjon & Døgnpleie",
+                email: "5100-omr-sykehjem@example.com",
                 sector: "Helse og mestring",
                 bac: 450000000,
                 ac: 378000000,
@@ -150,8 +150,8 @@ def build_upgrade():
             "5000-SJEF-HELSE": {
                 unitId: "5000-SJEF-HELSE",
                 unitName: "Sektor Helse og mestring",
-                leaderName: "Brede Skeie",
-                email: "brede.skeie@kristiansand.kommune.no",
+                leaderName: "Kommunalsjef Helse og mestring",
+                email: "5000-sjef-helse@example.com",
                 sector: "Helse og mestring",
                 bac: 1420000000,
                 ac: 1185000000,
@@ -164,8 +164,8 @@ def build_upgrade():
             "4100-ENH-202": {
                 unitId: "4100-ENH-202",
                 unitName: "Lovisenlev Skole",
-                leaderName: "Trond Jensen",
-                email: "trond.jensen@kristiansand.kommune.no",
+                leaderName: "Rektor / Enhetsleder Lovisenlev Skole",
+                email: "4100-enh-202@example.com",
                 sector: "Oppvekst og utdanning",
                 bac: 50339572,
                 ac: 47426244,
@@ -178,8 +178,8 @@ def build_upgrade():
             "4101-ENH-203": {
                 unitId: "4101-ENH-203",
                 unitName: "Vågsbygd Skole",
-                leaderName: "Mona Lindstrøm",
-                email: "mona.lindstrom@kristiansand.kommune.no",
+                leaderName: "Rektor Vågsbygd Skole",
+                email: "4101-enh-203@example.com",
                 sector: "Oppvekst og utdanning",
                 bac: 31200000,
                 ac: 25600000,
@@ -192,8 +192,8 @@ def build_upgrade():
             "4102-ENH-204": {
                 unitId: "4102-ENH-204",
                 unitName: "Grim Ungdomsskole",
-                leaderName: "Espen Birkeland",
-                email: "espen.birkeland@kristiansand.kommune.no",
+                leaderName: "Rektor Grim Ungdomsskole",
+                email: "4102-enh-204@example.com",
                 sector: "Oppvekst og utdanning",
                 bac: 28900000,
                 ac: 24100000,
@@ -206,8 +206,8 @@ def build_upgrade():
             "4210-ENH-211": {
                 unitId: "4210-ENH-211",
                 unitName: "Lund Kommunale Barnehage",
-                leaderName: "Grete Hovden",
-                email: "grete.hovden@kristiansand.kommune.no",
+                leaderName: "Styrer Lund Barnehage",
+                email: "4210-enh-211@example.com",
                 sector: "Oppvekst og utdanning",
                 bac: 18900000,
                 ac: 15200000,
@@ -220,8 +220,8 @@ def build_upgrade():
             "4100-OMR-SKOLE": {
                 unitId: "4100-OMR-SKOLE",
                 unitName: "Grunnskoleavdelingen",
-                leaderName: "Svein Tore Kvernes",
-                email: "svein.tore.kvernes@kristiansand.kommune.no",
+                leaderName: "Skolesjef Grunnskole",
+                email: "4100-omr-skole@example.com",
                 sector: "Oppvekst og utdanning",
                 bac: 850000000,
                 ac: 718000000,
@@ -234,8 +234,8 @@ def build_upgrade():
             "4000-SJEF-OPPV": {
                 unitId: "4000-SJEF-OPPV",
                 unitName: "Sektor Oppvekst og utdanning",
-                leaderName: "Kristin Eidet Robstad",
-                email: "kristin.robstad@kristiansand.kommune.no",
+                leaderName: "Kommunalsjef Oppvekst og utdanning",
+                email: "4000-sjef-oppv@example.com",
                 sector: "Oppvekst og utdanning",
                 bac: 1890000000,
                 ac: 1590000000,
@@ -248,8 +248,8 @@ def build_upgrade():
             "3300-ENH-301": {
                 unitId: "3300-ENH-301",
                 unitName: "Byggesak og Tilsyn",
-                leaderName: "Hans Petter Vik",
-                email: "hans.petter.vik@kristiansand.kommune.no",
+                leaderName: "Enhetsleder Byggesak & Tilsyn",
+                email: "3300-enh-301@example.com",
                 sector: "By- og stedsutvikling",
                 bac: 28500000,
                 ac: 22800000,
@@ -262,8 +262,8 @@ def build_upgrade():
             "3100-DIR-VAR": {
                 unitId: "3100-DIR-VAR",
                 unitName: "Ingeniørvesenet VAR Selvkost",
-                leaderName: "Helge Møller",
-                email: "helge.moller@kristiansand.kommune.no",
+                leaderName: "VA-sjef & Kommunalteknisk Direktør",
+                email: "3100-dir-var@example.com",
                 sector: "By- og stedsutvikling",
                 bac: 68400000,
                 ac: 55400000,
@@ -276,8 +276,8 @@ def build_upgrade():
             "3000-SJEF-BYUTV": {
                 unitId: "3000-SJEF-BYUTV",
                 unitName: "Kommunalsjef Byutvikling",
-                leaderName: "Ragnar Evensen",
-                email: "ragnar.evensen@kristiansand.kommune.no",
+                leaderName: "Kommunalsjef By- og stedsutvikling",
+                email: "3000-sjef-byutv@example.com",
                 sector: "By- og stedsutvikling",
                 bac: 620000000,
                 ac: 502000000,
@@ -290,8 +290,8 @@ def build_upgrade():
             "2100-ENH-501": {
                 unitId: "2100-ENH-501",
                 unitName: "Kultur & Bibliotek",
-                leaderName: "Camilla Jarlsby",
-                email: "camilla.jarlsby@kristiansand.kommune.no",
+                leaderName: "Kommunalsjef Kultur og innbyggerdialog",
+                email: "2000-sjef-kultur@example.com",
                 sector: "Kultur og innbyggerdialog",
                 bac: 28300000,
                 ac: 23100000,
@@ -304,8 +304,8 @@ def build_upgrade():
             "2000-SJEF-KULTUR": {
                 unitId: "2000-SJEF-KULTUR",
                 unitName: "Kommunalsjef Kultur",
-                leaderName: "Camilla Jarlsby",
-                email: "camilla.jarlsby@kristiansand.kommune.no",
+                leaderName: "Kommunalsjef Kultur og innbyggerdialog",
+                email: "2000-sjef-kultur@example.com",
                 sector: "Kultur og innbyggerdialog",
                 bac: 290000000,
                 ac: 238000000,
@@ -318,8 +318,8 @@ def build_upgrade():
             "1100-DIR-IKT": {
                 unitId: "1100-DIR-IKT",
                 unitName: "Digitaliseringsavdelingen",
-                leaderName: "Siri Bentsen",
-                email: "siri.bentsen@kristiansand.kommune.no",
+                leaderName: "IKT- og Digitaliseringsdirektør",
+                email: "1100-dir-ikt@example.com",
                 sector: "Organisasjon og teknologi",
                 bac: 45200000,
                 ac: 38200000,
@@ -332,8 +332,8 @@ def build_upgrade():
             "1000-SJEF-ORGTEK": {
                 unitId: "1000-SJEF-ORGTEK",
                 unitName: "Kommunalsjef Org & Tek",
-                leaderName: "Geir Askvik",
-                email: "geir.askvik@kristiansand.kommune.no",
+                leaderName: "Kommunalsjef Organisasjon og teknologi",
+                email: "1000-sjef-orgtek@example.com",
                 sector: "Organisasjon og teknologi",
                 bac: 340000000,
                 ac: 284000000,
@@ -346,8 +346,8 @@ def build_upgrade():
             "0000-KOMMDIR": {
                 unitId: "0000-KOMMDIR",
                 unitName: "Kommunedirektørens stab",
-                leaderName: "Camilla Dunsæd",
-                email: "camilla.dunsaed@kristiansand.kommune.no",
+                leaderName: "Kommunedirektør",
+                email: "kommunedirektor@example.com",
                 sector: "Konsern og toppledelse",
                 bac: 7240000000,
                 ac: 6081600000,
@@ -360,8 +360,8 @@ def build_upgrade():
             "6000-DIR-OKONOMI": {
                 unitId: "6000-DIR-OKONOMI",
                 unitName: "Sentral økonomistab",
-                leaderName: "Terje Fjellvang",
-                email: "terje.fjellvang@kristiansand.kommune.no",
+                leaderName: "Økonomidirektør",
+                email: "6000-dir-okonomi@example.com",
                 sector: "Konsern og toppledelse",
                 bac: 1160000000,
                 ac: 968000000,
@@ -371,11 +371,11 @@ def build_upgrade():
                 eoy: "+4 200 000 kr (Finansforvaltning)",
                 advice: "God renteavkastning på likviditetsplasseringer kompenserer delvis for skattesvikt."
             },
-            "6001-CTRL-FRANK": {
-                unitId: "6001-CTRL-FRANK",
+            "6001-CTRL-KONSERN": {
+                unitId: "6001-CTRL-KONSERN",
                 unitName: "Konsern & Toppledelse",
                 leaderName: "Frank Ellingsen",
-                email: "frank.ellingsen@kristiansand.kommune.no",
+                email: "controller@example.com",
                 sector: "Konsern / Økonomistab",
                 bac: 7240000000,
                 ac: 6081600000,
@@ -498,13 +498,13 @@ def build_upgrade():
                 unitId: "4100-ENH-202",
                 skoleNavn: "Lovisenlev Skole",
                 skoleType: "1.–7. Grunnskole (420 elever)",
-                rektorNavn: "Trond Jensen",
-                rektorEpost: "trond.jensen@kristiansand.kommune.no",
-                inspektorNavn: "Bjarne Wiig (Inspektør 1.–4. trinn)",
-                sfoLederNavn: "Cathrine Solberg (SFO-leder)",
-                skolesjefNavn: "Svein Tore Kvernes",
-                skolesjefEpost: "svein.tore.kvernes@kristiansand.kommune.no",
-                controllerNavn: "Frank Ellingsen",
+                rektorNavn: "Rektor / Enhetsleder Lovisenlev Skole",
+                rektorEpost: "4100-enh-202@example.com",
+                inspektorNavn: "Inspektør 1.–4. trinn",
+                sfoLederNavn: "Avdelingsleder SFO (SFO-leder)",
+                skolesjefNavn: "Skolesjef Grunnskole",
+                skolesjefEpost: "4100-omr-skole@example.com",
+                controllerNavn: "Senior Financial Controller",
                 elevtall: 420,
                 ansatteAarsverk: 48.0,
                 sfoBarn: 140,
@@ -542,13 +542,13 @@ def build_upgrade():
                 unitId: "4101-ENH-203",
                 skoleNavn: "Vågsbygd Skole",
                 skoleType: "1.–7. Grunnskole (310 elever)",
-                rektorNavn: "Mona Lindstrøm",
-                rektorEpost: "mona.lindstrom@kristiansand.kommune.no",
+                rektorNavn: "Rektor Vågsbygd Skole",
+                rektorEpost: "4101-enh-203@example.com",
                 inspektorNavn: "Kari Helgesen",
                 sfoLederNavn: "Lars Vesterhus",
-                skolesjefNavn: "Svein Tore Kvernes",
-                skolesjefEpost: "svein.tore.kvernes@kristiansand.kommune.no",
-                controllerNavn: "Frank Ellingsen",
+                skolesjefNavn: "Skolesjef Grunnskole",
+                skolesjefEpost: "4100-omr-skole@example.com",
+                controllerNavn: "Senior Financial Controller",
                 elevtall: 310,
                 ansatteAarsverk: 35.0,
                 sfoBarn: 95,
@@ -586,13 +586,13 @@ def build_upgrade():
                 unitId: "4102-ENH-204",
                 skoleNavn: "Grim Ungdomsskole",
                 skoleType: "8.–10. Ungdomsskole (360 elever)",
-                rektorNavn: "Espen Birkeland",
-                rektorEpost: "espen.birkeland@kristiansand.kommune.no",
+                rektorNavn: "Rektor Grim Ungdomsskole",
+                rektorEpost: "4102-enh-204@example.com",
                 inspektorNavn: "Torstein Moen",
                 sfoLederNavn: "— (Ikke SFO på ungdomstrinn)",
-                skolesjefNavn: "Svein Tore Kvernes",
-                skolesjefEpost: "svein.tore.kvernes@kristiansand.kommune.no",
-                controllerNavn: "Frank Ellingsen",
+                skolesjefNavn: "Skolesjef Grunnskole",
+                skolesjefEpost: "4100-omr-skole@example.com",
+                controllerNavn: "Senior Financial Controller",
                 elevtall: 360,
                 ansatteAarsverk: 40.0,
                 sfoBarn: 0,
@@ -630,13 +630,13 @@ def build_upgrade():
                 unitId: "4210-ENH-211",
                 skoleNavn: "Lund Kommunale Barnehage",
                 skoleType: "Kommunal Barnehage (110 barn)",
-                rektorNavn: "Grete Hovden",
-                rektorEpost: "grete.hovden@kristiansand.kommune.no",
+                rektorNavn: "Styrer Lund Barnehage",
+                rektorEpost: "4210-enh-211@example.com",
                 inspektorNavn: "Assisterende styrer",
                 sfoLederNavn: "—",
-                skolesjefNavn: "Anne Lise Tønnessen (Barnehagesjef)",
-                skolesjefEpost: "anne.lise.tonnessen@kristiansand.kommune.no",
-                controllerNavn: "Erik Halvorsen",
+                skolesjefNavn: "Barnehagesjef",
+                skolesjefEpost: "4200-omr-bhg@example.com",
+                controllerNavn: "Sektorcontroller Oppvekst og utdanning",
                 elevtall: 110,
                 ansatteAarsverk: 24.0,
                 sfoBarn: 0,
@@ -968,7 +968,7 @@ def build_upgrade():
             const bodyArea = document.getElementById("share-message-body");
 
             toInput.value = `${unit.skolesjefNavn} <${unit.skolesjefEpost}>`;
-            ccInput.value = "frank.ellingsen@kristiansand.kommune.no, erik.halvorsen@kristiansand.kommune.no";
+            ccInput.value = "controller@example.com, controller.oppvekst@example.com";
             subjInput.value = `Månedsbekreftelse ${unit.skoleNavn} (M10-2026): Lærernorm overholdt & Vikarstrakstiltak jf. § 14-5`;
 
             bodyArea.value = `Til Skolesjef ${unit.skolesjefNavn},
@@ -1001,7 +1001,7 @@ Her er månedlig statusrapport og bekreftelse fra skoleledelsen ved ${unit.skole
 Med vennlig hilsen,
 ${unit.rektorNavn}
 Rektor ved ${unit.skoleNavn}
-Tlf: +47 38 00 82 02 | ${unit.rektorEpost}`;
+Tlf: +47 00 00 00 00 | ${unit.rektorEpost}`;
 
             setShareMode("email");
             document.getElementById("teams-email-modal").style.display = "flex";
@@ -1014,11 +1014,11 @@ Tlf: +47 38 00 82 02 | ${unit.rektorEpost}`;
             const subjInput = document.getElementById("share-email-subject");
             const bodyArea = document.getElementById("share-message-body");
 
-            toInput.value = "Brede Skeie <brede.skeie@kristiansand.kommune.no>";
-            ccInput.value = "frank.ellingsen@kristiansand.kommune.no, marianne.tellefsen@kristiansand.kommune.no";
+            toInput.value = "Kommunalsjef Helse og mestring <5000-sjef-helse@example.com>";
+            ccInput.value = "controller@example.com, controller.helse@example.com";
             subjInput.value = `Månedsrapport Helse og Omsorg (M10-2026): Pasientbelegg, GAT Turnus & AML § 10-6`;
 
-            bodyArea.value = `Til Kommunalsjef Brede Skeie,
+            bodyArea.value = `Til Kommunalsjef Kommunalsjef Helse og mestring,
 
 Her er månedlig rapport fra helse- og omsorgsledelsen per oktober 2026:
 
@@ -1051,11 +1051,11 @@ Enhetslederne i Helse og mestring`;
             const subjInput = document.getElementById("share-email-subject");
             const bodyArea = document.getElementById("share-message-body");
 
-            toInput.value = "Ragnar Evensen <ragnar.evensen@kristiansand.kommune.no>";
-            ccInput.value = "frank.ellingsen@kristiansand.kommune.no, knut.arild.vike@kristiansand.kommune.no";
+            toInput.value = "Kommunalsjef By- og stedsutvikling <3000-sjef-byutv@example.com>";
+            ccInput.value = "controller@example.com, controller.byutvikling@example.com";
             subjInput.value = `Månedsrapport By- og stedsutvikling (M10-2026): Selvkostgrad, Gebyrer & Saksbehandlingsfrist`;
 
-            bodyArea.value = `Til Kommunalsjef Ragnar Evensen,
+            bodyArea.value = `Til Kommunalsjef Kommunalsjef By- og stedsutvikling,
 
 Her er månedlig status for By- og stedsutvikling og Ingeniørvesenet VAR:
 
@@ -1069,7 +1069,7 @@ Her er månedlig status for By- og stedsutvikling og Ingeniørvesenet VAR:
    • Rente- og strømøkninger håndteres via fondsavsetninger uten akutt gebyrsjokk for innbyggerne.
 
 Med vennlig hilsen,
-Hans Petter Vik / Helge Møller`;
+Enhetsleder Byggesak & Tilsyn / VA-sjef & Kommunalteknisk Direktør`;
 
             setShareMode("email");
             document.getElementById("teams-email-modal").style.display = "flex";
@@ -1082,11 +1082,11 @@ Hans Petter Vik / Helge Møller`;
             const subjInput = document.getElementById("share-email-subject");
             const bodyArea = document.getElementById("share-message-body");
 
-            toInput.value = "Camilla Jarlsby <camilla.jarlsby@kristiansand.kommune.no>";
-            ccInput.value = "frank.ellingsen@kristiansand.kommune.no, okonomi.kultur@kristiansand.kommune.no";
+            toInput.value = "Kommunalsjef Kultur og innbyggerdialog <2000-sjef-kultur@example.com>";
+            ccInput.value = "controller@example.com, okonomi.kultur@example.com";
             subjInput.value = `Månedsrapport Kultur & Dialog (M10-2026): Frivillighetstilskudd & Egeninntekter`;
 
-            bodyArea.value = `Til Kommunalsjef Camilla Jarlsby,
+            bodyArea.value = `Til Kommunalsjef Kommunalsjef Kultur og innbyggerdialog,
 
 Her er månedlig status for Kultur og innbyggerdialog:
 
@@ -1111,11 +1111,11 @@ Kulturledelsen`;
             const subjInput = document.getElementById("share-email-subject");
             const bodyArea = document.getElementById("share-message-body");
 
-            toInput.value = "Geir Askvik <geir.askvik@kristiansand.kommune.no>";
-            ccInput.value = "frank.ellingsen@kristiansand.kommune.no, okonomi.orgtek@kristiansand.kommune.no";
+            toInput.value = "Kommunalsjef Organisasjon og teknologi <1000-sjef-orgtek@example.com>";
+            ccInput.value = "controller@example.com, okonomi.orgtek@example.com";
             subjInput.value = `Månedsrapport Organisasjon og Teknologi (M10-2026): FinOps Lisenser & Konsulentinnleie`;
 
-            bodyArea.value = `Til Kommunalsjef Geir Askvik,
+            bodyArea.value = `Til Kommunalsjef Kommunalsjef Organisasjon og teknologi,
 
 Her er månedlig status fra Digitaliseringsavdelingen:
 
@@ -1127,7 +1127,7 @@ Her er månedlig status fra Digitaliseringsavdelingen:
    • Konsulentutgifter (art 12000) redusert med 12 % ved overføring av prosjektoppgaver til faste ansatte.
 
 Med vennlig hilsen,
-Siri Bentsen (IKT-direktør)`;
+IKT- og Digitaliseringsdirektør (IKT-direktør)`;
 
             setShareMode("email");
             document.getElementById("teams-email-modal").style.display = "flex";
@@ -1140,11 +1140,11 @@ Siri Bentsen (IKT-direktør)`;
             const subjInput = document.getElementById("share-email-subject");
             const bodyArea = document.getElementById("share-message-body");
 
-            toInput.value = "Camilla Dunsæd <camilla.dunsaed@kristiansand.kommune.no>";
-            ccInput.value = "frank.ellingsen@kristiansand.kommune.no, terje.fjellvang@kristiansand.kommune.no";
+            toInput.value = "Kommunedirektør <kommunedirektor@example.com>";
+            ccInput.value = "controller@example.com, 6000-dir-okonomi@example.com";
             subjInput.value = `Politisk Saksfremlegg: Tertialrapport og budsjettregulering 2026 jf. Kommuneloven § 14-5`;
 
-            bodyArea.value = `Til Kommunedirektør Camilla Dunsæd / Formannskapet og Bystyret,
+            bodyArea.value = `Til Kommunedirektør Kommunedirektør / Formannskapet og Bystyret,
 
 SAKSFREMLEGG: TERTIALSTATUS OG RAMMEJUSTERINGER 2026
 
@@ -1162,7 +1162,7 @@ SAKSFREMLEGG: TERTIALSTATUS OG RAMMEJUSTERINGER 2026
    3. Kommunedirektørens innstrammingstiltak på korttidsvikarer godkjennes.
 
 Med hilsen,
-Frank Ellingsen (Senior Controller) / Terje Fjellvang (Finansdirektør)`;
+Frank Ellingsen (Senior Controller) / Økonomidirektør (Finansdirektør)`;
 
             setShareMode("email");
             document.getElementById("teams-email-modal").style.display = "flex";
@@ -1209,7 +1209,7 @@ Frank Ellingsen (Senior Controller) / Terje Fjellvang (Finansdirektør)`;
                             <a href="templates/MAL_BEMANNINGSPLAN_OG_VIKARBUDSJETT.xlsx" download class="btn btn-sm" style="background:#f0fdf4; color:#166534; border-color:#bbf7d0; font-weight:600;" title="Last ned FAST bemanningsplan i Excel">
                                 📊 Bemanningsmal (.xlsx)
                             </a>
-                            <button class="btn btn-sm btn-primary" onclick="sendRektorReportToSkolesjef()" style="background: #0284c7; border-color: #0284c7;" title="Send ferdig utfylt månedsrapport til skolesjef Svein Tore Kvernes">
+                            <button class="btn btn-sm btn-primary" onclick="sendRektorReportToSkolesjef()" style="background: #0284c7; border-color: #0284c7;" title="Send ferdig utfylt månedsrapport til skolesjef Skolesjef Grunnskole">
                                 📤 Send Rapport til Skolesjefen
                             </button>
                         </div>
@@ -1352,7 +1352,7 @@ Frank Ellingsen (Senior Controller) / Terje Fjellvang (Finansdirektør)`;
                             <a href="templates/MAL_HTA_PARAGRAF_4_DROFTINGSPROTOKOLL.docx" download class="btn btn-sm" style="background:#ecfdf5; color:#065f46; border-color:#a7f3d0; font-weight:600;" title="Last ned HTA § 4 drøftingsprotokoll i Word">
                                 📋 HTA § 4 Protokoll
                             </a>
-                            <button class="btn btn-sm" onclick="sendHelseReportToKommunalsjef()" style="background: #059669; color: #fff; border-color: #059669;" title="Send månedsrapport til kommunalsjef Brede Skeie">
+                            <button class="btn btn-sm" onclick="sendHelseReportToKommunalsjef()" style="background: #059669; color: #fff; border-color: #059669;" title="Send månedsrapport til kommunalsjef Kommunalsjef Helse og mestring">
                                 📤 Send Rapport til Kommunalsjefen
                             </button>
                         </div>
@@ -1453,7 +1453,7 @@ Frank Ellingsen (Senior Controller) / Terje Fjellvang (Finansdirektør)`;
                             <a href="templates/MAL_OMDISPONERING_OG_RAMMEJUSTERING.docx" download class="btn btn-sm" style="background:#f0f9ff; color:#0369a1; border-color:#bae6fd; font-weight:600;" title="Last ned omdisponeringsmal for Byutvikling">
                                 🔄 Omdisponering (.docx)
                             </a>
-                            <button class="btn btn-sm btn-primary" onclick="sendByutviklingReportToSjef()" style="background: #0284c7; border-color: #0284c7;" title="Send månedsrapport til kommunalsjef Ragnar Evensen">
+                            <button class="btn btn-sm btn-primary" onclick="sendByutviklingReportToSjef()" style="background: #0284c7; border-color: #0284c7;" title="Send månedsrapport til kommunalsjef Kommunalsjef By- og stedsutvikling">
                                 📤 Send Rapport til Kommunalsjefen
                             </button>
                         </div>
@@ -1609,7 +1609,7 @@ Frank Ellingsen (Senior Controller) / Terje Fjellvang (Finansdirektør)`;
                             <a href="templates/MAL_FRIA_OG_DPIA_RISIKOVURDERING.docx" download class="btn btn-sm" style="background:#eef2ff; color:#3730a3; border-color:#c7d2fe; font-weight:600;" title="Last ned FRIA og DPIA risikovurdering i Word">
                                 🛡️ DPIA Mal (.docx)
                             </a>
-                            <button class="btn btn-sm" onclick="sendOrgTekReportToSjef()" style="background: #4f46e5; color: #fff; border-color: #4f46e5;" title="Send månedsrapport til kommunalsjef Geir Askvik">
+                            <button class="btn btn-sm" onclick="sendOrgTekReportToSjef()" style="background: #4f46e5; color: #fff; border-color: #4f46e5;" title="Send månedsrapport til kommunalsjef Kommunalsjef Organisasjon og teknologi">
                                 📤 Send Rapport til Kommunalsjefen
                             </button>
                         </div>
@@ -1674,7 +1674,7 @@ Frank Ellingsen (Senior Controller) / Terje Fjellvang (Finansdirektør)`;
                                 <span class="badge" style="background: #f1f5f9; color: var(--navy-dark); font-weight: 700;">7.24 mrd NOK Totalbudsjett &bull; Kommuneloven § 14-5</span>
                             </div>
                             <div style="font-size: 12px; color: var(--text-secondary); margin-top: 4px;">
-                                <strong>Toppledelse:</strong> Kommunedirektør Camilla Dunsæd &bull; Økonomidirektør Terje Fjellvang &bull; Senior Controller Frank Ellingsen
+                                <strong>Toppledelse:</strong> Kommunedirektør Kommunedirektør &bull; Økonomidirektør Økonomidirektør &bull; Senior Controller Frank Ellingsen
                             </div>
                         </div>
                         <div style="display: flex; gap: 8px; flex-wrap: wrap;">

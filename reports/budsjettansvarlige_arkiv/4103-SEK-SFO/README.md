@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Lovisenlev Skole — Skolefritidsordning
-**Ansvar:** `4103-SEK-SFO` | **Leder:** Cathrine Solberg (Avdelingsleder SFO Lovisenlev)  
-**E-post:** cathrine.solberg@kristiansand.kommune.no | **Telefon:** +47 38 00 82 12 | **Kontorsted:** Lovisenlev Skole, Bygg B  
+**Ansvar:** `4103-SEK-SFO` | **Leder:** Avdelingsleder SFO (Avdelingsleder SFO Lovisenlev)  
+**E-post:** avdelingsleder.sfo@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Lovisenlev Skole, Bygg B  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** 202 Skolefritidsordning (SFO)  
 **Delegeringsfullmakt:** kr 150,000  
-**Sektorcontroller:** Erik Halvorsen (erik.halvorsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Oppvekst og utdanning (controller.oppvekst@example.com)  
 
 ---
 
@@ -32,5 +32,5 @@
    - Interaktivt nettleserdashboard for denne enheten
 
 ---
-*Returkanal for avviksnotater:* `trond.jensen@kristiansand.kommune.no (Rektor)`  
+*Returkanal for avviksnotater:* `4100-enh-202@example.com (Rektor)`  
 *Returfrist:* **M+3 virkedag kl. 12:00**

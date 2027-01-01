@@ -356,11 +356,11 @@ def generate_all_data():
         ("KOMSKOLE", "Kommunal Grunnskole (Legacy Pilot)", "Oppvekst og utdanning", "Rektor"),
         ("BOMILJO", "Kommunal Boenhet (Legacy Pilot)", "Helse og mestring", "Enhetsleder Bo og Miljø"),
         ("SENTRAL", "Sentraladministrasjonen (Legacy)", "Økonomi og virksomhetsstyring", "Økonomidirektør"),
-        ("6001-CTRL-FRANK", "Controller Frank Ellingsen", "Økonomi og virksomhetsstyring", "Senior Controller"),
-        ("6002-CTRL-MARIANNE", "Controller Marianne Tellefsen", "Helse og mestring", "Controller"),
-        ("6003-CTRL-ERIK", "Controller Erik Henriksen", "Oppvekst og utdanning", "Controller"),
-        ("6004-CTRL-KNUT", "Controller Knut Arnesen", "By- og stedsutvikling", "Controller"),
-        ("6005-CTRL-SILJE", "Controller Silje Nordbø", "Kultur og innbyggerdialog", "Controller"),
+        ("6001-CTRL-KONSERN", "Controller Frank Ellingsen", "Økonomi og virksomhetsstyring", "Senior Controller"),
+        ("6002-CTRL-HELSE", "Controller (Sektorcontroller Helse og mestring)", "Helse og mestring", "Controller"),
+        ("6003-CTRL-OPPV", "Controller (Sektorcontroller Oppvekst og utdanning)", "Oppvekst og utdanning", "Controller"),
+        ("6004-CTRL-BYUTV", "Controller (Sektorcontroller Byutvikling)", "By- og stedsutvikling", "Controller"),
+        ("6005-CTRL-KULTUR", "Controller (Sektorcontroller Kultur)", "Kultur og innbyggerdialog", "Controller"),
         ("0000-KOMMDIR", "Kommunedirektørens stab", "Konsernledelsen / Bystyret", "Kommunedirektør"),
         ("2020", "Lovisenlev Skole (Enhetsnummer 2020)", "Oppvekst og utdanning", "Rektor"),
     ]
@@ -431,9 +431,9 @@ def generate_all_data():
 
         ctrl_name = u["controller"]
         ctrl_epost = (
-            "frank.ellingsen@kristiansand.kommune.no"
+            "controller@example.com"
             if "Frank" in ctrl_name
-            else "okonomi.controller@kristiansand.kommune.no"
+            else "okonomi.controller@example.com"
         )
         reports = (
             "Månedsrapport M10, Tertialrapport T2, Lønns- og vikaravvik, Bemanningsanalyse jf. HTA § 4"
@@ -491,29 +491,29 @@ def generate_all_data():
     # Legacy test aliases for backwards compatibility
     legacy_holders = [
         (
-            "2020", "Trond Jensen", "Rektor / Enhetsleder", "NIVA3", "Nivå 3: Enhetsleder",
+            "2020", "Rektor / Enhetsleder Lovisenlev Skole", "Rektor / Enhetsleder", "NIVA3", "Nivå 3: Enhetsleder",
             "OPPVEKST", "Oppvekst og utdanning", "Lovisenlev Skole (Enhet 2020)",
-            "Funksjon 202 (Grunnskole), Funksjon 215 (SFO)", "trond.jensen@kristiansand.kommune.no",
-            "+47 38 14 42 00", "Marviksveien 90, 4632 Kristiansand (Lund)", 2000000.0,
-            52000000.0, 43333333.33, "Frank Ellingsen", "frank.ellingsen@kristiansand.kommune.no",
+            "Funksjon 202 (Grunnskole), Funksjon 215 (SFO)", "4100-enh-202@example.com",
+            "+47 00 00 00 00", "Marviksveien 90, 4632 Kristiansand (Lund)", 2000000.0,
+            52000000.0, 43333333.33, "Frank Ellingsen", "controller@example.com",
             "Månedsrapport M10, Tertialrapport T2, Lønns- og vikaravvik",
             "templates/RAPPORTMAL_RESULTATENHET_SKOLE.docx", "E-post / Public 360", "M+7 virkedager kl. 12:00"
         ),
         (
-            "BOMILJO", "Christian Holte", "Enhetsleder Bo og Miljø", "NIVA3", "Nivå 3: Enhetsleder",
+            "BOMILJO", "Enhetsleder Bo & Miljø", "Enhetsleder Bo og Miljø", "NIVA3", "Nivå 3: Enhetsleder",
             "HELSE", "Helse og mestring", "Kommunal Boenhet (Bo- og Miljø)",
-            "Funksjon 253", "christian.holte@kristiansand.kommune.no",
-            "+47 38 00 75 40", "Barstølveien 32, 4636 Kristiansand", 1800000.0,
-            92000000.0, 76666666.67, "Frank Ellingsen", "frank.ellingsen@kristiansand.kommune.no",
+            "Funksjon 253", "5220-enh-403@example.com",
+            "+47 00 00 00 00", "Barstølveien 32, 4636 Kristiansand", 1800000.0,
+            92000000.0, 76666666.67, "Frank Ellingsen", "controller@example.com",
             "Månedsrapport M10, Tertialrapport T2",
             "templates/RAPPORTMAL_RESULTATENHET_LONN_VIKAR.docx", "E-post / Public 360", "M+7 virkedager kl. 12:00"
         ),
         (
-            "KOMSKOLE", "Trond Jensen", "Rektor", "NIVA3", "Nivå 3: Enhetsleder",
+            "KOMSKOLE", "Rektor / Enhetsleder Lovisenlev Skole", "Rektor", "NIVA3", "Nivå 3: Enhetsleder",
             "OPPVEKST", "Oppvekst og utdanning", "Kommunal Grunnskole (Legacy)",
-            "Funksjon 202", "trond.jensen@kristiansand.kommune.no",
-            "+47 38 14 42 00", "Marviksveien 90, 4632 Kristiansand", 2000000.0,
-            52000000.0, 43333333.33, "Frank Ellingsen", "frank.ellingsen@kristiansand.kommune.no",
+            "Funksjon 202", "4100-enh-202@example.com",
+            "+47 00 00 00 00", "Marviksveien 90, 4632 Kristiansand", 2000000.0,
+            52000000.0, 43333333.33, "Frank Ellingsen", "controller@example.com",
             "Månedsrapport M10",
             "templates/RAPPORTMAL_RESULTATENHET_SKOLE.docx", "E-post / Public 360", "M+7 virkedager kl. 12:00"
         )
@@ -579,7 +579,7 @@ def generate_all_data():
         )
         fullmakt = float(u["fullmakt"])
         ctrl_name = u["controller"]
-        ctrl_epost = "frank.ellingsen@kristiansand.kommune.no"
+        ctrl_epost = "controller@example.com"
 
         rls_rows.append((
             upn, navn, tittel, niva, niva_tekst, sektor_kode, sektor_navn, ansvar_kode,

@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Kommunalsjefens stab By- og stedsutvikling (Ansvar 3000-SJEF-BYUTV)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Ragnar Evensen (Kommunalsjef By- og stedsutvikling)
+* **Budsjettansvarlig:** Kommunalsjef By- og stedsutvikling
 * **Sektor / Paraply:** Byutviklingsparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 3,999,071 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 3,999,071 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen / Knut Arnesen (frank.ellingsen@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Ragnar Evensen (ragnar.evensen@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef By- og stedsutvikling (Ragnar Evensen)
+1. **Attestert av fagcontroller:** Senior Financial Controller / Sektorcontroller Byutvikling (controller@example.com)
+2. **Signert av ansvarlig leder:** Kommunalsjef By- og stedsutvikling (3000-sjef-byutv@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef By- og stedsutvikling

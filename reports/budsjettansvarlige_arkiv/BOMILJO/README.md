@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Kommunal Boenhet (Bo- og Miljø)
-**Ansvar:** `BOMILJO` | **Leder:** Christian Holte (Enhetsleder Bo og Miljø)  
-**E-post:** christian.holte@kristiansand.kommune.no | **Telefon:** +47 38 00 75 40 | **Kontorsted:** Barstølveien 32, 4636 Kristiansand  
+**Ansvar:** `BOMILJO` | **Leder:** Enhetsleder Bo & Miljø (Enhetsleder Bo og Miljø)  
+**E-post:** 5220-enh-403@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Barstølveien 32, 4636 Kristiansand  
 **Sektor:** Helse og mestring | **KOSTRA-funksjon:** Funksjon 253  
 **Delegeringsfullmakt:** kr 1,800,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Organisasjonsutvikling og Kompetanse
-**Ansvar:** `1210-ENH-503` | **Leder:** Hege Holmen (Enhetsleder OU)  
-**E-post:** hege.holmen@kristiansand.kommune.no | **Telefon:** +47 38 00 75 40 | **Kontorsted:** Rådhusgata 18, 4611 Kristiansand  
+**Ansvar:** `1210-ENH-503` | **Leder:** Enhetsleder OU  
+**E-post:** 1210-enh-503@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Rådhusgata 18, 4611 Kristiansand  
 **Sektor:** Organisasjon og teknologi | **KOSTRA-funksjon:** Funksjon 180  
 **Delegeringsfullmakt:** kr 1,500,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

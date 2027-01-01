@@ -1,7 +1,7 @@
 # Framsikt EPM: Konteringsanvisning for Kilden Teater og Konserthus (Ansvar 2300-ENH-102)
 
 ## 1. Bakgrunn for Rammeregulering
-* **Budsjettansvarlig:** Harald Furre (Virksomhetsleder Kilden)
+* **Budsjettansvarlig:** Virksomhetsleder Kilden
 * **Sektor / Paraply:** Kultur- og dialogparaplyen
 * **Status YTD:** 🟢 Mindreforbruk (I balanse / Overskudd)
 * **Beregnet avvik:** kr 3,700,867 (Budsjett - Actuals)
@@ -18,6 +18,6 @@ Enheten har et positivt avvik (mindreforbruk/overskudd) på kr 3,700,867 YTD. I 
 | **SUM** | **Netto Balanse** | - | - | **kr 0,00** | **I balanse innen rammeområdet** |
 
 ## 4. Godkjenningsflyt
-1. **Attestert av fagcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)
-2. **Signert av ansvarlig leder:** Harald Furre (harald.furre@kristiansand.kommune.no)
-3. **Endelig rammegodkjenning:** Kommunalsjef Kultur og innbyggerdialog (Camilla Jarlsby)
+1. **Attestert av fagcontroller:** Senior Financial Controller (controller@example.com)
+2. **Signert av ansvarlig leder:** Virksomhetsleder Kilden (2300-enh-102@example.com)
+3. **Endelig rammegodkjenning:** Kommunalsjef Kultur og innbyggerdialog

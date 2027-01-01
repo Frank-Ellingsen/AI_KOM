@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: IKT Drift — Cloud & FinOps
-**Ansvar:** `1111-SEK-FINOPS` | **Leder:** Thomas Berge (Seksjonsleder Skyløsninger & FinOps)  
-**E-post:** thomas.berge@kristiansand.kommune.no | **Telefon:** +47 38 00 85 11 | **Kontorsted:** Rådhuskvartalet, 3. etasje  
+**Ansvar:** `1111-SEK-FINOPS` | **Leder:** Seksjonsleder FinOps (Seksjonsleder Skyløsninger & FinOps)  
+**E-post:** seksjonsleder.finops@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Rådhuskvartalet, 3. etasje  
 **Sektor:** Organisasjon og teknologi | **KOSTRA-funksjon:** 130 IT Cloud Operations  
 **Delegeringsfullmakt:** kr 300,000  
-**Sektorcontroller:** Silje Mæland (silje.maeland@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Kultur (controller.kultur@example.com)  
 
 ---
 
@@ -32,5 +32,5 @@
    - Interaktivt nettleserdashboard for denne enheten
 
 ---
-*Returkanal for avviksnotater:* `kenneth.dale@kristiansand.kommune.no`  
+*Returkanal for avviksnotater:* `1110-enh-501@example.com`  
 *Returfrist:* **M+3 virkedag kl. 12:00**

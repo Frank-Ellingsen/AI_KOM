@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Lønnssentral og Refusjoner
-**Ansvar:** `6400-ENH-603` | **Leder:** Wenche Solheim (Lønnsleder)  
-**E-post:** wenche.solheim@kristiansand.kommune.no | **Telefon:** +47 38 00 70 50 | **Kontorsted:** Rådhuset, Rådhusgata 18, 4611 Kristiansand  
+**Ansvar:** `6400-ENH-603` | **Leder:** Lønnsleder  
+**E-post:** 6400-enh-603@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Rådhuset, Rådhusgata 18, 4611 Kristiansand  
 **Sektor:** Økonomi og virksomhetsstyring | **KOSTRA-funksjon:** Funksjon 130 (Lønn og refusjonskrav)  
 **Delegeringsfullmakt:** kr 2,000,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Vågsbygd Barnehage
-**Ansvar:** `4211-ENH-220` | **Leder:** Lise Berntsen (Styrer Vågsbygd Barnehage)  
-**E-post:** lise.berntsen@kristiansand.kommune.no | **Telefon:** +47 38 00 63 00 | **Kontorsted:** Kirsten Flagstads vei 14, 4621 Kristiansand  
+**Ansvar:** `4211-ENH-220` | **Leder:** Styrer Vågsbygd Barnehage  
+**E-post:** 4211-enh-220@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Kirsten Flagstads vei 14, 4621 Kristiansand  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 201  
 **Delegeringsfullmakt:** kr 1,200,000  
-**Sektorcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)  
 
 ---
 

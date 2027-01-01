@@ -2,7 +2,7 @@
   "orchestrator": "Kristiansand Kommune Month-End Automated Engine",
   "periode": "2026-M10",
   "initiated_at": "2026-10-18T17:08:49.781825",
-  "approved_by": "frank.ellingsen@kristiansand.kommune.no",
+  "approved_by": "controller@example.com",
   "status": "COMPLETED",
   "channels": {
     "1_Golden_Record_SSOT": {

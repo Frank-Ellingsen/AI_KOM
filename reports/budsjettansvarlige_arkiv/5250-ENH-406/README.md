@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Kløvertun Omsorgsboliger & Dagsenter
-**Ansvar:** `5250-ENH-406` | **Leder:** Torill Hansen (Enhetsleder Kløvertun)  
-**E-post:** torill.hansen@kristiansand.kommune.no | **Telefon:** +47 38 14 55 00 | **Kontorsted:** Kløvertunveien 4, 4640 Søgne  
+**Ansvar:** `5250-ENH-406` | **Leder:** Enhetsleder Kløvertun  
+**E-post:** 5250-enh-406@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Kløvertunveien 4, 4640 Søgne  
 **Sektor:** Helse og mestring | **KOSTRA-funksjon:** Funksjon 254  
 **Delegeringsfullmakt:** kr 1,400,000  
-**Sektorcontroller:** Marianne Tellefsen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Helse og mestring (okonomi.controller@example.com)  
 
 ---
 

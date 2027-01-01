@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Virksomhetsstyring, Analyse & EPM
-**Ansvar:** `6500-ENH-604` | **Leder:** Frank Ellingsen (Senior Financial Controller)  
-**E-post:** frank.ellingsen@kristiansand.kommune.no | **Telefon:** +47 38 00 70 60 | **Kontorsted:** Rådhuset, Rådhusgata 18, 4611 Kristiansand  
+**Ansvar:** `6500-ENH-604` | **Leder:** Senior Financial Controller  
+**E-post:** controller@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Rådhuset, Rådhusgata 18, 4611 Kristiansand  
 **Sektor:** Økonomi og virksomhetsstyring | **KOSTRA-funksjon:** Funksjon 100 (EPM, FAST-modellering & AI Hub)  
 **Delegeringsfullmakt:** kr 3,000,000  
-**Sektorcontroller:** Frank Ellingsen (frank.ellingsen@kristiansand.kommune.no)  
+**Sektorcontroller:** Senior Financial Controller (controller@example.com)  
 
 ---
 

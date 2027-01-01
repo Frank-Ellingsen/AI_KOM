@@ -1,9 +1,9 @@
 # 📁 Personlig Rapportarkiv: Forebyggende Helsetjenester Barn & Unge
-**Ansvar:** `4320-ENH-232` | **Leder:** Liv Jorunn Foss (Enhetsleder Forebygging)  
-**E-post:** liv.jorunn.foss@kristiansand.kommune.no | **Telefon:** +47 38 00 73 80 | **Kontorsted:** Gyldenløves gate 23, 4611 Kristiansand  
+**Ansvar:** `4320-ENH-232` | **Leder:** Enhetsleder Forebygging  
+**E-post:** 4320-enh-232@example.com | **Telefon:** +47 00 00 00 00 | **Kontorsted:** Gyldenløves gate 23, 4611 Kristiansand  
 **Sektor:** Oppvekst og utdanning | **KOSTRA-funksjon:** Funksjon 232 (Helsestasjon), Funksjon 233 (Skolehelsetjeneste)  
 **Delegeringsfullmakt:** kr 1,400,000  
-**Sektorcontroller:** Erik Henriksen (okonomi.controller@kristiansand.kommune.no)  
+**Sektorcontroller:** Sektorcontroller Oppvekst og utdanning (okonomi.controller@example.com)  
 
 ---
 
